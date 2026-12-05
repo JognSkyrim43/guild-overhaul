@@ -5,3 +5,4 @@ __pycache__/
 *.pex
 *.log
 .vs/
+/art/

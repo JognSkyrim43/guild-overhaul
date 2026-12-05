@@ -1,0 +1,26 @@
+{
+  "name": "Guild College",
+  "author": "JognSkyrim43",
+  "version": "1.0.0",
+  "description": "",
+  "facing": "left",
+  "scale": 1,
+  "characters": {
+    "Skyrim.esm|01C197": {
+      "folder": "faralda",
+      "name": "Faralda"
+    },
+    "Skyrim.esm|01C196": {
+      "folder": "brelyna",
+      "name": "Brelyna Maryon"
+    },
+    "Skyrim.esm|01C19A": {
+      "folder": "colette",
+      "name": "Colette Marence"
+    },
+    "Skyrim.esm|01C1A0": {
+      "folder": "mirabelle",
+      "name": "Mirabelle Ervine"
+    }
+  }
+}
