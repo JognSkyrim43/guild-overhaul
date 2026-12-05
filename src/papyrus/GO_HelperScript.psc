@@ -225,9 +225,9 @@ Function OnGameLoad()
 		doubleJoinDeadline = Utility.GetCurrentRealTime() + 60.0 ; the real-time clock can restart on load
 	endif
 	effectEpoch += 1
-	TakeFlag("osvg.arg.weather")
-	TakePackedString("osvg.arg.weather.story.")
+	DiscardWeatherMailbox()
 	RestoreStoryEffects()
+	ClearBeatArguments()
 	RefreshBodyPlayer()
 	RefreshCollegeSummonFlag()
 	UpdateCollegeSummon()
@@ -285,6 +285,9 @@ Event OnOSVBeat(string eventName, string scriptBeat, float numArg, Form sender)
 		endif
 	endif
 	ClaimBooking(story)
+	if invisCount > 0 && effectStory == "" && OStimVN.GetPlayingScript() == story
+		effectStory = story
+	endif
 	if ownedWeather && weatherExpires > 0.0 && StoryMatches(story, weatherExpectedStory)
 		weatherExpires = 0.0
 	endif
@@ -361,6 +364,8 @@ Event OnOSVScriptEnd(string eventName, string scriptId, float finished, Form sen
 		mailboxPending = true
 		RegisterForSingleUpdate(0.5)
 	else
+		DiscardWeatherMailbox()
+		ClearBeatArguments()
 		CaptureEndingCommands(false)
 	endif
 	resolvedRaceStory = ""
@@ -389,6 +394,10 @@ Event OnOStimThreadStart(string eventName, string args, float threadId, Form sen
 	Actor doubleRef = drevisDouble
 	if doubleRef && OActor.GetThreadID(doubleRef) == (threadId as int) && doubleRef == drevisDouble
 		doubleUsed = true
+	endif
+	Actor atronach = LastSummon
+	if collegeSummonIndex == 4 && atronach && OActor.GetThreadID(atronach) == (threadId as int) && atronach == LastSummon
+		collegeAtronachUsed = true
 	endif
 EndEvent
 
@@ -1050,6 +1059,20 @@ Function CaptureEndingCommands(bool completed = true)
 	endif
 EndFunction
 
+Function DiscardWeatherMailbox()
+	if OStimVN.GetFlag("osvg.do") == CMD_WEATHER
+		OStimVN.SetFlag("osvg.do", 0)
+	endif
+	if OStimVN.GetFlag("osvg.do2") == CMD_WEATHER
+		OStimVN.SetFlag("osvg.do2", 0)
+	endif
+	if OStimVN.GetFlag("osvg.do3") == CMD_WEATHER
+		OStimVN.SetFlag("osvg.do3", 0)
+	endif
+	TakeFlag("osvg.arg.weather")
+	TakePackedString("osvg.arg.weather.story.")
+EndFunction
+
 bool Function ReadMailbox(int raceSchoolAtEnd, int result, int gradeSchool, int explicitGrade)
 	int first = TakeFlag("osvg.do")
 	int second = TakeFlag("osvg.do2")
@@ -1263,7 +1286,7 @@ Function RunCommand(int cmd, float[] args, int at, int[] options, int opt, strin
 		DropMail(idx)
 	elseif cmd == CMD_WEATHER
 		if args[at + 1] as int == effectEpoch
-			if story == ""
+			if story == "" || OStimVN.GetScriptStory(story) == ""
 				OStimVN.SetFlag("osvg.weather.fail", 1)
 			else
 				ForceStoryWeather(args[at] as int, story, true)
@@ -2256,7 +2279,7 @@ Function PlayFx(string story, string beat)
 	elseif StringUtil.Find(beat, "fx_weather_") == 0
 		ForceStoryWeather(StringUtil.Substring(beat, 11) as int, story)
 	elseif beat == "fx_body_check"
-		RefreshBodyPlayer()
+		RefreshBodyPlayer(TakeFlag("osvg.fx.body.preset"))
 	elseif beat == "fx_body_player"
 		int preset = TakeFlag("osvg.fx.body.preset")
 		ApplyStoryBody(PlayerRef, preset)
@@ -2330,6 +2353,12 @@ Function RestoreBeatEffects()
 	RestoreBodies()
 EndFunction
 
+Function ClearBeatArguments()
+	TakeFlag("osvg.fx.invis.actor")
+	TakeFlag("osvg.fx.body.actor")
+	TakeFlag("osvg.fx.body.preset")
+EndFunction
+
 Function RestoreStoryEffects()
 	RestoreBeatEffects()
 	RestoreWeather()
@@ -2338,16 +2367,17 @@ EndFunction
 Function ForceStoryWeather(int index, string story, bool pending = false)
 	FormList weathers = Game.GetFormFromFile(0x851, "GuildOverhaul.esp") as FormList
 	Weather requested = ListAt(weathers, index) as Weather
-	if ownedWeather
-		if ownedWeather == requested && StoryMatches(story, weatherExpectedStory)
-			return
-		endif
-		OStimVN.SetFlag("osvg.weather.fail", 1)
-		return
-	endif
 	; Base Papyrus exposes no getter for the engine's override slot. Honor
 	; weather owners that publish this cooperative lock before forcing weather.
 	if !requested || OStimVN.GetFlag("osvg.weather.external") != 0
+		OStimVN.SetFlag("osvg.weather.fail", 1)
+		return
+	endif
+	if ownedWeather
+		if ownedWeather == requested && StoryMatches(story, weatherExpectedStory)
+			OStimVN.SetFlag("osvg.weather.fail", 0)
+			return
+		endif
 		OStimVN.SetFlag("osvg.weather.fail", 1)
 		return
 	endif
@@ -2373,17 +2403,16 @@ Function RestoreWeather()
 	endif
 EndFunction
 
-Function RefreshBodyPlayer()
+Function RefreshBodyPlayer(int shape = 1)
 	int ready = 0
-	if SKSE.GetPluginVersion("OBody") > 0
+	if shape == 0
+		shape = 1
+	endif
+	if (shape == 1 || shape == 2) && SKSE.GetPluginVersion("OBody") > 0
 		string[] presets = OBodyNative.GetAllPossiblePresets(PlayerRef)
 		string original = OBodyNative.GetPresetAssignedToActor(PlayerRef)
-		if original != "" && presets.Find(original) >= 0
-			string full = FindBodyPreset(presets, 1, original)
-			string soft = FindBodyPreset(presets, 2, original)
-			if full != "" || soft != ""
-				ready = 1
-			endif
+		if original != "" && presets.Find(original) >= 0 && FindBodyPreset(presets, shape, original) != ""
+			ready = 1
 		endif
 	endif
 	OStimVN.SetFlag("osvg.body.player.ok", ready)
@@ -2822,9 +2851,13 @@ Function CollegeSpellCast(Form castForm)
 		PlayerRef.AddPerk(charge)
 	elseif PlayerRef.HasPerk(charge)
 		Spell castSpell = castForm as Spell
+		if !castSpell
+			return
+		endif
 		Keyword shock = Game.GetFormFromFile(0x1CEAF, "Skyrim.esm") as Keyword
 		int i = 0
-		while castSpell && i < castSpell.GetNumEffects()
+		int count = castSpell.GetNumEffects()
+		while i < count
 			MagicEffect effect = castSpell.GetNthEffectMagicEffect(i)
 			if effect && effect.HasKeyword(shock)
 				PlayerRef.RemovePerk(charge)

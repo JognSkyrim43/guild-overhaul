@@ -468,7 +468,7 @@
    },
    {
     "field_path": "Model.File",
-    "value": "Clutter\\SoulGem\\SoulGemCommon.nif"
+    "value": "Clutter\\SoulGem\\SoulGemCommon01.nif"
    },
    {
     "field_path": "Value",
@@ -594,7 +594,7 @@
    },
    {
     "field_path": "EquipmentType",
-    "value": "013F44:Skyrim.esm"
+    "value": "025BEE:Skyrim.esm"
    },
    {
     "field_path": "Flags",
@@ -782,7 +782,7 @@
    },
    {
     "field_path": "EquipmentType",
-    "value": "013F44:Skyrim.esm"
+    "value": "025BEE:Skyrim.esm"
    },
    {
     "field_path": "Flags",

@@ -49,6 +49,9 @@ and `Scripts\Source\*.psc`.
   is re-created at the same form id. Never `in_place=`. Then copy the plugin to `plugin/` and run `housecarl_check`
   with `plugins=["GuildOverhaul.esp"]`, `findings=["errors","scripts"]` (expected: 0 errors; `LastPartner` and
   `LastSummon` unbound on purpose, they are set at runtime).
+- OBody NG source imports come from its installed mod. To compile against RaceMenu's original `NiOverride.psc`,
+  extract `scripts/source/NiOverride.psc` from `RaceMenu.bsa` into `build/RaceMenu/` or pass the source folder
+  with `-RaceMenuSource`. The existing compile-only stub covers the required signatures on a fresh checkout.
 - Deploy and the plugin: `build.ps1` copies `plugin\GuildOverhaul.esp` into the mod folder only when it is newer than
   the mod's copy. If the mod's copy is newer (houseCARL wrote it there), it is copied back into `plugin\` instead and a
   note is printed, so a newer plugin is never overwritten.
@@ -66,7 +69,7 @@ Form ids for stories: `"GuildOverhaul.esp|<6 hex>"`.
 | 000824 | `GO_Items` | form list for stage 110 (empty: fill as quests need letters, notes, evidence) |
 | 000825 | `GO_Refs` | form list for stages 300-320: 1 = Aela (`Skyrim.esm\|01A697`), 2 = J'zargo (`Skyrim.esm\|01C1A3`) |
 | 000826 | `GO_Markers` | form list for stages 300-330: 1 = creek, 2 = `C00AelaWaitMarker` (`Skyrim.esm\|0A3ECF`) in Jorrvaskr Living Quarters, 3 = Midden |
-| 000827 | `GO_SummonBases` | form list for stage 330: 1 = `GO_DremoraF`, 2 = `GO_DremoraM`, 3 = Drevis (`Skyrim.esm\|01C198`) |
+| 000827 | `GO_SummonBases` | form list for stage 330: 1 = `GO_DremoraF`, 2 = `GO_DremoraM`, 3 = Drevis (`Skyrim.esm\|01C198`), 4 = `GO_FlameAtronach` |
 | 00082A | `GO_DremoraF` | ActorBase, female dremora (DremoraRace), level 30, essential + protected, unaggressive, in PlayerFaction (a friend), no packages (stands) |
 | 00082B | `GO_DremoraM` | same, male |
 | 00082C | `GO_InvisEffect` | MGEF, Invisibility archetype, constant effect, self (stage 350 with `osvg.arg.fx`) |
@@ -159,13 +162,15 @@ reset: set every one a command reads in the same `onEnd` (or per end beat in the
 | 300 | move a ref | `GO_Refs[GO_ArgIndex]` to `GO_Markers[GO_ArgMarker]` (0: next to the player); `EvaluatePackage` |
 | 310 | enable + move (Arniel, a demonstrator) | as 300 |
 | 320 | disable a ref | `GO_Refs[GO_ArgIndex]` |
-| 330 | summon (dremora F/M by index 1/2) | `GO_SummonBases[GO_ArgIndex]` placed at `GO_Markers[GO_ArgMarker]` / the player |
+| 330 | summon (1/2 dremora F/M, 3 Drevis double, 4 Flame Atronach) | `GO_SummonBases[GO_ArgIndex]` placed at `GO_Markers[GO_ArgMarker]` / the player |
 | 340 | dismiss the summon | |
 | 350 | invisibility ON | target and look by flags (below): `osvg.arg.actor`, `osvg.arg.alpha`, `osvg.arg.fx` |
 | 360 | invisibility OFF | `osvg.arg.actor` (the same actor) |
 | 400 | random | `GO_Rand` = 1..`GO_RandMax`; also flag `osvg.rand` |
 | 500 | school gift | `GO_ArgSchool`: Ice Storm / Close Wounds / Conjure Storm Atronach / Paralyze / Invisibility (placeholders); Enchanting or a known spell: a perk point |
 | 510 | a perk point | |
+| 520 / 530 / 540 / 550 | College gifts | Storm Mark / Incorrigible / Contract Summon / Resonance |
+| 700 | story weather (ending mailbox) | `osvg.arg.weather` and packed `osvg.arg.weather.story.N` name the effect and its owner |
 | 600 | queue a morning mail | `GO_ArgIndex` = mail id, `GO_ArgDays` |
 | 610 | cancel a mail | `GO_ArgIndex` |
 | 900 | report (notification: credits, exams, reputation, last race) | |
@@ -240,7 +245,7 @@ uses that race's tracked exam school if one exists. For example, `"sets": { "osv
 | `race` | hold race: who comes first | the partner comes first, or the timeout passes (then the partner is made to come) | the player comes first |
 | `vow` | the player must not come (Colette's vow, Tithe) | the story leaves the beat (1.5 s grace) or the timeout passes | the player comes |
 | `window` | the partner must come in it (Destruction, dremora, Petite Mort) | the partner comes while it lasts | the player comes first; the story leaves it, or the timeout ends it ("late"; with `GO_RaceForceOnTimeout` the partner is then made to come so `onClimax` goes to `late`) |
-| `fx_` | harmless effect: `fx_shake` shakes the camera; every `fx_*` sends ModEvent `GO_Fx` (hook) | | |
+| `fx_` | story effects for camera, invisibility, OBody and weather. Every `fx_*` sends `GO_Fx` | | |
 
 - `race1` -> `race2` is one race; `vow1` -> choice beat -> `vow2` are rounds: the exam keeps the **worst** round.
 - Excellent = a pass while the player's own peak excitement reached `GO_RaceEdge` (held at the edge).
