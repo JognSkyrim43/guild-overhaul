@@ -1,0 +1,84 @@
+[
+ {
+  "record_type": "MagicEffect",
+  "editorid": "GO_InvisEffect",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Guild Overhaul Invisibility"
+   },
+   {
+    "field_path": "Archetype",
+    "compose": {
+     "type": "MagicEffectArchetype",
+     "fields": {
+      "Type": "Invisibility",
+      "ActorValue": "Invisibility"
+     }
+    }
+   },
+   {
+    "field_path": "CastType",
+    "value": "ConstantEffect"
+   },
+   {
+    "field_path": "TargetType",
+    "value": "Self"
+   },
+   {
+    "field_path": "Flags",
+    "value": "NoDuration, NoArea, HideInUI, NoRecast"
+   }
+  ]
+ },
+ {
+  "record_type": "Spell",
+  "editorid": "GO_InvisSpell",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Guild Overhaul Invisibility"
+   },
+   {
+    "field_path": "Type",
+    "value": "Ability"
+   },
+   {
+    "field_path": "CastType",
+    "value": "ConstantEffect"
+   },
+   {
+    "field_path": "TargetType",
+    "value": "Self"
+   },
+   {
+    "field_path": "Flags",
+    "value": "ManualCostCalc"
+   },
+   {
+    "field_path": "Effects",
+    "op": "Add",
+    "compose": {
+     "type": "Effect",
+     "sets": [
+      {
+       "path": "BaseEffect",
+       "value": "@GO_InvisEffect"
+      },
+      {
+       "path": "Data",
+       "compose": {
+        "type": "EffectData",
+        "fields": {
+         "Magnitude": "0",
+         "Area": "0",
+         "Duration": "0"
+        }
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+]

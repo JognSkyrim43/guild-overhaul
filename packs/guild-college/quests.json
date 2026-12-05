@@ -1,0 +1,1074 @@
+{
+  "plugin": "OSVGuildCollege.esp",
+  "npcs": {
+    "faralda": {
+      "id": "Skyrim.esm|01C197",
+      "name": "Faralda",
+      "female": true,
+      "unique": true,
+      "fids": {
+        "affection": "00082D"
+      }
+    },
+    "mirabelle-ervine": {
+      "id": "Skyrim.esm|01C1A0",
+      "name": "Mirabelle Ervine",
+      "female": true,
+      "unique": true
+    },
+    "colette-marence": {
+      "id": "Skyrim.esm|01C19A",
+      "name": "Colette Marence",
+      "female": true,
+      "unique": true,
+      "fids": {
+        "affection": "00082E"
+      }
+    },
+    "phinis-gestor": {
+      "id": "Skyrim.esm|01C199",
+      "name": "Phinis Gestor",
+      "female": false,
+      "unique": true
+    },
+    "dremora": {
+      "id": "GuildOverhaul.esp|00082A",
+      "name": "Dremora",
+      "female": true,
+      "unique": true
+    },
+    "dremora-2": {
+      "id": "GuildOverhaul.esp|00082B",
+      "name": "Dremora",
+      "female": false,
+      "unique": true
+    },
+    "drevis-neloren": {
+      "id": "Skyrim.esm|01C198",
+      "name": "Drevis Neloren",
+      "female": false,
+      "unique": true
+    },
+    "urag-gro-shub": {
+      "id": "Skyrim.esm|01C193",
+      "name": "Urag gro-Shub",
+      "female": false,
+      "unique": true
+    },
+    "jzargo": {
+      "id": "Skyrim.esm|01C195",
+      "name": "J'zargo",
+      "female": false,
+      "unique": true
+    },
+    "enthir": {
+      "id": "Skyrim.esm|01C19C",
+      "name": "Enthir",
+      "female": false,
+      "unique": true
+    },
+    "onmund": {
+      "id": "Skyrim.esm|01C194",
+      "name": "Onmund",
+      "female": false,
+      "unique": true,
+      "fids": {
+        "affection": "000891"
+      }
+    }
+  },
+  "quests": {
+    "practicals": {
+      "title": "Practicals",
+      "type": "side",
+      "startsWithGame": true,
+      "stages": [
+        {
+          "stage": 5,
+          "journal": "The College of Winterhold puts its public lessons on the timetable. I've heard there are other examinations.",
+          "objectives": [
+            {
+              "text": "Talk to Faralda on the College bridge",
+              "target": "faralda",
+              "index": 5
+            }
+          ]
+        },
+        {
+          "stage": 10,
+          "journal": "Faralda set me an unofficial test on the bridge. The College still expects its usual admission spell. Once I've attended my first lesson, I can ask Mirabelle about the additional programme.",
+          "objectives": [
+            {
+              "text": "Ask Mirabelle Ervine about the additional programme",
+              "target": "mirabelle-ervine",
+              "index": 10
+            }
+          ]
+        },
+        {
+          "stage": 20,
+          "journal": "Mirabelle entered my specialty in the private ledger. Faralda has the first Destruction ticket.",
+          "objectives": [
+            {
+              "text": "Ask Faralda for the Destruction practical (at night, in the Hall of the Elements or the dormitory)",
+              "target": "faralda",
+              "index": 20
+            }
+          ]
+        },
+        {
+          "stage": 30,
+          "journal": "Faralda has entered my Destruction mark. Colette has the next ticket; she works in the Arcanaeum by day. Apparently someone in the Hall of the Elements has started taking bets on how long her candidates last.",
+          "objectives": [
+            {
+              "text": "Ask Colette for the Restoration practical (in the Arcanaeum, by day)",
+              "target": "colette-marence",
+              "index": 30
+            }
+          ]
+        },
+        {
+          "stage": 40,
+          "journal": "Colette has entered my Restoration mark. If I failed either lesson, Faralda will have a makeup exam for me after a few days, in the dormitory at night. Colette also keeps a chair free after class.",
+          "objectives": [
+            {
+              "text": "Talk to Colette after class (her room in the dormitory)",
+              "target": "colette-marence",
+              "index": 40
+            }
+          ]
+        },
+        {
+          "stage": 50,
+          "journal": "Faralda locked the door for my makeup examination. She brought a silvered ruler, three questions and a strap.",
+          "objectives": []
+        },
+        {
+          "stage": 60,
+          "journal": "I stayed with Colette until morning. We had tea in her room, and there was no ledger on the table.",
+          "objectives": []
+        }
+      ],
+      "starts": [
+        {
+          "id": "bridge",
+          "npc": "faralda",
+          "say": "What about a different kind of magic?",
+          "reply": "The wind is loud. It won't cover everything.",
+          "story": "osvg-col-gate",
+          "when": {
+            "stage": 5,
+            "quests": {
+              "Skyrim.esm|01F251": [
+                "<30"
+              ]
+            },
+            "flags": {
+              "osvg.col.gate": 0
+            }
+          },
+          "onEnd": {
+            "stage": 10,
+            "affection": {
+              "faralda": "-2"
+            }
+          },
+          "endings": {
+            "passed": {
+              "affection": {
+                "faralda": "+8"
+              }
+            }
+          },
+          "fids": {
+            "topic": "000802",
+            "info": "000803",
+            "branch": "000804",
+            "gate": "000805"
+          },
+          "refuse": "Not here. Out on the College bridge, where the wind covers things."
+        },
+        {
+          "id": "vouched",
+          "npc": "mirabelle-ervine",
+          "say": "Faralda said you'd have a place for me.",
+          "reply": "Did she? Sit down. Sign only the line I point to.",
+          "story": "osvg-col-enrolment",
+          "when": {
+            "stage": "<20",
+            "quests": {
+              "Skyrim.esm|01F251": ">=200"
+            },
+            "flags": {
+              "osvg.col.gate": 1
+            }
+          },
+          "onEnd": {
+            "stage": 20
+          },
+          "fids": {
+            "topic": "000806",
+            "info": "000807",
+            "branch": "000808",
+            "gate": "000809"
+          }
+        },
+        {
+          "id": "enrol",
+          "npc": "mirabelle-ervine",
+          "say": "Is there an additional programme?",
+          "reply": "There is. Leave the door as you found it.",
+          "story": "osvg-col-enrolment",
+          "when": {
+            "stage": "<20",
+            "quests": {
+              "Skyrim.esm|01F251": ">=200"
+            },
+            "flags": {
+              "osvg.col.gate": "!=1"
+            }
+          },
+          "onEnd": {
+            "stage": 20
+          },
+          "fids": {
+            "topic": "00080A",
+            "info": "00080B",
+            "branch": "00080C",
+            "gate": "00080D"
+          }
+        },
+        {
+          "id": "destruction",
+          "npc": "faralda",
+          "say": "I'd like my Destruction ticket.",
+          "reply": "Good. Leave the practice staff where it is.",
+          "story": "osvg-col-destruction",
+          "when": {
+            "stage": 20,
+            "flags": {
+              "osvg.col.gate": "!=2"
+            },
+            "affection": "<8"
+          },
+          "onEnd": {
+            "stage": 30
+          },
+          "fids": {
+            "topic": "00080E",
+            "info": "00080F",
+            "branch": "000810",
+            "gate": "000811"
+          },
+          "refuse": "Not here. The Hall of the Elements or the dormitory, after dark."
+        },
+        {
+          "id": "destruction-hard",
+          "npc": "faralda",
+          "say": "I'm here for the ticket. About the bridge...",
+          "reply": "Yes, I remember. Shut the door.",
+          "story": "osvg-col-destruction-hard",
+          "when": {
+            "stage": 20,
+            "flags": {
+              "osvg.col.gate": 2
+            }
+          },
+          "onEnd": {
+            "stage": 30
+          },
+          "fids": {
+            "topic": "000812",
+            "info": "000813",
+            "branch": "000814",
+            "gate": "000815"
+          },
+          "refuse": "Not here. The dormitory, after dark. Shut the door behind you."
+        },
+        {
+          "id": "restoration",
+          "npc": "colette-marence",
+          "say": "May I try the Restoration practical?",
+          "reply": "Yes. I have a fresh page for you.",
+          "story": "osvg-col-restoration",
+          "when": {
+            "stage": 30
+          },
+          "onEnd": {
+            "stage": 40
+          },
+          "fids": {
+            "topic": "000816",
+            "info": "000817",
+            "branch": "000818"
+          },
+          "refuse": "Not now. I keep the Restoration practical for the Arcanaeum, in the daytime."
+        },
+        {
+          "id": "retake-dawn",
+          "on": "hour",
+          "at": 6,
+          "cooldown": 20,
+          "when": {
+            "stage": ">=30",
+            "flags": {
+              "osvg.col.retake.pending": 1,
+              "osvg.col.retake.dawns": "<4"
+            }
+          },
+          "onEnd": {
+            "flags": {
+              "osvg.col.retake.dawns": "+1"
+            }
+          },
+          "fids": {
+            "effect": "000819",
+            "gate": "00081A",
+            "cooldown": "00081B"
+          }
+        },
+        {
+          "id": "retake",
+          "npc": "faralda",
+          "say": "I'm back for the makeup exam.",
+          "reply": "Good. I sharpened the questions. And the ruler.",
+          "story": "osvg-col-retake",
+          "cooldown": 72,
+          "when": {
+            "stage": [
+              ">=40",
+              "<60"
+            ],
+            "flags": {
+              "osvg.col.retake.pending": 1,
+              "osvg.col.retake.dawns": ">=4"
+            }
+          },
+          "onEnd": {
+            "stage": 50
+          },
+          "fids": {
+            "topic": "00081C",
+            "info": "00081D",
+            "branch": "00081E",
+            "gate": "00081F",
+            "cooldown": "000820"
+          },
+          "refuse": "Not here. The dormitory, after dark."
+        },
+        {
+          "id": "after-class",
+          "npc": "colette-marence",
+          "say": "May I sit with you after class?",
+          "reply": "Nobody usually stays. I can clear a chair.",
+          "story": "osvg-col-after-class",
+          "cooldown": "once",
+          "when": {
+            "stage": ">=40"
+          },
+          "onEnd": {
+            "affection": {
+              "colette-marence": "+30"
+            },
+            "flags": {
+              "osvg.col.colette.visited": 1
+            }
+          },
+          "fids": {
+            "topic": "000821",
+            "info": "000822",
+            "branch": "000823",
+            "cooldown": "000824"
+          },
+          "refuse": "Not here. Come to my room in the dormitory."
+        },
+        {
+          "id": "soft-night",
+          "npc": "colette-marence",
+          "say": "Shall I come back for tea tonight?",
+          "reply": "Come now. I've been talking myself out of it since yesterday, and I've lost.",
+          "story": "osvg-col-soft-night",
+          "cooldown": "once",
+          "when": {
+            "stage": ">=40",
+            "affection": ">=30",
+            "flags": {
+              "osvg.col.colette.visited": 2
+            }
+          },
+          "onEnd": {
+            "stage": 60
+          },
+          "fids": {
+            "topic": "000825",
+            "info": "000826",
+            "branch": "000827",
+            "cooldown": "000828",
+            "gate": "00082F"
+          },
+          "refuse": "Not yet. My room in the dormitory, after dark."
+        },
+        {
+          "id": "destruction-vouched",
+          "npc": "faralda",
+          "say": "You said you'd vouch for me. I'm here for the ticket.",
+          "reply": "I did. My name is on you now. Embarrass me and I'll take it back in front of Mirabelle.",
+          "story": "osvg-col-destruction",
+          "when": {
+            "stage": 20,
+            "flags": {
+              "osvg.col.gate": "!=2"
+            },
+            "affection": ">=8"
+          },
+          "onEnd": {
+            "stage": 30
+          },
+          "fids": {
+            "topic": "000829",
+            "info": "00082A",
+            "branch": "00082B",
+            "gate": "00082C"
+          },
+          "refuse": "Not here. The Hall of the Elements or the dormitory, after dark."
+        },
+        {
+          "id": "retake-late",
+          "npc": "faralda",
+          "say": "I'm back for the makeup exam.",
+          "reply": "Good. I sharpened the questions. And the ruler.",
+          "story": "osvg-col-retake",
+          "cooldown": 72,
+          "when": {
+            "stage": ">=60",
+            "flags": {
+              "osvg.col.retake.pending": 1,
+              "osvg.col.retake.dawns": ">=4"
+            }
+          },
+          "onEnd": {},
+          "fids": {
+            "topic": "000830",
+            "info": "000831",
+            "branch": "000832",
+            "gate": "000833",
+            "cooldown": "000834"
+          },
+          "refuse": "Not here. The dormitory, after dark."
+        },
+        {
+          "id": "colette-dawn",
+          "on": "hour",
+          "at": 6,
+          "cooldown": "once",
+          "when": {
+            "stage": ">=40",
+            "flags": {
+              "osvg.col.colette.visited": 1
+            }
+          },
+          "onEnd": {
+            "flags": {
+              "osvg.col.colette.visited": 2
+            }
+          },
+          "fids": {
+            "effect": "000835",
+            "gate": "000836",
+            "cooldown": "000837"
+          }
+        },
+        {
+          "id": "conjuration-spec",
+          "npc": "phinis-gestor",
+          "say": "Mirabelle says you have my practical.",
+          "reply": "I have a contract and a piece of chalk. Sit. Read nothing aloud.",
+          "story": "osvg-col-conj-contract",
+          "when": {
+            "stage": ">=20",
+            "flags": {
+              "osvg.col.spec": 3,
+              "osvg.col.conj.contract": 0
+            }
+          },
+          "onEnd": {
+            "quests": {
+              "conjuration": 10
+            }
+          },
+          "fids": {
+            "topic": "000838",
+            "info": "000839",
+            "branch": "00083A",
+            "gate": "00083B"
+          },
+          "refuse": "Not now. Come back after dark."
+        },
+        {
+          "id": "conjuration",
+          "npc": "phinis-gestor",
+          "say": "Do you set a Conjuration practical?",
+          "reply": "For anyone who can hold a quill and keep their nerve. Sit. Sign carefully.",
+          "story": "osvg-col-conj-contract",
+          "when": {
+            "stage": ">=40",
+            "flags": {
+              "osvg.col.spec": "!=3",
+              "osvg.col.conj.contract": 0
+            }
+          },
+          "onEnd": {
+            "quests": {
+              "conjuration": 10
+            }
+          },
+          "fids": {
+            "topic": "00083C",
+            "info": "00083D",
+            "branch": "00083E",
+            "gate": "00083F"
+          },
+          "refuse": "Not now. Come back after dark."
+        },
+        {
+          "id": "f-drevis",
+          "npc": "drevis-neloren",
+          "say": "Teach me to vanish properly.",
+          "reply": "Properly? Sit with me. Cast it, and don't stop casting, whatever I do.",
+          "story": "osvg-col-f-drevis",
+          "when": {
+            "stage": ">=30",
+            "pairing": "MF",
+            "flags": {
+              "osvg.col.f.drevis": 0
+            }
+          },
+          "onEnd": {
+            "flags": {
+              "osvg.col.f.drevis": 1
+            }
+          },
+          "endings": {
+            "handoff": {
+              "globals": {
+                "GuildOverhaul.esp|000817": 3,
+                "GuildOverhaul.esp|000818": -1
+              },
+              "quests": {
+                "GuildOverhaul.esp|000829": 330
+              }
+            }
+          },
+          "fids": {
+            "topic": "00086D",
+            "info": "00086E",
+            "branch": "00086F",
+            "gate": "000870"
+          },
+          "refuse": "Not here. Find me in the Arcanaeum."
+        },
+        {
+          "id": "f-urag",
+          "npc": "urag-gro-shub",
+          "say": "I heard you keep a ledger of noise.",
+          "reply": "I do. You're in it. Come here and see what you owe.",
+          "story": "osvg-col-f-urag",
+          "when": {
+            "stage": ">=30",
+            "pairing": "MF",
+            "flags": {
+              "osvg.col.f.urag": 0,
+              "osvg.col.urag.heard": 1
+            }
+          },
+          "endings": {
+            "bored": {
+              "flags": {
+                "osvg.col.f.urag": 1
+              }
+            },
+            "closing": {
+              "flags": {
+                "osvg.col.f.urag": 2
+              }
+            }
+          },
+          "onEnd": {},
+          "fids": {
+            "topic": "000871",
+            "info": "000872",
+            "branch": "000873",
+            "gate": "000874"
+          },
+          "refuse": "The ledger is in the Arcanaeum. After dark."
+        },
+        {
+          "id": "f-urag-retake",
+          "npc": "urag-gro-shub",
+          "say": "I need the reading for my retake.",
+          "reply": "The Arcanaeum is closed. For you it's open. There's a fee.",
+          "story": "osvg-col-f-urag",
+          "when": {
+            "stage": ">=30",
+            "pairing": "MF",
+            "flags": {
+              "osvg.col.f.urag": 0,
+              "osvg.col.urag.heard": 0,
+              "osvg.col.retake.pending": 1
+            }
+          },
+          "endings": {
+            "bored": {
+              "flags": {
+                "osvg.col.f.urag": 1
+              }
+            },
+            "closing": {
+              "flags": {
+                "osvg.col.f.urag": 2
+              }
+            }
+          },
+          "onEnd": {},
+          "fids": {
+            "topic": "000875",
+            "info": "000876",
+            "branch": "000877",
+            "gate": "000878"
+          },
+          "refuse": "The reading is in the Arcanaeum. After dark."
+        },
+        {
+          "id": "f-jzargo-dare",
+          "npc": "jzargo",
+          "say": "I watched your sparks. You think you're faster than me?",
+          "reply": "J'zargo is faster than everyone. Ask the practice dummies. Tonight, after eight, below the courtyard. Bring five septims.",
+          "when": {
+            "stage": ">=40",
+            "pairing": "MF",
+            "flags": {
+              "osvg.col.f.jz": 0
+            },
+            "globals": {
+              "GuildOverhaul.esp|000833": 0
+            }
+          },
+          "onEnd": {
+            "flags": {
+              "osvg.col.f.jz.dare": 1,
+              "osvg.col.f.jz.midden": 1
+            },
+            "globals": {
+              "GuildOverhaul.esp|000817": 2,
+              "GuildOverhaul.esp|000818": 3
+            },
+            "quests": {
+              "GuildOverhaul.esp|000829": 300
+            }
+          },
+          "fids": {
+            "topic": "000879",
+            "info": "00087A",
+            "branch": "00087B",
+            "gate": "00087C"
+          }
+        },
+        {
+          "id": "f-jzargo",
+          "npc": "jzargo",
+          "say": "Five septims. Ready when you are, cat.",
+          "reply": "J'zargo has been ready since noon. Tonight somebody runs. We'll see who.",
+          "story": "osvg-col-f-jzargo",
+          "when": {
+            "stage": ">=40",
+            "pairing": "MF",
+            "flags": {
+              "osvg.col.f.jz.dare": 1,
+              "osvg.col.f.jz": 0
+            },
+            "globals": {
+              "GuildOverhaul.esp|000833": 1
+            }
+          },
+          "onEnd": {
+            "globals": {
+              "GuildOverhaul.esp|000817": 2,
+              "GuildOverhaul.esp|000818": -1
+            },
+            "quests": {
+              "GuildOverhaul.esp|000829": 300
+            }
+          },
+          "fids": {
+            "topic": "00087D",
+            "info": "00087E",
+            "branch": "00087F",
+            "gate": "000880"
+          },
+          "refuse": "Tonight, I said. Down in the Midden, after dark."
+        },
+        {
+          "id": "f-enthir-ask",
+          "npc": "enthir",
+          "say": "I hear you sell certainty.",
+          "reply": "Wholesale. Not here. My room, after supper. Come thirsty.",
+          "when": {
+            "stage": ">=40",
+            "pairing": "MF",
+            "flags": {
+              "osvg.col.f.enthir.ask": 0
+            }
+          },
+          "onEnd": {
+            "flags": {
+              "osvg.col.f.enthir.ask": 1
+            }
+          },
+          "fids": {
+            "topic": "000881",
+            "info": "000882",
+            "branch": "000883",
+            "gate": "000884"
+          }
+        },
+        {
+          "id": "f-enthir",
+          "npc": "enthir",
+          "say": "I've come to negotiate.",
+          "reply": "Everyone does, eventually. Close the door. The wine's poured.",
+          "story": "osvg-col-f-enthir",
+          "when": {
+            "stage": ">=40",
+            "pairing": "MF",
+            "flags": {
+              "osvg.col.f.enthir.ask": 1,
+              "osvg.col.f.enthir": 0
+            }
+          },
+          "onEnd": {
+            "flags": {
+              "osvg.col.cheat": 1,
+              "osvg.col.f.enthir": 1
+            }
+          },
+          "fids": {
+            "topic": "000885",
+            "info": "000886",
+            "branch": "000887",
+            "gate": "000888"
+          },
+          "refuse": "My room, after dark. Not here."
+        },
+        {
+          "id": "f-onmund-ask",
+          "npc": "onmund",
+          "say": "Your flames are wobbling again. Half the Hall can see it.",
+          "reply": "I know. It's you. Would you... have supper with me? In my room. Tonight. If that's not strange.",
+          "when": {
+            "stage": ">=40",
+            "pairing": "MF",
+            "flags": {
+              "osvg.col.f.onmund.ask": 0
+            }
+          },
+          "onEnd": {
+            "flags": {
+              "osvg.col.f.onmund.ask": 1
+            }
+          },
+          "fids": {
+            "topic": "000889",
+            "info": "00088A",
+            "branch": "00088B",
+            "gate": "00088C"
+          }
+        },
+        {
+          "id": "f-onmund",
+          "npc": "onmund",
+          "say": "I'm here for supper.",
+          "reply": "I burnt the bread. Come in anyway. Please.",
+          "story": "osvg-col-f-onmund",
+          "when": {
+            "stage": ">=40",
+            "pairing": "MF",
+            "flags": {
+              "osvg.col.f.onmund.ask": 1,
+              "osvg.col.f.onmund": 0
+            }
+          },
+          "onEnd": {
+            "flags": {
+              "osvg.col.f.onmund": 1
+            },
+            "affection": {
+              "onmund": "+30"
+            }
+          },
+          "fids": {
+            "topic": "00088D",
+            "info": "00088E",
+            "branch": "00088F",
+            "gate": "000890"
+          },
+          "refuse": "My room, tonight. Not here."
+        }
+      ],
+      "fids": {
+        "quest": "000800",
+        "view": "000801"
+      },
+      "aliases": {
+        "faralda": 0,
+        "colette-marence": 1,
+        "mirabelle-ervine": 2
+      }
+    },
+    "conjuration": {
+      "title": "The Contract Practical",
+      "type": "side",
+      "startsWithGame": false,
+      "stages": [
+        {
+          "stage": 10,
+          "journal": "I signed three clauses of Phinis's contract and let three go. Something is standing in his chalk circle now, and Phinis has a fresh notebook open.",
+          "objectives": [
+            {
+              "text": "Face what stands in Phinis's circle",
+              "target": "phinis-gestor",
+              "index": 10
+            }
+          ]
+        },
+        {
+          "stage": 20,
+          "journal": "I never signed a term. The circle didn't dim, and the dremora didn't reach for its armour. The dismissal is written in the margin of the contract, if I want to try it.",
+          "objectives": [
+            {
+              "text": "Dismiss the dremora in Phinis's circle",
+              "target": "phinis-gestor",
+              "index": 20
+            }
+          ]
+        },
+        {
+          "stage": 30,
+          "journal": "The circle is cold and the dremora is gone. Whatever Phinis saw, my Conjuration mark is his to enter now.",
+          "complete": true,
+          "objectives": []
+        }
+      ],
+      "starts": [
+        {
+          "id": "term-she",
+          "npc": "dremora",
+          "stories": [
+            "osvg-col-conj-she-taken",
+            "osvg-col-conj-she-lead"
+          ],
+          "when": {
+            "stage": 10,
+            "pairing": "MF",
+            "flags": {
+              "osvg.col.conj.summoned": 1,
+              "osvg.col.pact.dawn": 1
+            }
+          },
+          "onEnd": {
+            "stage": 30,
+            "quests": {
+              "GuildOverhaul.esp|000829": 340
+            },
+            "flags": {
+              "osvg.do": 120,
+              "osvg.arg.school": 3,
+              "osvg.col.conj.summoned": 0
+            }
+          },
+          "say": "The terms are signed. Let us begin.",
+          "reply": "Mortal ink, mortal flesh. Come here and pay what you wrote.",
+          "fids": {
+            "topic": "000855",
+            "info": "000856",
+            "branch": "000857",
+            "gate": "000858"
+          }
+        },
+        {
+          "id": "term-he",
+          "npc": "dremora-2",
+          "stories": [
+            "osvg-col-conj-he-taken",
+            "osvg-col-conj-he-lead"
+          ],
+          "when": {
+            "stage": 10,
+            "pairing": "MF",
+            "flags": {
+              "osvg.col.conj.summoned": 1,
+              "osvg.col.pact.dawn": 1
+            }
+          },
+          "onEnd": {
+            "stage": 30,
+            "quests": {
+              "GuildOverhaul.esp|000829": 340
+            },
+            "flags": {
+              "osvg.do": 120,
+              "osvg.arg.school": 3,
+              "osvg.col.conj.summoned": 0
+            }
+          },
+          "say": "The terms are signed. Let us begin.",
+          "reply": "Your ink is dry. Now let us see if the rest of you keeps its word.",
+          "fids": {
+            "topic": "000859",
+            "info": "00085A",
+            "branch": "00085B",
+            "gate": "00085C"
+          }
+        },
+        {
+          "id": "noterm-she",
+          "npc": "dremora",
+          "stories": [
+            "osvg-col-conj-she-taken",
+            "osvg-col-conj-she-lead"
+          ],
+          "when": {
+            "stage": 10,
+            "pairing": "MF",
+            "flags": {
+              "osvg.col.conj.summoned": 1,
+              "osvg.col.pact.dawn": 0
+            }
+          },
+          "onEnd": {
+            "stage": 20,
+            "flags": {
+              "osvg.col.conj.overtime": 1,
+              "osvg.col.conj.summoned": 0
+            }
+          },
+          "say": "Let us begin.",
+          "reply": "You left dawn out of the contract. Careless. I intend to enjoy that.",
+          "fids": {
+            "topic": "00085D",
+            "info": "00085E",
+            "branch": "00085F",
+            "gate": "000860"
+          }
+        },
+        {
+          "id": "noterm-he",
+          "npc": "dremora-2",
+          "stories": [
+            "osvg-col-conj-he-taken",
+            "osvg-col-conj-he-lead"
+          ],
+          "when": {
+            "stage": 10,
+            "pairing": "MF",
+            "flags": {
+              "osvg.col.conj.summoned": 1,
+              "osvg.col.pact.dawn": 0
+            }
+          },
+          "onEnd": {
+            "stage": 20,
+            "flags": {
+              "osvg.col.conj.overtime": 1,
+              "osvg.col.conj.summoned": 0
+            }
+          },
+          "say": "Let us begin.",
+          "reply": "No dawn in the terms. You will learn what that costs before the candles do.",
+          "fids": {
+            "topic": "000861",
+            "info": "000862",
+            "branch": "000863",
+            "gate": "000864"
+          }
+        },
+        {
+          "id": "overtime-she",
+          "npc": "dremora",
+          "stories": [
+            "osvg-col-conj-she-overtime-word",
+            "osvg-col-conj-she-overtime"
+          ],
+          "when": {
+            "stage": 20,
+            "pairing": "MF",
+            "flags": {
+              "osvg.col.conj.overtime": 1
+            }
+          },
+          "onEnd": {
+            "stage": 30,
+            "quests": {
+              "GuildOverhaul.esp|000829": 340
+            },
+            "flags": {
+              "osvg.do": 120,
+              "osvg.arg.school": 3,
+              "osvg.col.conj.overtime": 0
+            }
+          },
+          "say": "Enough. I dismiss you.",
+          "reply": "Do you? Say it again. Slower.",
+          "fids": {
+            "topic": "000865",
+            "info": "000866",
+            "branch": "000867",
+            "gate": "000868"
+          }
+        },
+        {
+          "id": "overtime-he",
+          "npc": "dremora-2",
+          "stories": [
+            "osvg-col-conj-he-overtime-word",
+            "osvg-col-conj-he-overtime"
+          ],
+          "when": {
+            "stage": 20,
+            "pairing": "MF",
+            "flags": {
+              "osvg.col.conj.overtime": 1
+            }
+          },
+          "onEnd": {
+            "stage": 30,
+            "quests": {
+              "GuildOverhaul.esp|000829": 340
+            },
+            "flags": {
+              "osvg.do": 120,
+              "osvg.arg.school": 3,
+              "osvg.col.conj.overtime": 0
+            }
+          },
+          "say": "Enough. I dismiss you.",
+          "reply": "Then make me go, summoner.",
+          "fids": {
+            "topic": "000869",
+            "info": "00086A",
+            "branch": "00086B",
+            "gate": "00086C"
+          }
+        }
+      ],
+      "fids": {
+        "quest": "000840",
+        "view": "000841",
+        "perk": "000842"
+      },
+      "aliases": {
+        "phinis-gestor": 0
+      }
+    }
+  },
+  "nextFormId": "000892"
+}

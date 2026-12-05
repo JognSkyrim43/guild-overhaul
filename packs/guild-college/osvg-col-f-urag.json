@@ -1,0 +1,638 @@
+{
+  "osvg-col-f-urag": {
+    "title": "Overdue",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "urag": {
+        "id": "Skyrim.esm|01C193"
+      }
+    },
+    "setup": {
+      "furniture": {
+        "type": "table"
+      },
+      "auto": false,
+      "positions": [
+        "urag",
+        "player"
+      ]
+    },
+    "requires": {
+      "hour": [
+        20,
+        6
+      ],
+      "where": {
+        "places": [
+          "Skyrim.esm|01EB79"
+        ],
+        "indoors": true
+      }
+    },
+    "start": "ledger",
+    "beats": {
+      "ledger": {
+        "scene": "OStimTable2PStandingLeaningMF",
+        "climax": {
+          "player": "hold",
+          "urag": "hold"
+        },
+        "excitement": {
+          "player": 10,
+          "urag": 10
+        },
+        "next": "terms",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The Arcanaeum is dark except for the lamp on Urag's counter. He waits until the door shuts behind you, then lays a copy of the ledger on the wood and turns it round so you can read your own name."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.urag.heard": 1,
+                "osvg.col.f.drevis.loud": 1
+              }
+            },
+            "who": "urag",
+            "text": "You were loud in the Illusion stacks. With Neloren. I wrote it down."
+          },
+          {
+            "who": "urag",
+            "text": "Neloren's chair was creaking for an hour. Nobody sitting in it, either. I wrote it down.",
+            "requires": {
+              "flags": {
+                "osvg.col.urag.heard": 1,
+                "osvg.col.f.drevis.loud": 0
+              }
+            }
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.urag.heard": 0
+              }
+            },
+            "who": "urag",
+            "text": "Faralda's had you back for a retake. You were loud on the stairs after. I wrote it down."
+          },
+          {
+            "who": "urag",
+            "text": "Noise in my library is five points. You owe me more points than you've got."
+          },
+          {
+            "who": "player",
+            "text": "(He isn't angry. That's worse. He's patient, like he's been waiting weeks to do this.)"
+          }
+        ]
+      },
+      "terms": {
+        "prompt": "Your terms?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He comes round the counter and stands close, huge and quiet, smelling of ink and old leather. He takes a heavy book off the returns pile and weighs it in his hand."
+          },
+          {
+            "who": "urag",
+            "text": "Here's how you pay. Every sound you make, you get this. I count them. You don't speak unless I ask you something."
+          },
+          {
+            "who": "player",
+            "text": "And if I don't make a sound?"
+          },
+          {
+            "who": "urag",
+            "text": "Then you've learned something. Rare, in this place."
+          },
+          {
+            "who": "player",
+            "text": "Then fine me. Bend me over your counter and fine me."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Bargain",
+            "next": "bargain",
+            "sets": {
+              "osvg.col.f.urag.allow": 3
+            }
+          },
+          {
+            "text": "As it is",
+            "next": "asis"
+          }
+        ]
+      },
+      "bargain": {
+        "next": "spank",
+        "say": [
+          {
+            "who": "player",
+            "text": "Three. Give me three sounds free."
+          },
+          {
+            "who": "urag",
+            "text": "Three. Then the book. Don't waste them on gasping."
+          },
+          {
+            "who": "player",
+            "text": "(Three sounds. I can already feel all three of them sitting in my throat.)"
+          }
+        ]
+      },
+      "asis": {
+        "next": "spank",
+        "say": [
+          {
+            "who": "player",
+            "text": "As it is. Not one sound."
+          },
+          {
+            "who": "narrator",
+            "text": "His brows go up a fraction. It's the first expression you've ever seen on his face."
+          },
+          {
+            "who": "urag",
+            "text": "Bold. We'll see."
+          }
+        ]
+      },
+      "spank": {
+        "scene": "AnubsAnubCounter-1",
+        "fallback": "OStimTable2PBehindMF",
+        "undress": {
+          "player": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "player": 25,
+          "urag": 20
+        },
+        "next": "wet",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He bends you over the counter, forearms flat on the wood, and hauls your robe up over your hips. His big hand closes on your bare ass and squeezes, the way he'd test the binding of a book."
+          },
+          {
+            "who": "narrator",
+            "text": "Then the book comes down. The leather cover cracks across both cheeks and the sound bounces off the shelves."
+          },
+          {
+            "expression": "spank",
+            "who": "player",
+            "text": "(One. Don't make a sound. Two. Gods, it stings. Three. My cunt's throbbing in time with it.)"
+          },
+          {
+            "who": "urag",
+            "text": "You're counting. I can see your lips move. Count quieter."
+          },
+          {
+            "who": "player",
+            "text": "Harder. That's one, isn't it.",
+            "requires": {
+              "flags": {
+                "osvg.col.f.urag.allow": 0
+              }
+            }
+          },
+          {
+            "who": "narrator",
+            "text": "He lays the next ones lower, where your ass meets your thighs, until the skin there is hot and swollen and your knees knock the counter."
+          }
+        ]
+      },
+      "wet": {
+        "scene": "AnubsAnubCounter-2",
+        "fallback": "OStimTable2PBehindMF",
+        "excitement": {
+          "player": 40,
+          "urag": 30
+        },
+        "next": "throat",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He sets the book down by your face. Then his fingers slide between your legs and push into you, two thick fingers at once, and find you soaking."
+          },
+          {
+            "who": "urag",
+            "text": "Hm. Wet. Over a book."
+          },
+          {
+            "who": "player",
+            "text": "(Shame burns hotter than the welts. I'm furious. I'm dripping on his fingers. I'm both at once and he can see it.)"
+          },
+          {
+            "who": "narrator",
+            "text": "He fucks you slowly with his fingers, his eyes on your mouth, waiting for a sound, his other hand braced on the counter. The slick sound your cunt makes is the loudest thing in the room."
+          },
+          {
+            "who": "urag",
+            "text": "Your cunt's louder than you are."
+          },
+          {
+            "who": "urag",
+            "text": "That noise isn't yours. I'll let it go."
+          }
+        ]
+      },
+      "throat": {
+        "scene": "BillyyCounthideblow-3",
+        "fallback": "OStimTable2PStandingLeaningMF",
+        "undress": {
+          "urag": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "player": 50,
+          "urag": 45
+        },
+        "next": "spit",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He pulls you upright and puts you down under the counter, sitting on the floor in the dark between its legs, where nobody coming in could see you. Then he opens his trousers."
+          },
+          {
+            "who": "narrator",
+            "text": "His cock is thick and heavy and darker than the rest of him. He takes the back of your head in one hand and pushes it into your mouth."
+          },
+          {
+            "who": "urag",
+            "text": "Libraries are for reading. You're for this."
+          },
+          {
+            "who": "player",
+            "text": "(He doesn't stop at my lips. He keeps going until my nose is in his belly and my throat is stuffed full of him.)"
+          },
+          {
+            "who": "urag",
+            "text": "Take it to the root. Quietly."
+          },
+          {
+            "who": "narrator",
+            "text": "He holds you there. You gag on him and he waits it out, palm firm on the back of your skull, while your own hand creeps down between your legs."
+          }
+        ]
+      },
+      "spit": {
+        "scene": "BillyyCounthideblow-4",
+        "fallback": "OStimTable2PStandingLeaningMF",
+        "excitement": {
+          "player": 60,
+          "urag": 60
+        },
+        "next": "counter",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He braces his forearms on the counter and fucks your mouth in short, hard strokes. Spit runs down your chin, down your throat, over your tits."
+          },
+          {
+            "who": "urag",
+            "text": "Suck. Don't hum."
+          },
+          {
+            "who": "narrator",
+            "text": "He pulls out, spits on your face, and pushes back in. You rub your clit faster."
+          },
+          {
+            "who": "urag",
+            "text": "Look at that. A scholar."
+          },
+          {
+            "who": "player",
+            "text": "(I should hate that. My fingers are soaked. I'm grinding on my own hand under his counter like a bitch in heat.)"
+          }
+        ]
+      },
+      "counter": {
+        "scene": "AnubsAfARoundtableMissionary-5",
+        "fallback": "OStimTable2PStandingSittingMF",
+        "undress": {
+          "player": "all"
+        },
+        "excitement": {
+          "player": 70,
+          "urag": 65
+        },
+        "next": "mark",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He drags you out and lays you on your back on the counter, across the open ledger, and takes your waist in both hands. You grab the edges of the wood."
+          },
+          {
+            "who": "narrator",
+            "text": "He pushes into you slowly. You feel every bit of him spread you."
+          },
+          {
+            "who": "urag",
+            "text": "Now I count. Out loud."
+          },
+          {
+            "who": "player",
+            "text": "Deeper. Harder. Fuck.",
+            "requires": {
+              "flags": {
+                "osvg.col.f.urag.allow": 3
+              }
+            }
+          },
+          {
+            "who": "urag",
+            "text": "Three words. Wasted well. Now the count.",
+            "requires": {
+              "flags": {
+                "osvg.col.f.urag.allow": 3
+              }
+            }
+          },
+          {
+            "who": "narrator",
+            "text": "When a sound gets out of you, he says the number, flat as a library stamp. \"One.\" A stroke. \"Two.\""
+          },
+          {
+            "who": "player",
+            "text": "(He's so deep. I bite my tongue. A noise comes out of my nose anyway.)"
+          },
+          {
+            "who": "urag",
+            "text": "Three."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.f.urag.allow": 3
+              }
+            },
+            "who": "narrator",
+            "text": "His palm cracks down on your thigh, where the welts are, without breaking rhythm. \"Four.\""
+          }
+        ]
+      },
+      "mark": {
+        "scene": "AnubsATable-6",
+        "fallback": "OStimTable2PStandingSittingMF",
+        "excitement": {
+          "player": 85,
+          "urag": 80
+        },
+        "prompt": "He's watching your mouth.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "A moan tears out of you, long and helpless. Urag reaches for his quill without breaking rhythm and draws a black line in the ledger next to your head."
+          },
+          {
+            "who": "narrator",
+            "text": "Then he hooks his arms under your legs, lifts your hips off the wood and fucks you hard and deep, the whole counter thudding against the floor."
+          },
+          {
+            "who": "narrator",
+            "text": "He slides the book under your head like a pillow. Within reach."
+          },
+          {
+            "who": "urag",
+            "text": "Noise. Marked. Now we'll find out what else you are."
+          },
+          {
+            "who": "player",
+            "text": "Fuck. Mark it. Mark every one."
+          },
+          {
+            "who": "player",
+            "text": "(I'm going to come on his counter. The ink's still wet. If I turn my head I'll have my own name on my cheek.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Bite the book",
+            "next": "bite",
+            "sets": {
+              "osvg.col.f.urag.quiet": 1
+            }
+          },
+          {
+            "text": "Moan on purpose",
+            "next": "moan"
+          }
+        ]
+      },
+      "bite": {
+        "excitement": {
+          "player": 100
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You grab the book he beat you with and bite down on its spine. The leather fills your mouth."
+          },
+          {
+            "who": "player",
+            "text": "(Not a sound. Not one. Bite.)"
+          }
+        ],
+        "next": "bite-c",
+        "scene": "AnubsAfARoundtableMissionary-4",
+        "fallback": "OStimTable2PStandingSittingMF"
+      },
+      "bite-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come like that, silent, your cunt clenching around his cock in long wet spasms, tears running into your hair, the book creaking between your teeth."
+          },
+          {
+            "who": "urag",
+            "text": "Silent at the end. Hm."
+          },
+          {
+            "who": "player",
+            "text": "(He sounds disappointed. Good. Let him be disappointed.)"
+          }
+        ],
+        "next": "finish"
+      },
+      "moan": {
+        "scene": "AnubsAnubCounter-4",
+        "fallback": "OStimTable2PBehindMF",
+        "excitement": {
+          "player": 100
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You look him in the eye and moan. Loud. On purpose. It rings off the dome."
+          },
+          {
+            "who": "narrator",
+            "text": "He pulls out, turns you over the counter, grips your waist and slams back in from behind, so hard the inkpot rattles across the wood."
+          },
+          {
+            "who": "player",
+            "text": "Fuck me, librarian. Put it in the ledger."
+          },
+          {
+            "who": "urag",
+            "text": "Good. Louder. Let the whole Hall hear what you're for.",
+            "emotion": "angry"
+          }
+        ],
+        "next": "moan-c"
+      },
+      "moan-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come screaming into the counter, your cunt pulsing and gushing around him, every sound counted and none of them held back."
+          },
+          {
+            "who": "player",
+            "text": "(That's every point I'll ever have. Worth it.)"
+          }
+        ],
+        "next": "finish"
+      },
+      "finish": {
+        "scene": "AnubsAfARoundtable-1",
+        "fallback": "OStimTable2PBehindMF",
+        "climax": {
+          "urag": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He pulls out. You stay bent over the ledger, one hand braced on the wood, the other spreading your own ass for him, rolling your hips back. Your name is just below your hip. Behind you, you hear him stroking his wet cock."
+          },
+          {
+            "who": "player",
+            "text": "Go on. Come on my name. Make it official.",
+            "requires": {
+              "flags": {
+                "osvg.col.f.urag.quiet": 0
+              }
+            }
+          },
+          {
+            "who": "player",
+            "text": "(Come on my name. Go on. I won't say it out loud. I'll never say anything out loud again.)",
+            "requires": {
+              "flags": {
+                "osvg.col.f.urag.quiet": 1
+              }
+            }
+          }
+        ],
+        "next": "finish-c"
+      },
+      "finish-c": {
+        "climax": {
+          "urag": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He comes with a low grunt, thick ropes of it across your ass and down onto the page, splattering the ink of your name."
+          },
+          {
+            "who": "urag",
+            "text": "There. Now it's on record."
+          },
+          {
+            "who": "player",
+            "text": "(My name, under his come. He'll file that page. He'll file it.)"
+          }
+        ],
+        "next": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.f.urag.quiet": 1
+              }
+            },
+            "beat": "bored"
+          },
+          {
+            "beat": "closing"
+          }
+        ]
+      },
+      "bored": {
+        "scene": "OStimTable2PStandingLeaningMF",
+        "dress": "all",
+        "sets": {
+          "osvg.col.f.urag": 1
+        },
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He blots the page with a sheet of blotting paper and shuts the ledger."
+          },
+          {
+            "who": "urag",
+            "text": "Dull. Go to bed."
+          },
+          {
+            "who": "narrator",
+            "text": "In the morning there's a slip under your door in Urag's square hand: \"Fined. Unpaid. Bring it back.\""
+          },
+          {
+            "who": "player",
+            "text": "(Dull. He came on my name and called me dull. I'm coming back to make him take that back.)"
+          }
+        ]
+      },
+      "closing": {
+        "scene": "OStimTable2PStandingLeaningMF",
+        "dress": "all",
+        "sets": {
+          "osvg.col.f.urag": 2
+        },
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He shuts the ledger with your page still wet inside it, and puts out the lamp."
+          },
+          {
+            "who": "urag",
+            "text": "Closing time. Out."
+          },
+          {
+            "who": "narrator",
+            "text": "In the morning there's a slip under your door in Urag's square hand: \"Fined. Paid in full. Noise policy under review.\""
+          },
+          {
+            "who": "player",
+            "text": "(Under review. From Urag. I think that's a love letter.)"
+          }
+        ]
+      }
+    }
+  }
+}

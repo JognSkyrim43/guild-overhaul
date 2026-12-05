@@ -1,0 +1,7 @@
+/build/
+local.config.json
+__pycache__/
+*.pyc
+*.pex
+*.log
+.vs/

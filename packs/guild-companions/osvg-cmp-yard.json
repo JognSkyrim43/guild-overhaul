@@ -1,0 +1,1989 @@
+{
+ "osvg-cmp-yard": {
+  "title": "The Yard",
+  "pairing": "MF",
+  "trigger": "quest",
+  "cast": {
+   "aela": {
+    "id": "Skyrim.esm|01A696"
+   }
+  },
+  "setup": {
+   "furniture": false,
+   "auto": false,
+   "positions": [
+    "player",
+    "aela"
+   ]
+  },
+  "requires": {
+   "hour": [
+    20,
+    6
+   ],
+   "where": {
+    "places": [
+     "Skyrim.esm|01F877",
+     "Skyrim.esm|018A56"
+    ],
+    "indoors": false
+   }
+  },
+  "start": "porch",
+  "sets": {
+   "osvg.cmp.yard": 1,
+   "osvg.cmp.yard.with": 1
+  },
+  "beats": {
+   "porch": {
+    "scene": "OCR_MF_StandingConversationLoop",
+    "fallback": "OStim2PStandingApartMF",
+    "sets": {
+     "osvg.cmp.yard.chase": 0,
+     "osvg.cmp.yard.loud": 0
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Dusk over the training yard. The braziers on Jorrvaskr's porch are lit, the practice dummies have gone to shadows, and Aela is walking a slow circle round you like she's deciding where to bite."
+     },
+     {
+      "who": "aela",
+      "text": "Vilkas checked how you hold a sword. I'm more interested in how you smell when somebody runs you down."
+     },
+     {
+      "who": "narrator",
+      "text": "She leans into your collar and breathes in, unhurried, eyes half shut."
+     },
+     {
+      "who": "aela",
+      "text": "Ink. Ozone. Some mage had her hands on you not long ago. You washed. Not well enough.",
+      "requires": {
+       "flags": {
+        "osvg.col.gate": ">=1"
+       }
+      }
+     },
+     {
+      "who": "aela",
+      "text": "They made you one of us and you still smell like a whelp. I like that.",
+      "requires": {
+       "quest": {
+        "Skyrim.esm|06E803": ">=200"
+       }
+      }
+     },
+     {
+      "who": "player",
+      "text": "*Sweat, iron and pine. That's her. My cock's stiffening against my belt and she's close enough to smell that too.*"
+     }
+    ],
+    "next": "wager"
+   },
+   "wager": {
+    "scene": "OARE_HoldingChinKiss",
+    "fallback": "OStim2PStandingKissMF",
+    "excitement": {
+     "player": 15,
+     "aela": 10
+    },
+    "climax": {
+     "player": "hold",
+     "aela": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "From the porch steps Torvar raises his mug: \"Two septims on the whelp! Look at those legs. She'll never catch him.\" Njada, from the bench: \"Two says she has him before the stairs.\""
+     },
+     {
+      "who": "aela",
+      "text": "Hear that? They've priced you."
+     },
+     {
+      "who": "narrator",
+      "text": "She hooks a finger in your collar and draws it down over your collarbone, slow, the nail just scraping."
+     },
+     {
+      "who": "aela",
+      "text": "Down the steps to the Wind District, round the Gildergreen, back along the wall to the cliff behind the hall. Touch that wall before my hand touches you and you've won. Loser goes on their knees. Winner decides what the mouth is for."
+     },
+     {
+      "who": "player",
+      "text": "*She isn't joking. Her pupils are huge. Either way someone's mouth gets used behind Jorrvaskr tonight.*"
+     }
+    ],
+    "prompt": "She's already rolling her shoulders.",
+    "choices": [
+     {
+      "text": "Run for real",
+      "next": "run",
+      "sets": {
+       "osvg.cmp.yard.chase": 1,
+       "osvg.me.lead": "+1"
+      }
+     },
+     {
+      "text": "Let her catch you",
+      "next": "caught-run",
+      "sets": {
+       "osvg.cmp.yard.chase": 2,
+       "osvg.me.lead": "-1"
+      }
+     }
+    ]
+   },
+   "run": {
+    "scene": "OARE_HoldingGropingButt",
+    "fallback": "OStim2PStandingKissGropingButtMF",
+    "noBack": true,
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You take the steps three at a time. Torchlight, wet stone, a drunk singing to the Gildergreen. Behind you her boots make no sound at all. You only hear her breathing, close, then closer."
+     },
+     {
+      "who": "player",
+      "text": "*She expects the open road. I go left through the yard behind the Temple of Kynareth, over the low wall, through somebody's washing.*"
+     },
+     {
+      "who": "narrator",
+      "text": "You slap the cold wall under the cliff a heartbeat before her hand closes on your shoulder. She hits you full tilt, and you turn and catch her, both hands full of her arse, her hips jammed against yours."
+     },
+     {
+      "who": "aela",
+      "text": "The temple yard. You went through the priestess's herb beds. ...Good run."
+     },
+     {
+      "who": "player",
+      "text": "Knees, huntress. Your rules."
+     }
+    ],
+    "next": "won-kneel"
+   },
+   "won-kneel": {
+    "scene": "BillyyAkneelbj-2",
+    "fallback": "OStim2PKneelingBlowjobMF",
+    "undress": {
+     "player": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "player": 35
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Knees. And hands behind your back."
+     },
+     {
+      "who": "narrator",
+      "text": "She holds your eyes and sinks to the grass with no hurry, as if kneeling were her own idea. You pull her belt free and cinch her wrists behind her back, tight. Winner's right. She tests the knot once and her breath catches."
+     },
+     {
+      "who": "aela",
+      "text": "Trussed like a doe on a pole. Cheeky whelp."
+     },
+     {
+      "who": "narrator",
+      "text": "You unlace yourself and your cock springs out against her cheek. She can't touch it, so she licks it, once, from balls to tip, tongue flat and hot, then takes the head between her lips and sucks hard, cheeks hollowing."
+     },
+     {
+      "who": "aela",
+      "text": "Big, for a whelp. Let's see if you last longer than you ran."
+     },
+     {
+      "who": "player",
+      "text": "*Her mouth is a forge after the night air. Up on the porch somebody's laughing, twenty yards and one corner away.*"
+     },
+     {
+      "who": "player",
+      "text": "Slower. I won. I want to feel every inch go down."
+     }
+    ],
+    "next": "won-throat"
+   },
+   "won-throat": {
+    "scene": "BillyyAkneelbj-3",
+    "fallback": "OStim2PKneelingBlowjobMF",
+    "excitement": {
+     "player": 55
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You wind her braid round your fist and guide her down until her nose is in your hair and her throat flutters round the head of your cock."
+     },
+     {
+      "who": "narrator",
+      "text": "From the porch, Torvar's voice carries round the corner: \"Hear that? That's a whelp getting eaten. Pay up, Njada.\""
+     },
+     {
+      "who": "aela",
+      "text": "He thinks it's you making that noise."
+     },
+     {
+      "who": "player",
+      "text": "Then be louder. Let them work out whose mouth it is."
+     },
+     {
+      "who": "aela",
+      "text": "So fuck my mouth louder."
+     },
+     {
+      "who": "narrator",
+      "text": "She swallows you again, deliberately sloppy, spit running down your balls, the wet sounds slapping off the stone."
+     }
+    ],
+    "next": "won-side"
+   },
+   "won-side": {
+    "scene": "BillyyAside-2",
+    "fallback": "OStim2PSidewaysMF",
+    "undress": {
+     "aela": "all"
+    },
+    "excitement": {
+     "aela": 40,
+     "player": 60
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You pull her off her knees, yank her leathers down and put her on her side in the long grass under the cliff, wrists still belted behind her, one thigh hooked over your arm."
+     },
+     {
+      "who": "player",
+      "text": "On your side. I want to watch your face while I fuck you, and you can't do a thing about it."
+     },
+     {
+      "who": "narrator",
+      "text": "She's soaked. You push into her cunt in one long stroke and she bares her teeth at the sky, her bound hands clawing at nothing."
+     },
+     {
+      "who": "aela",
+      "text": "Ah. There. Fuck me like you mean to keep the septim."
+     },
+     {
+      "who": "player",
+      "text": "*She's tight and hot and she clenches every time I bottom out, like she's testing the blade.*"
+     },
+     {
+      "who": "narrator",
+      "text": "On the porch somebody whistles. \"Torvar! That's not the whelp! That's her!\""
+     }
+    ],
+    "prompt": "The porch has gone quiet, listening.",
+    "choices": [
+     {
+      "text": "Answer Torvar",
+      "next": "won-loud",
+      "sets": {
+       "osvg.cmp.yard.loud": 1
+      }
+     },
+     {
+      "text": "Don't give them a word",
+      "next": "won-quiet",
+      "sets": {
+       "osvg.cmp.yard.loud": 0
+      }
+     }
+    ]
+   },
+   "won-loud": {
+    "scene": "BillyyAside-3",
+    "fallback": "OStim2PSidewaysMF",
+    "excitement": {
+     "aela": 75
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Keep your septim, Torvar! I'm busy collecting mine!"
+     },
+     {
+      "who": "narrator",
+      "text": "A roar of laughter from the porch, a mug banging on the rail. Aela laughs too, under you, and her cunt squeezes so hard on the laugh it nearly finishes you."
+     },
+     {
+      "who": "aela",
+      "text": "Show-off. Then prove it. Harder. Let them hear every slap."
+     },
+     {
+      "who": "narrator",
+      "text": "You drive into her fast, hips slapping wet against her arse, her top leg hooked high, the grass crushed flat under you both."
+     },
+     {
+      "who": "aela",
+      "text": "Fuck my cunt like they're paying for it. They are."
+     },
+     {
+      "who": "player",
+      "text": "*She shoves back on every thrust. She wants the whole hall to know she lost, and that she loved losing.*"
+     }
+    ],
+    "next": "won-come"
+   },
+   "won-quiet": {
+    "scene": "BillyyAside-3",
+    "fallback": "OStim2PSidewaysMF",
+    "excitement": {
+     "aela": 75
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You lean down over her bound arms, clamp a hand over her mouth and slow down until each stroke is long and silent: all the way out, all the way back in."
+     },
+     {
+      "who": "player",
+      "text": "Not a sound. Let them wonder."
+     },
+     {
+      "who": "narrator",
+      "text": "She bites the heel of your hand. Her breath goes hot and ragged through your fingers and her cunt flutters on your cock with every slow push."
+     },
+     {
+      "who": "aela",
+      "text": "Mm... harder. Fuck me like I can't stop you."
+     },
+     {
+      "who": "narrator",
+      "text": "Up on the porch: \"Gone quiet. Did he die?\" Njada: \"Or she's got her mouth full. Double or nothing.\""
+     },
+     {
+      "who": "player",
+      "text": "*She's shaking against me, straining at the belt, trying not to make a noise. Not for them. Because I said so.*"
+     }
+    ],
+    "next": "won-come"
+   },
+   "won-come": {
+    "scene": "BillyyAside-4",
+    "fallback": "OStim2PSidewaysMF",
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "hold"
+    },
+    "sets": {
+     "osvg.cmp.mark": 2
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You drive into her hard and fast, her top leg hooked over your arm, her bound hands clawing at your belly."
+     },
+     {
+      "who": "aela",
+      "text": "There. There. Don't you stop."
+     }
+    ],
+    "next": "won-come-c"
+   },
+   "won-come-c": {
+    "scene": "BillyyAside-3",
+    "fallback": "OStim2PSidewaysMF",
+    "noBack": true,
+    "climax": {
+     "aela": "now",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She goes first. Her back arches, her thigh locks over your arm, and her cunt clamps down on you in hard rolling pulses, wet running down onto your balls."
+     },
+     {
+      "who": "aela",
+      "text": "Yes... ah... fuck, yes..."
+     },
+     {
+      "who": "narrator",
+      "text": "Her bound hands claw at your belly. She bares her teeth at the sky and doesn't make a sound."
+     }
+    ],
+    "next": "won-come-c2"
+   },
+   "won-come-c2": {
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come buried to the root, pumping into her in thick spurts while she grinds back to milk out every one."
+     },
+     {
+      "who": "narrator",
+      "text": "Then, before you've stopped shuddering, you sink your teeth into the meat of her shoulder. Not playful. Hard enough to leave a ring."
+     },
+     {
+      "who": "narrator",
+      "text": "Only then do you tug the belt loose. Her wrists are striped red. She looks at the marks and doesn't rub them."
+     },
+     {
+      "who": "aela",
+      "text": "...You bit me."
+     },
+     {
+      "who": "player",
+      "text": "You'd have bitten me."
+     },
+     {
+      "who": "aela",
+      "text": "Deeper than that."
+     }
+    ],
+    "choices": [
+     {
+      "text": "Again",
+      "next": "won-again"
+     },
+     {
+      "text": "Let her go",
+      "next": "won-done"
+     }
+    ],
+    "prompt": "She's still breathing hard, your come running down her thigh."
+   },
+   "won-again": {
+    "scene": "BillyyDoggy1-3",
+    "fallback": "OStim2PDoggyStyleMF",
+    "climax": {
+     "player": "allow",
+     "aela": "allow"
+    },
+    "excitement": {
+     "aela": 60,
+     "player": 50
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "On your hands. We're not done, and they've stopped laughing."
+     },
+     {
+      "who": "narrator",
+      "text": "She rolls onto all fours in the grass without a word and looks back at you over the bitten shoulder. You push into her again, slick with both of you."
+     },
+     {
+      "who": "aela",
+      "text": "Twice in one night. Torvar will need a ledger."
+     },
+     {
+      "who": "narrator",
+      "text": "You take her hard and steady, one hand in her braid, the other on her hip, and she rocks back to meet every stroke with a grunt."
+     },
+     {
+      "who": "player",
+      "text": "*She's dripping my last load and she still clenches like she's trying to keep me in.*"
+     }
+    ],
+    "next": "won-again-2"
+   },
+   "won-again-2": {
+    "scene": "BillyyDoggy1-4",
+    "fallback": "OStim2PDoggyStyleMF",
+    "climax": {
+     "aela": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "aela",
+      "text": "Inside. Don't you dare pull out now."
+     },
+     {
+      "who": "narrator",
+      "text": "You grip her hips and pound into her, her braid swinging, the grass hissing under her knees."
+     }
+    ],
+    "next": "won-again-2-c"
+   },
+   "won-again-2-c": {
+    "scene": "BillyyDoggy1-3",
+    "fallback": "OStim2PDoggyStyleMF",
+    "noBack": true,
+    "climax": {
+     "aela": "now",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes again, a long tremor that runs from her cunt up into her shoulders, and reaches back to grab your thigh and drag you deeper."
+     },
+     {
+      "who": "aela",
+      "text": "Fill me. Now."
+     }
+    ],
+    "next": "won-again-2-c2"
+   },
+   "won-again-2-c2": {
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You don't pull out. The second one wrings you dry, and you're still twitching in her when she laughs into the grass."
+     },
+     {
+      "who": "narrator",
+      "text": "Your hips jerk against her arse with every pulse, and she squeezes on each one like she's counting them."
+     },
+     {
+      "who": "aela",
+      "text": "Fine. You won. I'll tell them myself."
+     }
+    ],
+    "next": "morning"
+   },
+   "won-done": {
+    "scene": "OCR_MF_StandingConversationLoop",
+    "fallback": "OStim2PStandingApartMF",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You pull out and let her go. She sits up in the grass, rolls her shoulder, touches the bite and looks at the blood on her fingertips."
+     },
+     {
+      "who": "aela",
+      "text": "You could have had more."
+     },
+     {
+      "who": "player",
+      "text": "I know. Tomorrow you'll be thinking about it."
+     },
+     {
+      "who": "aela",
+      "text": "...Clever whelp."
+     },
+     {
+      "who": "narrator",
+      "text": "She picks a blade of grass out of your hair, quick, as if it never happened."
+     }
+    ],
+    "next": "morning"
+   },
+   "caught-run": {
+    "scene": "OARE_StandingTwoHandsHoldingKiss",
+    "fallback": "OStim2PStandingKissMF",
+    "noBack": true,
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You run, but not too fast. Down the steps, round the Gildergreen. At the corner by the wall she's already there, leaning on it with her arms folded, not even winded."
+     },
+     {
+      "who": "aela",
+      "text": "You took the open road. Everyone takes the open road."
+     },
+     {
+      "who": "player",
+      "text": "*She cut across the market. Of course she did. I'm grinning like an idiot and I don't care.*"
+     },
+     {
+      "who": "narrator",
+      "text": "She takes both your hands, kisses you once, hard enough to split your lip, and walks you backwards under the cliff until your shoulders hit stone."
+     },
+     {
+      "who": "aela",
+      "text": "Knees."
+     }
+    ],
+    "next": "caught-kneel"
+   },
+   "caught-kneel": {
+    "scene": "BillyyStandcunn2-1",
+    "fallback": "OStim2PStandingCunnilingusMF",
+    "undress": {
+     "aela": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "aela": 30
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You kneel, then sit back in the wet grass, because she sets a boot on your chest and pushes. She drops her breeches and steps over you, one hand on the back of your head."
+     },
+     {
+      "who": "aela",
+      "text": "You let me catch you. So you're hungry. Eat."
+     },
+     {
+      "who": "narrator",
+      "text": "She pulls your face into her cunt. She's hot and already slick, sweat and musk and the run, and the first long lick makes her hum."
+     },
+     {
+      "who": "player",
+      "text": "You're dripping, huntress. Sit on my mouth and use it. All this for a whelp who didn't even try?"
+     },
+     {
+      "who": "aela",
+      "text": "Talk less. Tongue."
+     }
+    ],
+    "next": "caught-deep"
+   },
+   "caught-deep": {
+    "scene": "BillyyStandcunn2-5",
+    "fallback": "OStim2PStandingCunnilingusMF",
+    "excitement": {
+     "aela": 55
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She grinds against your mouth, rolling her hips, fucking your tongue at her own pace, her fingers twisted in your hair to keep your lips exactly on her clit."
+     },
+     {
+      "who": "aela",
+      "text": "There. Suck it. Harder."
+     },
+     {
+      "who": "narrator",
+      "text": "Round the corner, Torvar bellows: \"Not a septim till the whelp says it himself!\""
+     },
+     {
+      "who": "player",
+      "text": "Two septims on whether I beg? Bastard... mmf..."
+     },
+     {
+      "who": "aela",
+      "text": "Want to answer him? Your mouth's busy."
+     },
+     {
+      "who": "player",
+      "text": "*My chin's soaked. My cock aches in my breeches and she hasn't touched it once.*"
+     }
+    ],
+    "next": "caught-ride"
+   },
+   "caught-ride": {
+    "scene": "BillyyAmazon-1",
+    "fallback": "OStim2PCowgirlMF",
+    "undress": {
+     "player": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "player": 45,
+     "aela": 60
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She shoves you flat, yanks your breeches to your knees and squats over you. She takes your cock in her fist, looks at it the way she looks at a kill, and drops onto it in one motion."
+     },
+     {
+      "who": "aela",
+      "text": "Mine. Lie there."
+     },
+     {
+      "who": "narrator",
+      "text": "She shoves your knees up to your chest, braces both hands on your shoulders and rides you hard and low, folded under her like a buck on a pole, her wet cunt slapping down on your balls."
+     },
+     {
+      "who": "player",
+      "text": "Gods, your cunt's tight. Ride me slower or I'll spill."
+     },
+     {
+      "who": "aela",
+      "text": "You'll spill when I'm done with you. Not a breath before."
+     }
+    ],
+    "prompt": "Torvar's still shouting for the whelp to say who won.",
+    "choices": [
+     {
+      "text": "Answer Torvar",
+      "next": "caught-loud",
+      "sets": {
+       "osvg.cmp.yard.loud": 1
+      }
+     },
+     {
+      "text": "Don't give them a word",
+      "next": "caught-quiet",
+      "sets": {
+       "osvg.cmp.yard.loud": 0
+      }
+     }
+    ]
+   },
+   "caught-loud": {
+    "scene": "BillyyAmazon-3",
+    "fallback": "OStim2PCowgirlMF",
+    "excitement": {
+     "aela": 80,
+     "player": 70
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "She won, Torvar! She's riding your septim right off my cock!"
+     },
+     {
+      "who": "narrator",
+      "text": "Howls from the porch. Aela throws her head back and laughs, grabs your ankles and folds you back under her, grinding down to the root."
+     },
+     {
+      "who": "aela",
+      "text": "Cheek. I like cheek. You'll pay for it."
+     },
+     {
+      "who": "narrator",
+      "text": "She leans her weight on your ankles and drops harder, short and fast, until you're groaning up at her with your knees in your own chest."
+     },
+     {
+      "who": "aela",
+      "text": "Look at you. Legs in the air like a trussed buck, and your cock's as hard as a spear in me."
+     },
+     {
+      "who": "player",
+      "text": "*She's punishing me for the joke, and it's the best thing that's happened to me in Whiterun.*"
+     }
+    ],
+    "next": "caught-come"
+   },
+   "caught-quiet": {
+    "scene": "BillyyAmazon-4",
+    "fallback": "OStim2PCowgirlMF",
+    "excitement": {
+     "aela": 80,
+     "player": 70
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You say nothing. You bite your lip and give her only your breathing."
+     },
+     {
+      "who": "aela",
+      "text": "Quiet. Hm. So you can shut your mouth when it matters."
+     },
+     {
+      "who": "narrator",
+      "text": "She takes your ankles in her fists, pins your legs back and slows to a deep grinding roll, lifting almost off you and sinking back so slowly you feel every inch of her swallow you."
+     },
+     {
+      "who": "aela",
+      "text": "Feel my cunt squeeze every time you hold your breath? Make a sound before I come and I stop."
+     },
+     {
+      "who": "player",
+      "text": "*She's watching me fight not to groan. That's her game now, and I want to win it.*"
+     }
+    ],
+    "next": "caught-come"
+   },
+   "caught-come": {
+    "scene": "BillyyAmazon2-2",
+    "fallback": "OStim2PCowgirlMF",
+    "noBack": true,
+    "climax": {
+     "aela": "now",
+     "player": "hold"
+    },
+    "sets": {
+     "osvg.cmp.mark": 1
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes on you with a low growl, her cunt squeezing down in hard pulses, her fists locked on your ankles."
+     },
+     {
+      "who": "player",
+      "text": "Fuck... Aela..."
+     },
+     {
+      "who": "aela",
+      "text": "Now. Give it to me."
+     }
+    ],
+    "next": "caught-come-c"
+   },
+   "caught-come-c": {
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come the instant she says it, bucking up into her, filling her while she holds you down and takes every spurt."
+     },
+     {
+      "who": "narrator",
+      "text": "She lets your legs fall. Then she leans down and bites your shoulder. A real bite: teeth sinking in until you gasp. When she sits up there's blood on her lip."
+     },
+     {
+      "who": "aela",
+      "text": "There. Now the whole hall knows whose you were tonight."
+     }
+    ],
+    "next": [
+     {
+      "beat": "caught-again",
+      "requires": {
+       "flags": {
+        "osvg.cmp.yard.loud": 1
+       }
+      }
+     },
+     {
+      "beat": "caught-done"
+     }
+    ]
+   },
+   "caught-again": {
+    "scene": "BillyyRcgsquatup-1",
+    "fallback": "OStim2PReverseCowgirlMF",
+    "climax": {
+     "player": "allow",
+     "aela": "allow"
+    },
+    "excitement": {
+     "aela": 50,
+     "player": 40
+    },
+    "say": [
+     {
+      "who": "aela",
+      "text": "You had breath to joke with Torvar. So you've got breath for this."
+     },
+     {
+      "who": "narrator",
+      "text": "She doesn't get off. She swivels on your softening cock until her back's to you, squats, palms on your knees, and starts to move again, slow and wet, your come squelching out of her round you."
+     },
+     {
+      "who": "player",
+      "text": "*Too sensitive. Every grind is half pain and half something better. She knows exactly which half she's riding.*"
+     },
+     {
+      "who": "aela",
+      "text": "I know. That's the point. Get hard in me, whelp."
+     }
+    ],
+    "next": "caught-again-2"
+   },
+   "caught-again-2": {
+    "scene": "BillyyRcgsquatup-3",
+    "fallback": "OStim2PReverseCowgirlMF",
+    "climax": {
+     "aela": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She leans back on your ribs, knees spread wide, and rides you so you can watch your own cock vanish into her, slick and red, until you're stiff in her again."
+     },
+     {
+      "who": "aela",
+      "text": "Watch me take what's mine. Every inch of it."
+     }
+    ],
+    "next": "caught-again-2-c"
+   },
+   "caught-again-2-c": {
+    "noBack": true,
+    "climax": {
+     "aela": "now",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes a second time, quieter, two fingers on her clit, her cunt pulsing down the length of you."
+     },
+     {
+      "who": "aela",
+      "text": "Mine. ...Mine."
+     },
+     {
+      "who": "narrator",
+      "text": "She stays leaning back on your ribs, hips rolling slow, making you watch every pulse."
+     }
+    ],
+    "next": "caught-again-2-c2"
+   },
+   "caught-again-2-c2": {
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "It drags you over with her: a thin, aching spurt that leaves you gasping into the grass."
+     },
+     {
+      "who": "player",
+      "text": "*I can't feel my legs. If she wanted a third, I'd find it somewhere.*"
+     }
+    ],
+    "next": "morning"
+   },
+   "caught-done": {
+    "scene": "BillyyAmazon2-1",
+    "fallback": "OStim2PCowgirlMF",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She stays where she is a while, a hand flat on your chest, feeling your heart slow."
+     },
+     {
+      "who": "aela",
+      "text": "You kept quiet. Most can't."
+     },
+     {
+      "who": "narrator",
+      "text": "She brushes the hair off your forehead, one quick touch, the only gentle thing she's done all night."
+     },
+     {
+      "who": "aela",
+      "text": "Up. They'll want the money settled."
+     }
+    ],
+    "next": "morning"
+   },
+   "morning": {
+    "scene": "OCR_MF_StandingConversationLoop",
+    "fallback": "OStim2PStandingApartMF",
+    "noBack": true,
+    "dress": "all",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Morning. The mead hall smells of porridge and last night's spilled ale."
+     },
+     {
+      "who": "narrator",
+      "text": "Tilma catches you on the stairs, turns down your collar without a word and dabs a cold, stinking salve into the bite on your shoulder. She's done this before.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.mark": 1
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Tilma passes Aela on the stairs, sees the ring of teethmarks above her collar and silently hands her a jar of salve. Aela pockets it without breaking stride.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.mark": 2
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Aela drops two septims into your hand. \"From Torvar. Says next time you run for him, he wants longer odds.\"",
+      "requires": {
+       "flags": {
+        "osvg.cmp.yard.chase": 1
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Torvar slides two septims across the table to Njada with the face of a man burying a friend.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.yard.chase": 2
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Njada, through a mouthful of bread: \"Heard your speech, whelp. Very moving. Some of us sleep, you know.\"",
+      "requires": {
+       "flags": {
+        "osvg.cmp.yard.loud": 1
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Njada squints at you over her bread. \"Couldn't hear a thing after the first bit. That's worse. Now I'm imagining it.\"",
+      "requires": {
+       "flags": {
+        "osvg.cmp.yard.loud": 0
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Vilkas, at the end of the table, reads the same page of his book for a very long time. His nostrils flare once. He doesn't look up."
+     },
+     {
+      "who": "aela",
+      "text": "Leave it uncovered. Let them smell it.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.mark": 1
+       }
+      }
+     },
+     {
+      "who": "aela",
+      "text": "It'll scar. Good.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.mark": 2
+       }
+      }
+     },
+     {
+      "who": "player",
+      "text": "*Somewhere in this hall Torvar has already opened a new book on me.*"
+     }
+    ],
+    "end": true
+   }
+  }
+ },
+ "osvg-cmp-yard-vilkas": {
+  "title": "The Yard After Dark",
+  "pairing": "MF",
+  "trigger": "quest",
+  "cast": {
+   "vilkas": {
+    "id": "Skyrim.esm|01A694"
+   }
+  },
+  "setup": {
+   "furniture": false,
+   "auto": false,
+   "positions": [
+    "vilkas",
+    "player"
+   ]
+  },
+  "requires": {
+   "hour": [
+    20,
+    6
+   ],
+   "where": {
+    "places": [
+     "Skyrim.esm|01F877",
+     "Skyrim.esm|018A56"
+    ],
+    "indoors": false
+   }
+  },
+  "start": "dummy",
+  "sets": {
+   "osvg.cmp.yard": 1,
+   "osvg.cmp.yard.with": 2,
+   "osvg.cmp.yard.chase": 0
+  },
+  "beats": {
+   "dummy": {
+    "scene": "OCR_MF_StandingConversationLoop",
+    "fallback": "OStim2PStandingApartMF",
+    "sets": {
+     "osvg.cmp.yard.name": 0
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Night in the yard. The porch braziers have burned low and everyone's gone in to the mead. Vilkas is still out by the last practice dummy, rewrapping his sword grip, when you come back for the gloves you forgot."
+     },
+     {
+      "who": "vilkas",
+      "text": "You left these. Your guard drops on the left when you're tired, by the way. You were tired by the third pass."
+     },
+     {
+      "who": "narrator",
+      "text": "He holds the gloves out and doesn't let go of them. He breathes in, short, through his nose, and something in his face goes blank."
+     },
+     {
+      "who": "vilkas",
+      "text": "You haven't washed since the training. You smell of... Never mind what you smell of."
+     },
+     {
+      "who": "player",
+      "text": "*He's staring at my throat. Vilkas, who corrects my footwork like a schoolmaster, has lost his own sentence.*"
+     },
+     {
+      "who": "player",
+      "text": "*Since the barrow I know what's under his skin. I know what that nose can do. He knows I know.*",
+      "requires": {
+       "quest": {
+        "Skyrim.esm|06E803": ">=200"
+       }
+      }
+     }
+    ],
+    "next": "condition"
+   },
+   "condition": {
+    "scene": "OARE_StandingTwoHandsHoldingKiss",
+    "fallback": "OStim2PStandingKissMF",
+    "excitement": {
+     "player": 15,
+     "vilkas": 15
+    },
+    "climax": {
+     "player": "hold",
+     "vilkas": "hold"
+    },
+    "say": [
+     {
+      "who": "vilkas",
+      "text": "If this happens, it happens once, here, and nobody in that hall hears of it. Not Farkas. Not Aela. Above all not Aela."
+     },
+     {
+      "who": "player",
+      "text": "And if it happens twice?"
+     },
+     {
+      "who": "vilkas",
+      "text": "Then I was wrong about you. I'm rarely wrong."
+     },
+     {
+      "who": "narrator",
+      "text": "He's close enough now that you feel the heat coming off him, more than any man should give off on a cold night. He takes your hands carefully, as if he doesn't trust his own grip."
+     },
+     {
+      "who": "player",
+      "text": "*Tell no one. Fine. But somebody's going on their knees in the dark first, and I want to choose who.*"
+     }
+    ],
+    "prompt": "He's waiting for you to move.",
+    "choices": [
+     {
+      "text": "I'll come to you",
+      "next": "v-lead",
+      "sets": {
+       "osvg.me.lead": "+1"
+      }
+     },
+     {
+      "text": "Make me take the step",
+      "next": "v-take",
+      "sets": {
+       "osvg.me.lead": "-1"
+      }
+     }
+    ]
+   },
+   "v-lead": {
+    "scene": "OARE_GentleEmbrace",
+    "fallback": "OStim2PStandingApartMF",
+    "noBack": true,
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You take the step. A hand flat on his chest, you walk him backwards out of the brazier light, behind the rack of practice shields where the yard turns to grass."
+     },
+     {
+      "who": "player",
+      "text": "Not a word to anyone, you said. So keep your mouth busy."
+     },
+     {
+      "who": "vilkas",
+      "text": "That's... hm. That's an order, is it?"
+     },
+     {
+      "who": "player",
+      "text": "Spread your cloak. You're going to eat me on it."
+     },
+     {
+      "who": "narrator",
+      "text": "He does, slowly, as if it costs him, and as if it's the thing he's wanted all evening."
+     }
+    ],
+    "next": "v-lead-mouth"
+   },
+   "v-lead-mouth": {
+    "scene": "OStim2PLyingCunnilingusLegLockMF",
+    "undress": {
+     "player": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "player": 35
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You lie back on his cloak, spread your thighs and drag him down between them by the hair. He stops a breath from your cunt and just breathes you in, like a starving man at a kitchen door."
+     },
+     {
+      "who": "vilkas",
+      "text": "Gods. You have no idea what you smell like to me."
+     },
+     {
+      "who": "player",
+      "text": "Then taste it. Tongue in. Don't be polite."
+     },
+     {
+      "who": "narrator",
+      "text": "He licks you open in one slow pass, then buries his mouth in you, lapping at your hole and sucking your clit between his lips. You lock your legs round his head and keep him there."
+     },
+     {
+      "who": "player",
+      "text": "*Vilkas the Precise, slurping like a dog at a bowl. I'll remember this face every time he corrects my stance.*"
+     }
+    ],
+    "next": "v-lead-mouth2"
+   },
+   "v-lead-mouth2": {
+    "scene": "OStim2PLyingCunnilingusMF",
+    "excitement": {
+     "player": 60
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You let him up for air just long enough to see his face shining, then push him back down."
+     },
+     {
+      "who": "player",
+      "text": "Is that the best you've got? I thought you were thorough."
+     },
+     {
+      "who": "vilkas",
+      "text": "Precise. There's a difference."
+     },
+     {
+      "who": "narrator",
+      "text": "He proves it: two fingers curl inside you while his tongue works your clit in tight, merciless circles, and your hips buck off the cloak."
+     },
+     {
+      "who": "vilkas",
+      "text": "There. That spot. Your whole cunt jumps when I touch it."
+     },
+     {
+      "who": "player",
+      "text": "*I'm close already and he knows it, the smug bastard. Not yet. I'm not done with him.*"
+     }
+    ],
+    "next": "v-lead-ride"
+   },
+   "v-lead-ride": {
+    "scene": "BillyyCg2squatt-1",
+    "fallback": "OStim2PCowgirlMF",
+    "undress": {
+     "vilkas": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "vilkas": 40
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You shove him onto his back, unlace him and climb on. His cock is thick and hot and twitching in your hand. You line it up, plant your palms on his chest and sink down an inch at a time, watching his jaw lock."
+     },
+     {
+      "who": "vilkas",
+      "text": "Slowly... no. No, don't go slowly. I want..."
+     },
+     {
+      "who": "narrator",
+      "text": "He stops. Starts again, rougher, like the words are being dragged up out of him."
+     },
+     {
+      "who": "vilkas",
+      "text": "I want you to ride me till I can't think. I want to stop thinking, once in my life."
+     },
+     {
+      "who": "player",
+      "text": "*He's never said a plain sentence to anyone. He's saying them to me with my cunt round his cock.*"
+     }
+    ],
+    "prompt": "His hands are tight on your hips.",
+    "choices": [
+     {
+      "text": "Make him say your name",
+      "next": "v-lead-name",
+      "sets": {
+       "osvg.cmp.yard.name": 1
+      }
+     },
+     {
+      "text": "Tell him to keep quiet",
+      "next": "v-lead-quiet",
+      "sets": {
+       "osvg.cmp.yard.name": 0
+      }
+     }
+    ]
+   },
+   "v-lead-name": {
+    "scene": "BillyyCg2squatt-2",
+    "fallback": "OStim2PCowgirlMF",
+    "excitement": {
+     "vilkas": 70,
+     "player": 70
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Say my name. Say it while I fuck you."
+     },
+     {
+      "who": "vilkas",
+      "text": "{player}. ...{player}."
+     },
+     {
+      "who": "narrator",
+      "text": "Each time he says it you drop harder, grinding him to the root, and each time it comes out rougher, less a word than a growl."
+     },
+     {
+      "who": "vilkas",
+      "text": "Your cunt's like a fist. Don't stop. Don't you dare stop now."
+     },
+     {
+      "who": "player",
+      "text": "*He's going to say it in his sleep. I'll make sure of it.*"
+     }
+    ],
+    "next": "v-lead-come"
+   },
+   "v-lead-quiet": {
+    "scene": "BillyyCg2squatt-2",
+    "fallback": "OStim2PCowgirlMF",
+    "excitement": {
+     "vilkas": 70,
+     "player": 70
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Hush. Not a sound. You wanted nobody to know."
+     },
+     {
+      "who": "narrator",
+      "text": "He bites down on his own forearm. You ride him faster, wet slaps loud in the dark, and his whole body strains under you to keep silent."
+     },
+     {
+      "who": "narrator",
+      "text": "On the porch a door bangs. Someone laughs on the steps, then goes back in. Vilkas goes rigid and his cock jerks inside you."
+     },
+     {
+      "who": "player",
+      "text": "Close one. You're throbbing in me. You liked that."
+     },
+     {
+      "who": "vilkas",
+      "text": "You're cruel. Your cunt's milking me and I can't make a sound."
+     }
+    ],
+    "next": "v-lead-come"
+   },
+   "v-lead-come": {
+    "scene": "BillyyCg2squatt-3",
+    "fallback": "OStim2PCowgirlMF",
+    "noBack": true,
+    "climax": {
+     "player": "now",
+     "vilkas": "hold"
+    },
+    "sets": {
+     "osvg.cmp.mark": 4
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come first, bouncing on him hard, your cunt clenching on him in long spasms, your nails dug into his chest."
+     },
+     {
+      "who": "player",
+      "text": "Vilkas... gods... don't you dare stop."
+     },
+     {
+      "who": "narrator",
+      "text": "You keep riding him, slower, palms flat on his chest, and he grips your hips like a drowning man."
+     }
+    ],
+    "next": "v-lead-come-c"
+   },
+   "v-lead-come-c": {
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "vilkas": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He follows with a sound torn out of him, hips bucking up, flooding you so hot you feel every pulse."
+     },
+     {
+      "who": "narrator",
+      "text": "While he's still twitching in you, you lean down and bite him above the collarbone. Hard. Teeth to skin, until he hisses."
+     },
+     {
+      "who": "vilkas",
+      "text": "...You'll be the death of my secret.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.yard.name": 1
+       }
+      }
+     },
+     {
+      "who": "vilkas",
+      "text": "That will show for a week.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.yard.name": 0
+       }
+      }
+     },
+     {
+      "who": "player",
+      "text": "Good. Lace your collar high."
+     }
+    ],
+    "choices": [
+     {
+      "text": "More",
+      "next": "v-lead-more"
+     },
+     {
+      "text": "Let him go",
+      "next": "v-lead-done"
+     }
+    ],
+    "prompt": "He's still under you, breathing hard."
+   },
+   "v-lead-more": {
+    "scene": "BillyyLotuscrab-1",
+    "fallback": "OStim2PCowgirlMF",
+    "climax": {
+     "player": "allow",
+     "vilkas": "allow"
+    },
+    "excitement": {
+     "player": 50,
+     "vilkas": 40
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Sit up. You're not finished."
+     },
+     {
+      "who": "narrator",
+      "text": "You haul him up to sitting and settle into his lap face to face, still full of his come, working yourself on him until he swells hard inside you again."
+     },
+     {
+      "who": "vilkas",
+      "text": "Again? Then ride me. Ruin me."
+     },
+     {
+      "who": "player",
+      "text": "That's the idea. Look at me while you get hard."
+     },
+     {
+      "who": "narrator",
+      "text": "He does. In the dark his eyes catch the brazier wrong, a yellow glint, there and gone. He looks away, ashamed. You take his jaw and turn his face back to yours."
+     }
+    ],
+    "next": "v-lead-more-2"
+   },
+   "v-lead-more-2": {
+    "scene": "BillyyLotuscrab-2",
+    "fallback": "OStim2PCowgirlMF",
+    "climax": {
+     "player": "hold",
+     "vilkas": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You rock on him slow and deep until he's shaking, then fast until you are, leaning back on your hands so he can watch."
+     },
+     {
+      "who": "vilkas",
+      "text": "Gods. Look at you. Don't stop."
+     }
+    ],
+    "next": "v-lead-more-2-c"
+   },
+   "v-lead-more-2-c": {
+    "noBack": true,
+    "climax": {
+     "player": "now",
+     "vilkas": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come a second time on his cock, your cunt clenching round him in long, slow pulls."
+     },
+     {
+      "who": "player",
+      "text": "Vilkas... gods. Watch it. Watch what you do to me."
+     }
+    ],
+    "next": "v-lead-more-2-c2"
+   },
+   "v-lead-more-2-c2": {
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "vilkas": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He follows, quieter, pulsing up into you, holding on as if you might get up and leave."
+     },
+     {
+      "who": "vilkas",
+      "text": "Tell no one."
+     },
+     {
+      "who": "player",
+      "text": "You keep saying that like it's for my sake."
+     }
+    ],
+    "next": "v-morning"
+   },
+   "v-lead-done": {
+    "scene": "OCR_MF_StandingConversationLoop",
+    "fallback": "OStim2PStandingApartMF",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You climb off him and stand, and let his come run down the inside of your thigh where he can see it."
+     },
+     {
+      "who": "vilkas",
+      "text": "You're doing that on purpose."
+     },
+     {
+      "who": "player",
+      "text": "Precisely."
+     },
+     {
+      "who": "narrator",
+      "text": "He laughs, actually laughs, then covers his mouth as if he's been caught doing it."
+     }
+    ],
+    "next": "v-morning"
+   },
+   "v-take": {
+    "scene": "OARE_HoldingGropingButt",
+    "fallback": "OStim2PStandingKissGropingButtMF",
+    "noBack": true,
+    "say": [
+     {
+      "who": "player",
+      "text": "You want it. Take the step. I'm not doing it for you."
+     },
+     {
+      "who": "narrator",
+      "text": "For a moment he doesn't move. Then he does, all at once: one hand in your hair, the other gripping your arse, hauling you against him so hard your heels leave the ground."
+     },
+     {
+      "who": "vilkas",
+      "text": "Fine. Then hear me. Out of the light. On your knees. You'll take my cock in your mouth and keep it there until I say."
+     },
+     {
+      "who": "player",
+      "text": "*His voice has dropped. Not the training-yard voice. This one comes from low in his chest.*"
+     }
+    ],
+    "next": "v-take-mouth"
+   },
+   "v-take-mouth": {
+    "scene": "BillyyKneelbj4-2",
+    "fallback": "OStim2PKneelingBlowjobMF",
+    "undress": {
+     "vilkas": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "vilkas": 35
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Behind the shield rack he presses you down. You open his breeches and his cock is in front of your face, hard and flushed, a bead of wet at the tip."
+     },
+     {
+      "who": "vilkas",
+      "text": "Open."
+     },
+     {
+      "who": "narrator",
+      "text": "You take him in, tongue flat under the shaft, and suck. He hisses and his fingers tighten in your hair. Your own hand slips between your legs without being told."
+     },
+     {
+      "who": "vilkas",
+      "text": "Touching yourself while you suck me. I'll remember that."
+     },
+     {
+      "who": "player",
+      "text": "*I want him to remember. I want him out at that dummy every night, smelling it.*"
+     }
+    ],
+    "next": "v-take-mouth2"
+   },
+   "v-take-mouth2": {
+    "scene": "BillyyKneelbj4-4",
+    "fallback": "OStim2PKneelingBlowjobMF",
+    "excitement": {
+     "vilkas": 55,
+     "player": 40
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He sets the pace: slow and deep, his hips pushing until you take him to the throat, holding you there a breath, two, before he lets you up dripping."
+     },
+     {
+      "who": "vilkas",
+      "text": "Breathe. Good. Again."
+     },
+     {
+      "who": "player",
+      "text": "You've wanted my mouth on your cock since my first day."
+     },
+     {
+      "who": "vilkas",
+      "text": "Since your first hour. Mouth."
+     },
+     {
+      "who": "narrator",
+      "text": "You take him back down, fingers working your clit, spit running off your chin onto your breasts."
+     }
+    ],
+    "next": "v-take-side"
+   },
+   "v-take-side": {
+    "scene": "BillyySide-1",
+    "fallback": "OStim2PSidewaysMF",
+    "undress": {
+     "player": "all"
+    },
+    "excitement": {
+     "player": 55,
+     "vilkas": 60
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He hauls you up, throws his cloak on the grass and lays you on your side on it, then kneels behind your raised leg and pushes into your cunt."
+     },
+     {
+      "who": "vilkas",
+      "text": "On your side. Like this. I want to see all of you while I take you."
+     },
+     {
+      "who": "narrator",
+      "text": "He goes slow, impossibly slow, every inch of his cock dragging through you, his thumb holding your thigh wide open."
+     },
+     {
+      "who": "vilkas",
+      "text": "I want to fuck you every night until you can't cross this yard without thinking of it. There. I've said it."
+     },
+     {
+      "who": "player",
+      "text": "Then fuck me like you mean it. Deeper."
+     },
+     {
+      "who": "player",
+      "text": "*Vilkas, saying what he wants. Out loud. I nearly come from that alone.*"
+     }
+    ],
+    "prompt": "He's buried in you, waiting for what you'll say.",
+    "choices": [
+     {
+      "text": "Beg him to say your name",
+      "next": "v-take-name",
+      "sets": {
+       "osvg.cmp.yard.name": 1
+      }
+     },
+     {
+      "text": "Hush him",
+      "next": "v-take-quiet",
+      "sets": {
+       "osvg.cmp.yard.name": 0
+      }
+     }
+    ]
+   },
+   "v-take-name": {
+    "scene": "BillyySide-3",
+    "fallback": "OStim2PSidewaysMF",
+    "excitement": {
+     "player": 75,
+     "vilkas": 75
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Say my name. Please. Say it while you fuck me."
+     },
+     {
+      "who": "vilkas",
+      "text": "{player}."
+     },
+     {
+      "who": "narrator",
+      "text": "He says it into your ear on every thrust, harder each time, his cock slamming deep, his hand on your thigh bruising."
+     },
+     {
+      "who": "vilkas",
+      "text": "{player}. Your cunt's dripping onto my cloak. You'll smell of me for a week."
+     },
+     {
+      "who": "player",
+      "text": "*Every time he says it I clench. He's noticed. He's doing it on purpose.*"
+     }
+    ],
+    "next": "v-take-come"
+   },
+   "v-take-quiet": {
+    "scene": "BillyySide-4",
+    "fallback": "OStim2PSidewaysMF",
+    "excitement": {
+     "player": 75,
+     "vilkas": 75
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Shh. Someone will hear you fucking me."
+     },
+     {
+      "who": "vilkas",
+      "text": "Then they'll hear you first."
+     },
+     {
+      "who": "narrator",
+      "text": "He covers your mouth with his palm and fucks you harder, fast and deep, until every moan you swallow comes out of your nose in short wet gasps."
+     },
+     {
+      "who": "narrator",
+      "text": "A door bangs on the porch. He doesn't slow down. He speeds up."
+     },
+     {
+      "who": "player",
+      "text": "*He wants to be caught. He'll never admit it.*"
+     }
+    ],
+    "next": "v-take-come"
+   },
+   "v-take-come": {
+    "scene": "BillyySide-2",
+    "fallback": "OStim2PSidewaysMF",
+    "noBack": true,
+    "climax": {
+     "player": "now",
+     "vilkas": "hold"
+    },
+    "sets": {
+     "osvg.cmp.mark": 3
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come first, your cunt spasming round him, the cry muffled in his hand or your own arm, you can't tell which."
+     },
+     {
+      "who": "narrator",
+      "text": "He doesn't stop, only slows, one hand clamped on your thigh, the other locked round your waist."
+     },
+     {
+      "who": "player",
+      "text": "*His name's in my mouth and his hand's over it.*",
+      "requires": {
+       "flags": {
+        "osvg.cmp.yard.name": 0
+       }
+      }
+     },
+     {
+      "who": "player",
+      "text": "*He's still saying my name into my ear. I can't stop clenching.*",
+      "requires": {
+       "flags": {
+        "osvg.cmp.yard.name": 1
+       }
+      }
+     }
+    ],
+    "next": "v-take-come-c"
+   },
+   "v-take-come-c": {
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "vilkas": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He drives in once more and holds there, his cock pulsing, filling you until it runs out of you onto the cloak."
+     },
+     {
+      "who": "narrator",
+      "text": "Then his mouth on your shoulder, and his teeth. He bites, hard and deep, and doesn't let go until you whimper."
+     },
+     {
+      "who": "vilkas",
+      "text": "...Forgive me. I didn't mean to..."
+     },
+     {
+      "who": "player",
+      "text": "Yes, you did."
+     }
+    ],
+    "next": [
+     {
+      "beat": "v-take-more",
+      "requires": {
+       "flags": {
+        "osvg.cmp.yard.name": 1
+       }
+      }
+     },
+     {
+      "beat": "v-take-done"
+     }
+    ]
+   },
+   "v-take-more": {
+    "scene": "OStim2PLyingCunnilingusHoldingHeadMF",
+    "climax": {
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "vilkas",
+      "text": "You begged for my name. Now I'll hear yours."
+     },
+     {
+      "who": "narrator",
+      "text": "He slides down onto his belly on the cloak and puts his mouth on your swollen cunt, licking his own come out of you in slow, thorough strokes."
+     },
+     {
+      "who": "vilkas",
+      "text": "Say it. Say who's doing this to you."
+     },
+     {
+      "who": "player",
+      "text": "Vilkas... gods. Vilkas."
+     }
+    ],
+    "next": "v-take-more-c"
+   },
+   "v-take-more-c": {
+    "noBack": true,
+    "climax": {
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He doesn't stop until you come again on his tongue, up on one elbow, your fist knotted in his hair, thighs clamped round his ears, saying his name into the grass."
+     },
+     {
+      "who": "narrator",
+      "text": "He licks you through every pulse until you push his head away, and even then he presses one last kiss to your thigh."
+     },
+     {
+      "who": "player",
+      "text": "*Tomorrow he'll pretend none of this happened. His mouth won't.*"
+     }
+    ],
+    "next": "v-morning"
+   },
+   "v-take-done": {
+    "scene": "OCR_MF_StandingConversationLoop",
+    "fallback": "OStim2PStandingApartMF",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He pulls out, lies back in the grass and stares at the sky, breathing as if he's just run the steps."
+     },
+     {
+      "who": "vilkas",
+      "text": "Once. We agreed."
+     },
+     {
+      "who": "player",
+      "text": "You agreed."
+     },
+     {
+      "who": "narrator",
+      "text": "He tucks your hair behind your ear, carefully, with the same hand that pulled it."
+     }
+    ],
+    "next": "v-morning"
+   },
+   "v-morning": {
+    "scene": "OCR_MF_StandingConversationLoop",
+    "fallback": "OStim2PStandingApartMF",
+    "noBack": true,
+    "dress": "all",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "In the morning the mead hall is loud. You sit down to porridge with your collar laced high."
+     },
+     {
+      "who": "narrator",
+      "text": "Tilma refills your mug, glances at your collar and sets a little pot of salve beside your bowl without a word.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.mark": 3
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Vilkas comes down with his collar laced to the chin. Tilma looks at it, then at you, and goes to fetch the salve.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.mark": 4
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Farkas sniffs twice across the table, opens his mouth, looks at his brother, and shuts it again."
+     },
+     {
+      "who": "vilkas",
+      "text": "Your guard drops on the left when you're tired. You were tired by the third pass."
+     },
+     {
+      "who": "player",
+      "text": "*He doesn't look at me once. His ears stay red through the whole meal.*"
+     }
+    ],
+    "end": true
+   }
+  }
+ }
+}

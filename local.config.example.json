@@ -1,0 +1,13 @@
+{
+  "_comment": "Copy to local.config.json (git-ignored) and fill in your paths. Used by tools/build.ps1, tools/mod_metrics.py and tools/link-packs.ps1.",
+  "gameRoot": "<Skyrim SE folder with Papyrus Compiler and Data/Source/Scripts>",
+  "mods": "<MO2 instance>/mods",
+  "modName": "Guild Overhaul",
+  "ostimVnPapyrus": "<OStim VN repo>/dll/papyrus",
+  "ostimNgSource": "<OStim NG source>/data/Scripts/Source",
+  "raceMenuSource": "",
+  "extraImports": [],
+  "mo2": "<MO2 instance>",
+  "profile": "<MO2 profile>",
+  "ostimVnRepo": "<OStim VN repo>"
+}

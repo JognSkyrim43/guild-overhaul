@@ -1,0 +1,579 @@
+{
+  "plugin": "OSVGuildCompanions.esp",
+  "npcs": {
+    "aela": {
+      "id": "Skyrim.esm|01A696",
+      "name": "Aela the Huntress",
+      "female": true,
+      "unique": true,
+      "ref": "Skyrim.esm|01A697"
+    },
+    "farkas": {
+      "id": "Skyrim.esm|01A692",
+      "name": "Farkas",
+      "female": false,
+      "unique": true
+    },
+    "vilkas": {
+      "id": "Skyrim.esm|01A694",
+      "name": "Vilkas",
+      "female": false,
+      "unique": true
+    },
+    "njada": {
+      "id": "Skyrim.esm|01A6D9",
+      "name": "Njada Stonearm",
+      "female": true,
+      "unique": true
+    },
+    "torvar": {
+      "id": "Skyrim.esm|01A6DB",
+      "name": "Torvar",
+      "female": false,
+      "unique": true
+    },
+    "athis": {
+      "id": "Skyrim.esm|01A6D5",
+      "name": "Athis",
+      "female": false,
+      "unique": true
+    }
+  },
+  "quests": {
+    "whelp": {
+      "title": "Whelp",
+      "type": "side",
+      "startsAfter": {
+        "Skyrim.esm|04B2D9": ">=30"
+      },
+      "stages": [
+        {
+          "stage": 5,
+          "journal": "The Companions let me train in the yard at Jorrvaskr. After dark Aela and Vilkas are out there, and Torvar takes bets on anything.",
+          "objectives": [
+            {
+              "text": "Talk to Aela in the yard at Jorrvaskr, after dark",
+              "target": "aela",
+              "index": 5
+            }
+          ]
+        },
+        {
+          "stage": 10,
+          "journal": "I've been sniffed, chased and marked in the yard. Torvar won a septim on it, or lost one. Njada wants a rematch with somebody.",
+          "objectives": [
+            {
+              "text": "Ask Torvar about the dice game",
+              "target": "torvar",
+              "index": 10
+            },
+            {
+              "text": "Spar with Njada in the yard",
+              "target": "njada",
+              "index": 11
+            }
+          ]
+        },
+        {
+          "stage": 20,
+          "journal": "Torvar asked me down to the mead hall for a game of dice after dark. His dice roll too many sixes.",
+          "objectives": [
+            {
+              "text": "Join Torvar's dice game in the mead hall, after dark",
+              "target": "torvar",
+              "index": 20
+            }
+          ]
+        },
+        {
+          "stage": 30,
+          "journal": "Torvar paid his debt at the far bench. He gave me back the loaded die in the morning. Athis keeps asking when I'll come out to the yard again.",
+          "objectives": [
+            {
+              "text": "Spar with Athis in the yard",
+              "target": "athis",
+              "index": 30
+            }
+          ]
+        }
+      ],
+      "starts": [
+        {
+          "id": "yard",
+          "npc": "aela",
+          "say": "You keep sniffing in my direction, Huntress.",
+          "reply": "You smell of sweat and iron. And fear, a little. Come out to the yard.",
+          "story": "osvg-cmp-yard",
+          "refuse": "Not now, whelp. After dark, out in the yard.",
+          "when": {
+            "stage": ">=5",
+            "pairing": "MF",
+            "flags": {
+              "osvg.cmp.yard": 0
+            }
+          },
+          "onEnd": {
+            "stage": 10
+          },
+          "fids": {
+            "topic": "000802",
+            "info": "000803",
+            "branch": "000804",
+            "gate": "000805"
+          }
+        },
+        {
+          "id": "yard-vilkas",
+          "npc": "vilkas",
+          "say": "Still at the practice dummy this late?",
+          "reply": "...You came straight from training. I can tell. Walk with me, away from the light.",
+          "story": "osvg-cmp-yard-vilkas",
+          "refuse": "Not here. Too many eyes. The yard, after dark.",
+          "when": {
+            "stage": ">=5",
+            "pairing": "MF",
+            "flags": {
+              "osvg.cmp.yard": 0
+            }
+          },
+          "onEnd": {
+            "stage": 10
+          },
+          "fids": {
+            "topic": "000806",
+            "info": "000807",
+            "branch": "000808",
+            "gate": "000809"
+          }
+        },
+        {
+          "id": "dice-invite",
+          "npc": "torvar",
+          "say": "I hear there's a game in the mead hall after dark.",
+          "reply": "There is! Bring coin. Njada's in, and Ria. Come to the mead hall after dark.",
+          "when": {
+            "stage": ">=10",
+            "pairing": "MM",
+            "flags": {
+              "osvg.cmp.yard": 1,
+              "osvg.cmp.dice": 0,
+              "osvg.cmp.dice.ready": 0
+            }
+          },
+          "onEnd": {
+            "stage": 20,
+            "flags": {
+              "osvg.cmp.dice.ready": 1
+            }
+          },
+          "fids": {
+            "topic": "00080A",
+            "info": "00080B",
+            "branch": "00080C",
+            "gate": "00080D"
+          }
+        },
+        {
+          "id": "dice",
+          "npc": "njada",
+          "say": "Deal me in.",
+          "reply": "Torvar's dice are hot tonight. Suspiciously hot. Sit.",
+          "story": "osvg-cmp-dice",
+          "refuse": "Get Ria over here first. And the game is in the mead hall, after dark.",
+          "when": {
+            "stage": ">=10",
+            "pairing": "MF",
+            "flags": {
+              "osvg.cmp.dice.ready": 1,
+              "osvg.cmp.dice": 0
+            }
+          },
+          "onEnd": {
+            "stage": 30
+          },
+          "fids": {
+            "topic": "00080E",
+            "info": "00080F",
+            "branch": "000810",
+            "gate": "000811"
+          }
+        },
+        {
+          "id": "dice-f",
+          "npc": "torvar",
+          "say": "Deal me in. Athis too.",
+          "reply": "Ha! Sit, sit. Two sixes already, I'm a lucky man tonight.",
+          "story": "osvg-cmp-dice-mmf",
+          "refuse": "Athis isn't here. Can't play a three-man game with two. Mead hall, after dark.",
+          "when": {
+            "stage": ">=10",
+            "pairing": "MF",
+            "flags": {
+              "osvg.cmp.yard": 1,
+              "osvg.cmp.dice": 0
+            }
+          },
+          "onEnd": {
+            "stage": 30
+          },
+          "fids": {
+            "topic": "000812",
+            "info": "000813",
+            "branch": "000814",
+            "gate": "000815"
+          }
+        },
+        {
+          "id": "spar",
+          "npc": "njada",
+          "say": "Second round? Same stakes as everyone's whispering about?",
+          "reply": "Two knees on the ground and you yield. Everything. Still want it?",
+          "story": "osvg-cmp-spar",
+          "refuse": "Not now. The yard's busy.",
+          "when": {
+            "stage": ">=10",
+            "pairing": "MF",
+            "flags": {
+              "osvg.cmp.yard": 1,
+              "osvg.cmp.spar.with": 0
+            }
+          },
+          "onEnd": {},
+          "fids": {
+            "topic": "000816",
+            "info": "000817",
+            "branch": "000818",
+            "gate": "000819"
+          }
+        },
+        {
+          "id": "spar-athis",
+          "npc": "athis",
+          "say": "Spar with me, Athis. Loser yields.",
+          "reply": "Yields what, exactly? No, don't tell me. Show me.",
+          "story": "osvg-cmp-spar-athis",
+          "refuse": "Not now. Later, when Njada isn't watching.",
+          "when": {
+            "stage": ">=10",
+            "pairing": "MF",
+            "flags": {
+              "osvg.cmp.yard": 1,
+              "osvg.cmp.spar.with": 0
+            }
+          },
+          "onEnd": {},
+          "fids": {
+            "topic": "00081A",
+            "info": "00081B",
+            "branch": "00081C",
+            "gate": "00081D"
+          }
+        },
+        {
+          "id": "mm-on",
+          "npc": "athis",
+          "say": "I'd rather wrestle you than Njada.",
+          "reply": "Would you. Noted. I'm told I'm better company on the ground.",
+          "when": {
+            "stage": ">=10",
+            "pairing": "MM",
+            "flags": {
+              "osvg.cmp.mm": 0
+            }
+          },
+          "onEnd": {
+            "flags": {
+              "osvg.cmp.mm": 1
+            }
+          },
+          "fids": {
+            "topic": "00081E",
+            "info": "00081F",
+            "branch": "000820",
+            "gate": "000821"
+          }
+        },
+        {
+          "id": "spar-athis-mm",
+          "npc": "athis",
+          "say": "Spar with me, Athis. Loser yields.",
+          "reply": "At last. Two knees on the ground and you're mine.",
+          "story": "osvg-cmp-spar-athis",
+          "refuse": "Not now. Later, when Njada isn't watching.",
+          "when": {
+            "stage": ">=10",
+            "pairing": "MM",
+            "flags": {
+              "osvg.cmp.yard": 1,
+              "osvg.cmp.spar.with": 0,
+              "osvg.cmp.mm": 1
+            }
+          },
+          "onEnd": {},
+          "fids": {
+            "topic": "000822",
+            "info": "000823",
+            "branch": "000824",
+            "gate": "000825"
+          }
+        },
+        {
+          "id": "farkas",
+          "npc": "farkas",
+          "say": "Two mugs, Farkas? Waiting for someone?",
+          "reply": "No. Yes. Come and sit. My room's quieter.",
+          "story": "osvg-cmp-farkas",
+          "refuse": "Not now. Later, when it's quiet. My room, down below, after dark.",
+          "when": {
+            "pairing": "MF",
+            "quests": {
+              "Skyrim.esm|06E803": ">=200"
+            },
+            "flags": {
+              "osvg.cmp.farkas.night": 0
+            }
+          },
+          "onEnd": {},
+          "fids": {
+            "topic": "000826",
+            "info": "000827",
+            "branch": "000828",
+            "gate": "000829"
+          }
+        },
+        {
+          "id": "farkas-mm",
+          "npc": "farkas",
+          "say": "Two mugs, Farkas? Waiting for someone?",
+          "reply": "No. Yes. Come and sit. My room's quieter.",
+          "story": "osvg-cmp-farkas",
+          "refuse": "Not now. Later, when it's quiet. My room, down below, after dark.",
+          "when": {
+            "pairing": "MM",
+            "quests": {
+              "Skyrim.esm|06E803": ">=200"
+            },
+            "flags": {
+              "osvg.cmp.farkas.night": 0,
+              "osvg.cmp.mm": 1
+            }
+          },
+          "onEnd": {},
+          "fids": {
+            "topic": "00082A",
+            "info": "00082B",
+            "branch": "00082C",
+            "gate": "00082D"
+          }
+        }
+      ],
+      "fids": {
+        "quest": "000800",
+        "view": "000801"
+      },
+      "aliases": {
+        "aela": 0,
+        "torvar": 1,
+        "njada": 2,
+        "athis": 3
+      }
+    },
+    "prey": {
+      "title": "Prey",
+      "type": "side",
+      "startsAfter": {
+        "Skyrim.esm|01CEF4": ">=200"
+      },
+      "stages": [
+        {
+          "stage": 5,
+          "journal": "Aela wants to hunt me. A real hunt, with the blood in us. If she catches me, I pay. Talk to her for the terms.",
+          "objectives": [
+            {
+              "text": "Ask Aela about the hunt",
+              "target": "aela",
+              "index": 5
+            }
+          ]
+        },
+        {
+          "stage": 10,
+          "journal": "I picked the White River bank below Whiterun. Aela has gone ahead. I go alone, and I won't hear her.",
+          "objectives": [
+            {
+              "text": "Meet Aela at the creek",
+              "target": "aela",
+              "index": 10
+            }
+          ]
+        },
+        {
+          "stage": 20,
+          "journal": "Aela caught me at the creek. She'll hunt me again, if I ask.",
+          "objectives": [
+            {
+              "text": "Ask Aela for another hunt",
+              "target": "aela",
+              "index": 20
+            }
+          ]
+        }
+      ],
+      "starts": [
+        {
+          "id": "deal-water",
+          "npc": "aela",
+          "say": "Down the water. You won't find a scent.",
+          "reply": "Water carries more than you think. Go. I'll give you a head start.",
+          "when": {
+            "stage": ">=5",
+            "flags": {
+              "osvg.cmp.prey.pending": 0
+            }
+          },
+          "cooldown": 24,
+          "onEnd": {
+            "stage": 10,
+            "flags": {
+              "osvg.cmp.prey.route": 1,
+              "osvg.cmp.prey.trick": 1,
+              "osvg.cmp.prey.pending": 1
+            },
+            "globals": {
+              "GuildOverhaul.esp|000817": 1,
+              "GuildOverhaul.esp|000818": 1
+            },
+            "quests": {
+              "GuildOverhaul.esp|000829": 300
+            }
+          },
+          "fids": {
+            "topic": "000830",
+            "info": "000831",
+            "branch": "000832",
+            "gate": "000833",
+            "cooldown": "000834"
+          }
+        },
+        {
+          "id": "deal-stones",
+          "npc": "aela",
+          "say": "Over the stones. No tracks.",
+          "reply": "Stones talk too, when they rock. Go. I'll give you a head start.",
+          "when": {
+            "stage": ">=5",
+            "flags": {
+              "osvg.cmp.prey.pending": 0
+            }
+          },
+          "cooldown": 24,
+          "onEnd": {
+            "stage": 10,
+            "flags": {
+              "osvg.cmp.prey.route": 1,
+              "osvg.cmp.prey.trick": 2,
+              "osvg.cmp.prey.pending": 1
+            },
+            "globals": {
+              "GuildOverhaul.esp|000817": 1,
+              "GuildOverhaul.esp|000818": 1
+            },
+            "quests": {
+              "GuildOverhaul.esp|000829": 300
+            }
+          },
+          "fids": {
+            "topic": "000835",
+            "info": "000836",
+            "branch": "000837",
+            "gate": "000838",
+            "cooldown": "000839"
+          }
+        },
+        {
+          "id": "creek",
+          "npc": "aela",
+          "say": "Well? Here I am.",
+          "reply": "Here you are. Where I said. Wrong way round, too.",
+          "story": "osvg-cmp-caught",
+          "refuse": "Not here. Go back to the water and wait.",
+          "when": {
+            "stage": ">=10",
+            "flags": {
+              "osvg.cmp.prey.pending": 1,
+              "osvg.cmp.prey.route": 1
+            },
+            "globals": {
+              "GuildOverhaul.esp|00082F": 1
+            }
+          },
+          "onEnd": {
+            "stage": 20,
+            "flags": {
+              "osvg.cmp.prey.pending": 0,
+              "osvg.cmp.prey.route": 0,
+              "osvg.cmp.prey.trick": 0,
+              "osvg.cmp.prey.runs": "+1",
+              "osvg.cmp.prey.losses": "+1",
+              "osvg.cmp.trophy": 1,
+              "osvg.me.lead": "-1"
+            },
+            "globals": {
+              "GuildOverhaul.esp|000817": 1,
+              "GuildOverhaul.esp|000818": 2
+            },
+            "quests": {
+              "GuildOverhaul.esp|000829": 300
+            }
+          },
+          "fids": {
+            "topic": "00083A",
+            "info": "00083B",
+            "branch": "00083C",
+            "gate": "00083D"
+          }
+        },
+        {
+          "id": "call-off",
+          "npc": "aela",
+          "say": "Call it off. Not today.",
+          "reply": "Then go home, prey. I'll walk back slow.",
+          "when": {
+            "stage": ">=10",
+            "flags": {
+              "osvg.cmp.prey.pending": 1
+            }
+          },
+          "onEnd": {
+            "flags": {
+              "osvg.cmp.prey.pending": 0,
+              "osvg.cmp.prey.route": 0,
+              "osvg.cmp.prey.trick": 0
+            },
+            "globals": {
+              "GuildOverhaul.esp|000817": 1,
+              "GuildOverhaul.esp|000818": 2
+            },
+            "quests": {
+              "GuildOverhaul.esp|000829": 300
+            }
+          },
+          "fids": {
+            "topic": "00083E",
+            "info": "00083F",
+            "branch": "000840",
+            "gate": "000841"
+          }
+        }
+      ],
+      "fids": {
+        "quest": "00082E",
+        "view": "00082F"
+      },
+      "aliases": {
+        "aela": 0
+      }
+    }
+  },
+  "nextFormId": "000842"
+}

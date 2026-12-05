@@ -1,0 +1,544 @@
+{
+  "osvg-col-f-onmund": {
+    "title": "Steady Hands",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "onmund": {
+        "id": "Skyrim.esm|01C194"
+      }
+    },
+    "setup": {
+      "furniture": {
+        "type": "bed"
+      },
+      "auto": false,
+      "positions": [
+        "onmund",
+        "player"
+      ]
+    },
+    "requires": {
+      "hour": [
+        20,
+        6
+      ],
+      "where": {
+        "places": [
+          "Skyrim.esm|0D16E5"
+        ],
+        "indoors": true
+      }
+    },
+    "start": "date",
+    "beats": {
+      "date": {
+        "scene": "OStimSingleBedLeft2PBothSittingMF",
+        "climax": {
+          "player": "hold",
+          "onmund": "hold"
+        },
+        "excitement": {
+          "player": 10,
+          "onmund": 15
+        },
+        "next": "talk",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Onmund has set out supper on his bed because his room has no table: smoked salmon from home, a heel of bread and a stoppered bottle of mead. The bread is black on one side."
+          },
+          {
+            "who": "onmund",
+            "text": "I toasted it. With Flames. It went a bit further than toasted."
+          },
+          {
+            "who": "player",
+            "text": "It's perfect. Burnt bread is a Nord delicacy."
+          },
+          {
+            "who": "onmund",
+            "text": "It isn't. But thank you.",
+            "emotion": "happy"
+          },
+          {
+            "who": "onmund",
+            "text": "The mead's from my father. He'd hate why I'm opening it."
+          },
+          {
+            "who": "player",
+            "text": "(He's been fidgeting since I sat down. Big hands, shoulders like a woodcutter, and he can't look at me for more than a breath.)"
+          }
+        ]
+      },
+      "talk": {
+        "excitement": {
+          "player": 15,
+          "onmund": 25
+        },
+        "prompt": "He's waiting for you to decide.",
+        "say": [
+          {
+            "who": "onmund",
+            "text": "Can I say something stupid? I'm nervous of you. Not scared. Nervous. My fire spells go wild when I'm nervous, and you make my hands feel like I'm holding a lit torch by the wrong end."
+          },
+          {
+            "who": "player",
+            "text": "Then hold something else."
+          },
+          {
+            "who": "narrator",
+            "text": "You put his hand on your thigh. It's shaking. It's also very warm."
+          },
+          {
+            "who": "player",
+            "text": "(A Nord who could split a log with one swing, and he's trembling over my knee. Gods, I want to see what he's like when he stops shaking.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Kiss him",
+            "next": "kiss"
+          },
+          {
+            "text": "Make him ask",
+            "next": "ask"
+          }
+        ]
+      },
+      "kiss": {
+        "scene": "OStim2PStandingKissHoldingHipMF",
+        "excitement": {
+          "player": 25,
+          "onmund": 35
+        },
+        "next": "strip",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You stand, pull him up off the bed by his collar, take his face in both hands and kiss him. He makes a sound against your mouth like he's been holding his breath for a month."
+          },
+          {
+            "who": "narrator",
+            "text": "He kisses back clumsily at first, then less clumsily, then his big hands find your waist and grip."
+          },
+          {
+            "who": "onmund",
+            "text": "Oh. Oh, that's... can I do that again?"
+          },
+          {
+            "who": "player",
+            "text": "You can do a lot more than that."
+          }
+        ]
+      },
+      "ask": {
+        "excitement": {
+          "player": 25,
+          "onmund": 35
+        },
+        "next": "strip",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You don't kiss him. You lean back on your hands and wait."
+          },
+          {
+            "who": "player",
+            "text": "Ask me. Properly. Out loud."
+          },
+          {
+            "who": "onmund",
+            "text": "Can I... gods. Can I kiss you? Can I take your robe off? Can I touch you? Everywhere?"
+          },
+          {
+            "who": "player",
+            "text": "That's three questions. Yes, yes and yes."
+          },
+          {
+            "who": "player",
+            "text": "(He went red to the collarbone saying \"everywhere\". I'm going to make him say a lot worse before the night's out.)"
+          }
+        ]
+      },
+      "strip": {
+        "scene": "OStimSingleBedLeft2PSittingStandingMF",
+        "undress": {
+          "player": "all",
+          "onmund": [
+            "head",
+            31,
+            "top"
+          ]
+        },
+        "excitement": {
+          "player": 35,
+          "onmund": 50
+        },
+        "next": "feet",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "With him sitting on the bed, you stand between his knees, one hand on his shoulder to keep him there, and let him undo your robe."
+          },
+          {
+            "who": "narrator",
+            "text": "His fingers fumble every clasp. When it falls open he just stares at your tits like a man who's found a dragon's hoard."
+          },
+          {
+            "who": "player",
+            "text": "Touch them. You're allowed."
+          },
+          {
+            "who": "narrator",
+            "text": "He cups them in his big rough palms, thumbs dragging over your nipples, and his breeches tent so hard it looks painful."
+          },
+          {
+            "who": "onmund",
+            "text": "You're so soft. I thought my hands would be too rough."
+          },
+          {
+            "who": "onmund",
+            "text": "Can I taste them? Your tits, I mean. I want my mouth on them."
+          },
+          {
+            "who": "player",
+            "text": "(They are rough. That's the best part. Calluses scraping my nipples and I'm already dripping down my thighs.)"
+          }
+        ]
+      },
+      "feet": {
+        "scene": "LeitoAfBedFeetMissionary-2",
+        "fallback": "OStimSingleBedLeft2PStandingSittingMF",
+        "undress": {
+          "onmund": [
+            "head",
+            31,
+            "top",
+            "bottom",
+            "hands",
+            "feet"
+          ]
+        },
+        "excitement": {
+          "player": 45,
+          "onmund": 60
+        },
+        "next": "fingers",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You sit on the edge of the bed, lean back on one hand and set one bare foot on his chest. He stands at the edge of the bed, catches your ankle like it's something breakable, and kisses the arch."
+          },
+          {
+            "who": "onmund",
+            "text": "I've thought about your feet. I've never told anyone that. You walk across the courtyard in the snow and I can't think about Destruction."
+          },
+          {
+            "who": "onmund",
+            "text": "Your foot on my cock... gods. I'm going to make a mess of you."
+          },
+          {
+            "who": "player",
+            "text": "Then show me what you thought about."
+          },
+          {
+            "who": "narrator",
+            "text": "He sucks your toes into his mouth one by one, groaning, and you slide your other foot down and wrap your sole around his cock and stroke him with it. He's leaking already."
+          },
+          {
+            "who": "narrator",
+            "text": "Your hand drifts between your legs and you rub yourself while he worships you, slow circles on your clit to the rhythm of his tongue."
+          },
+          {
+            "who": "player",
+            "text": "(Shy Onmund, sucking my toes like they're sweets, fucking my foot. Nobody in this College would believe it.)"
+          }
+        ]
+      },
+      "fingers": {
+        "scene": "OStim2PStandingKissFingeringMF",
+        "excitement": {
+          "player": 60,
+          "onmund": 60
+        },
+        "next": "ride",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You stand up, take his wrist and guide his hand between your legs. His other hand cups the back of your head and he kisses you, clumsy and hungry, as he pushes two thick fingers inside you."
+          },
+          {
+            "who": "player",
+            "text": "Good. Slower. There. Curl them."
+          },
+          {
+            "who": "onmund",
+            "text": "Like this?"
+          },
+          {
+            "who": "onmund",
+            "text": "You're so wet. Is that... for me? All of that?"
+          },
+          {
+            "who": "narrator",
+            "text": "He learns fast. He watches what makes your thighs jump and does it again, and again, his thumb on your clit, until your cunt is clenching around his fingers and you're clinging to his shirt."
+          },
+          {
+            "who": "player",
+            "text": "(He's paying attention. He's actually paying attention. I could get very used to a man who studies me like a spellbook.)"
+          }
+        ]
+      },
+      "ride": {
+        "scene": "AnubsAfBedP-5",
+        "excitement": {
+          "player": 75,
+          "onmund": 75
+        },
+        "prompt": "He's holding back with everything he has.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You push him down onto his back, squat over him and sink onto his cock in one long slide. He's thick and stretches you, and he groans so hard the bed shakes."
+          },
+          {
+            "who": "onmund",
+            "text": "Oh gods. Oh gods, you're tight. I'm not going to last."
+          },
+          {
+            "who": "onmund",
+            "text": "Your cunt's squeezing me. Gods, ride me, I can't think."
+          },
+          {
+            "who": "player",
+            "text": "You will. Breathe. You don't get to come until I do."
+          },
+          {
+            "who": "narrator",
+            "text": "He can't hold still. His hips keep bucking up into you on their own, and you push them back down with both hands on his belly. He bucks again."
+          },
+          {
+            "who": "onmund",
+            "text": "Sorry. Sorry. I can't stop."
+          },
+          {
+            "who": "player",
+            "text": "(His fire's in his skin. He's burning hot under my palms and his cock is twitching when I clench. Each time it does, he whimpers.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Slow",
+            "next": "slow"
+          },
+          {
+            "text": "Let him go",
+            "next": "go"
+          }
+        ],
+        "fallback": "OStimSingleBedLeft2PCowgirlMF"
+      },
+      "slow": {
+        "scene": "LeitoAfBedFeetMissionary-4",
+        "fallback": "OStimSingleBedLeft2PStandingSittingMF",
+        "excitement": {
+          "player": 90,
+          "onmund": 85
+        },
+        "next": "peak-slow",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You lie back and give him your legs. He stands at the bed's edge, holds your calves against his chest and slides back into you, unhurried, to the hilt, turning his head to kiss your ankle with each thrust."
+          },
+          {
+            "who": "player",
+            "text": "Just like that. Don't speed up. Make me feel all of it."
+          },
+          {
+            "who": "onmund",
+            "text": "I can feel you squeezing. Every inch. Gods, I could do this all night."
+          },
+          {
+            "who": "player",
+            "text": "(Unhurried, all of him, his mouth on my foot. I'm going to come and he's barely moving.)"
+          }
+        ]
+      },
+      "go": {
+        "scene": "AnubsHold-5",
+        "fallback": "OStimSingleBedLeft2PCowgirlMF",
+        "excitement": {
+          "player": 90,
+          "onmund": 90
+        },
+        "next": "peak",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You tell him he can stop holding back. He sits up, scoops you up by the thighs and stands with you wrapped around him, his cock still buried in you."
+          },
+          {
+            "who": "narrator",
+            "text": "He fucks you up and down on it in the middle of his room, holding all your weight like it's nothing, and you cling to his neck and kiss him to keep from screaming."
+          },
+          {
+            "who": "onmund",
+            "text": "I want to fuck you till the wall comes down. Is that all right?"
+          },
+          {
+            "who": "player",
+            "text": "It's more than all right. Harder. Don't put me down."
+          },
+          {
+            "who": "player",
+            "text": "(So that's what's under the shyness. A Nord. A real one. I can feel the strength in his arms with every bounce.)"
+          }
+        ]
+      },
+      "peak-slow": {
+        "excitement": {
+          "player": 100,
+          "onmund": 95
+        },
+        "climax": {
+          "player": "now",
+          "onmund": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come with one leg on his shoulder and his hand spreading the other, your cunt clamping down on him in long pulses, crying out his name loud enough that someone in the next room thumps the wall."
+          },
+          {
+            "who": "player",
+            "text": "Now you. Come inside me."
+          },
+          {
+            "who": "onmund",
+            "text": "You feel so good on my cock. I can't... I'm..."
+          }
+        ],
+        "next": "peak-slow-c",
+        "scene": "LeitoAfBedFeetMissionary-3",
+        "fallback": "OStimSingleBedLeft2PStandingSittingMF"
+      },
+      "peak-slow-c": {
+        "climax": {
+          "onmund": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He groans against your ankle, his grip on your calf tightening, and spills deep inside you in slow hot pulses."
+          },
+          {
+            "who": "onmund",
+            "text": "I... I've never... that was..."
+          }
+        ],
+        "next": "bedtalk"
+      },
+      "peak": {
+        "excitement": {
+          "player": 100,
+          "onmund": 95
+        },
+        "climax": {
+          "player": "now",
+          "onmund": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come hard, your cunt clamping down on him in long pulses, shaking against him, crying out his name loud enough that someone in the next room thumps the wall."
+          },
+          {
+            "who": "player",
+            "text": "Now you. Come inside me."
+          },
+          {
+            "who": "onmund",
+            "text": "You feel so good on my cock. Gods. Gods."
+          }
+        ],
+        "next": "peak-c"
+      },
+      "peak-c": {
+        "climax": {
+          "onmund": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Permission is all he needed. He groans into your neck and spills deep inside you, hips jerking, heat flooding you, holding you so tight you can't breathe."
+          },
+          {
+            "who": "onmund",
+            "text": "I... I've never... that was..."
+          }
+        ],
+        "next": "bedtalk"
+      },
+      "bedtalk": {
+        "scene": "OStimSingleBedLeft2PBothSittingMF",
+        "noBack": true,
+        "next": "candle",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Afterwards you sit tangled together on his narrow bed, sticky and warm, passing the mead back and forth and eating salmon off his fingers."
+          },
+          {
+            "who": "onmund",
+            "text": "My hands stopped shaking. Look."
+          },
+          {
+            "who": "narrator",
+            "text": "He holds one up. Steady as a stone."
+          },
+          {
+            "who": "onmund",
+            "text": "You got my family's amulet back for me. I never did find a way to thank you for that.",
+            "requires": {
+              "quest": {
+                "Skyrim.esm|06BC33": ">=200"
+              }
+            }
+          },
+          {
+            "who": "player",
+            "text": "Move over. I'm staying for breakfast."
+          },
+          {
+            "who": "player",
+            "text": "(He'll want to do it again before breakfast. I'll let him. Maybe I'll let him ask nicely first.)"
+          }
+        ]
+      },
+      "candle": {
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He reaches past you and lights the candle by the bed with a flick of Flames. The flame comes out small and clean, and it stays exactly where he put it."
+          },
+          {
+            "who": "onmund",
+            "text": "Look at that. Steady. First time all term."
+          },
+          {
+            "who": "player",
+            "text": "(Steady hands. I did that.)"
+          }
+        ]
+      }
+    }
+  }
+}

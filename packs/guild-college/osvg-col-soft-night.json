@@ -1,0 +1,1291 @@
+{
+  "osvg-col-soft-night": {
+    "title": "A Kettle for Two",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "colette": {
+        "id": "Skyrim.esm|01C19A"
+      }
+    },
+    "setup": {
+      "furniture": {
+        "type": "bed"
+      },
+      "auto": false,
+      "positions": [
+        "player",
+        "colette"
+      ]
+    },
+    "requires": {
+      "hour": [
+        20,
+        6
+      ],
+      "where": {
+        "places": [
+          "Skyrim.esm|01EB74"
+        ],
+        "indoors": true
+      }
+    },
+    "start": "door",
+    "beats": {
+      "door": {
+        "scene": "OStimSingleBedLeft2PBothSittingKissMF",
+        "next": "kiss",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Colette's bed is narrow and half buried in books. She sweeps them onto the floor with one arm, sits on the edge and pulls you down beside her."
+          },
+          {
+            "who": "colette",
+            "text": "Faralda again? Sit. I'll heal the welts. No... I'll look at them first.",
+            "emotion": "shy",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.welts": "==1"
+              }
+            }
+          },
+          {
+            "who": "colette",
+            "text": "I've got tea leaves from Solitude. I was saving them for company, which is a very effective way to make tea last forever."
+          },
+          {
+            "who": "player",
+            "text": "We'll use them in the morning."
+          },
+          {
+            "who": "colette",
+            "text": "A morning. Yes. I'd like a morning with you.",
+            "emotion": "shy"
+          },
+          {
+            "who": "player",
+            "text": "*Her hand's already on my thigh. High up. She's pretending it isn't.*"
+          }
+        ]
+      },
+      "kiss": {
+        "scene": "OStimSingleBedLeft2PSittingOnLapMF",
+        "climax": {
+          "player": "hold",
+          "colette": "hold"
+        },
+        "excitement": {
+          "player": 25,
+          "colette": 25
+        },
+        "prompt": "How do you take her?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She climbs into your lap and kisses you, laughing into it, then not laughing. Her hips settle on the hard bulge in your trousers and stay there."
+          },
+          {
+            "who": "colette",
+            "text": "I'm going to talk the whole time. I always do. Tell me what you want, and I'll... no, I'll still talk. You'll have to decide what to do about it.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "*I can feel the heat of her through her robe. She's rocking on me and doesn't know she's doing it.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Kiss her quiet and lay her down",
+            "next": "touch",
+            "sets": {
+              "osvg.col.colette.night": 1
+            }
+          },
+          {
+            "text": "Lie back and let her have you",
+            "next": "worship",
+            "sets": {
+              "osvg.col.colette.night": 2
+            }
+          }
+        ]
+      },
+      "touch": {
+        "scene": "AnubsABed2-1",
+        "fallback": "OStimSingleBedLeft2PBothSittingKissMF",
+        "undress": {
+          "colette": "all"
+        },
+        "excitement": {
+          "colette": 45
+        },
+        "next": "taste",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You kiss her mid-word and push her robe off her shoulders. Underneath she's naked, pale and freckled, nipples tight as pebbles."
+          },
+          {
+            "who": "narrator",
+            "text": "You slide two fingers into her. She's already slick, hot and clinging, and she makes a sound she clearly doesn't approve of."
+          },
+          {
+            "who": "colette",
+            "text": "That's... gods, that's both of them, isn't it. Slower. No. Exactly that. You're lovely when you do that.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "*She clamps around my fingers every time I curl them. Like she's trying to keep me in.*"
+          }
+        ]
+      },
+      "taste": {
+        "scene": "LeitoAfBed69-3",
+        "fallback": "OStimSingleBedLeft2PBothSittingKissMF",
+        "undress": {
+          "player": "all"
+        },
+        "excitement": {
+          "player": 45,
+          "colette": 60
+        },
+        "next": "ready",
+        "say": [
+          {
+            "who": "colette",
+            "text": "Lie down. I want my hands on you while you... yes. Like that. I'll put you in my mouth in a moment. I'm admiring it first."
+          },
+          {
+            "who": "narrator",
+            "text": "She straddles your face and you lick her open, slow, tongue flat, tasting salt and lavender soap. Her fist wraps your cock and strokes it in time with your tongue."
+          },
+          {
+            "who": "player",
+            "text": "*She's dripping on my chin. Every time I find her clit her hand squeezes my cock like a reflex.*"
+          },
+          {
+            "who": "colette",
+            "text": "You're so hard. You're so... thick. I keep losing the word. Don't stop licking, I'll find it.",
+            "emotion": "aroused"
+          }
+        ]
+      },
+      "ready": {
+        "scene": "LeitoAfBedMissionary-1",
+        "fallback": "OStimSingleBedLeft2PBothSittingKissMF",
+        "next": "together",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You turn her onto her back and kiss her, thumb circling her clit, your cock lying heavy on her belly."
+          },
+          {
+            "who": "colette",
+            "text": "Please. Now. I'm not asking politely, I'm asking very impolitely. Put it in me."
+          },
+          {
+            "who": "player",
+            "text": "Tell me how wet you are."
+          },
+          {
+            "who": "colette",
+            "text": "Soaking. Ruined. You did that. Put it in me.",
+            "emotion": "shy"
+          },
+          {
+            "who": "player",
+            "text": "*She's never said it out loud before. I can tell by how red she's gone.*"
+          }
+        ]
+      },
+      "together": {
+        "scene": "BillyyBmiss-2",
+        "fallback": "OStimSingleBedRight2PCowgirlMF",
+        "excitement": {
+          "player": 65,
+          "colette": 75
+        },
+        "next": "close",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You stand at the edge of the bed, hook her knees over your arms and push into her inch by inch, until you're buried to the root."
+          },
+          {
+            "who": "colette",
+            "text": "Oh. Oh, you're so deep. Don't move. Move. Slowly. Let me feel every bit of it going in.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "narrator",
+            "text": "You fuck her slow and steady, leaning down to kiss her each time you bottom out. The wet sound of it fills the little room."
+          },
+          {
+            "who": "player",
+            "text": "*Every stroke drags a gasp out of her. The lecture voice is gone. It's only my name now, and \"there\".*"
+          }
+        ]
+      },
+      "close": {
+        "scene": "NibblesAfTablefuck-3",
+        "fallback": "OStimSingleBedRight2PCowgirlMF",
+        "climax": {
+          "colette": "hold",
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She drags you down on top of her, locks her legs around your back and holds you in. You grind into her short and deep, chest to chest, her nails in your shoulders."
+          },
+          {
+            "who": "colette",
+            "text": "Don't stop, don't you dare stop, I'm... I'm...",
+            "emotion": "aroused"
+          }
+        ],
+        "next": "close-c"
+      },
+      "close-c": {
+        "climax": {
+          "colette": "now",
+          "player": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She comes with your name caught in her throat, her cunt clenching around you in long wet pulses, heels digging into your back."
+          },
+          {
+            "who": "narrator",
+            "text": "Her nails drag down your back and her whole body tightens under you, once, twice, then shakes loose."
+          },
+          {
+            "who": "colette",
+            "text": "Hold me. Hold me there."
+          }
+        ],
+        "next": "close-c2"
+      },
+      "close-c2": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "It pulls you over with her. You come buried deep, filling her in thick throbs, while she holds you there and whispers \"yes, yes, all of it.\""
+          },
+          {
+            "who": "player",
+            "text": "*My whole body's ringing. Hers too.*"
+          }
+        ],
+        "next": "afterglow"
+      },
+      "worship": {
+        "scene": "AnubsBedEdge-1",
+        "fallback": "OStimSingleBedLeft2PBothSittingKissMF",
+        "undress": {
+          "player": "all"
+        },
+        "excitement": {
+          "player": 40
+        },
+        "next": "mouth",
+        "say": [
+          {
+            "who": "colette",
+            "text": "No. You lie down. You've spent all term being polite to me. I'm going to be thorough with you."
+          },
+          {
+            "who": "narrator",
+            "text": "She strips you like a patient, briskly, then not briskly at all. She kisses down your chest, your stomach, the crease of your hip, and wraps her hand around your cock."
+          },
+          {
+            "who": "colette",
+            "text": "Look at you. Gods. You're beautiful. I'm going to describe every part of you, and you're going to lie there and take it.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "*Her hand is warm and slow, and she's studying my face like she'll be examined on it.*"
+          }
+        ]
+      },
+      "mouth": {
+        "scene": "BillyyBlaysidebj-4",
+        "fallback": "OStimSingleBedLeft2PBothSittingKissMF",
+        "excitement": {
+          "player": 60,
+          "colette": 40
+        },
+        "next": "breasts",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She lies down beside your hips and takes you into her mouth, slowly, all the way down until her nose brushes your belly."
+          },
+          {
+            "who": "colette",
+            "text": "Mm. You taste of salt. I like it. I'd like that noted."
+          },
+          {
+            "who": "narrator",
+            "text": "She sucks you wet and noisy, tongue swirling the head, then pulls off to kiss the length of you and goes back down again."
+          },
+          {
+            "who": "player",
+            "text": "*She's moaning around my cock. She's enjoying this more than I am, and I'm enjoying it a lot.*"
+          },
+          {
+            "who": "player",
+            "text": "Deeper. I want to feel your throat round me."
+          },
+          {
+            "who": "narrator",
+            "text": "She does, gagging once, eyes watering, and doesn't pull off until you're throbbing on her tongue."
+          },
+          {
+            "who": "player",
+            "text": "Colette. Your mouth is wicked."
+          },
+          {
+            "who": "colette",
+            "text": "Thank you. I've had nobody to practise on but a sense of duty.",
+            "emotion": "happy"
+          }
+        ]
+      },
+      "breasts": {
+        "scene": "AnubsABedBoobjob-4",
+        "fallback": "OStimSingleBedLeft2PBothSittingKissMF",
+        "undress": {
+          "colette": "all"
+        },
+        "next": "lesson",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She shrugs off her robe, kneels between your legs and squeezes her small tits around your spit-wet cock."
+          },
+          {
+            "who": "colette",
+            "text": "There's not much of me here. Make do. Tell me it's good.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "It's good. You're perfect."
+          },
+          {
+            "who": "narrator",
+            "text": "She slides up and down you, kissing the tip every time it pushes up between her breasts."
+          },
+          {
+            "who": "player",
+            "text": "*Perfect's the wrong word. She's better than that. She's mine tonight.*"
+          }
+        ]
+      },
+      "lesson": {
+        "scene": "AnubsAdultBed-1",
+        "fallback": "OStimSingleBedRight2PCowgirlMF",
+        "excitement": {
+          "player": 70,
+          "colette": 60
+        },
+        "prompt": "While she lectures",
+        "say": [
+          {
+            "who": "colette",
+            "text": "Now. This part is in no textbook I own, so I'm going to narrate. Don't interrupt."
+          },
+          {
+            "who": "narrator",
+            "text": "She climbs over you and sinks onto your cock slowly, describing it in her lecture voice, and the voice keeps breaking on the long words."
+          },
+          {
+            "who": "colette",
+            "text": "The patient presents with... oh. Considerable... considerable. He fills me right up. That's my diagnosis.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "*She's so tight like this. Every time she sinks down her eyes go unfocused.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Tell her she's a good teacher",
+            "next": "praised"
+          },
+          {
+            "text": "Let her finish the lecture",
+            "next": "lecture"
+          }
+        ]
+      },
+      "praised": {
+        "scene": "LeitoAfBedCowgirl-3",
+        "fallback": "OStimSingleBedRight2PCowgirlMF",
+        "next": "close-lesson",
+        "say": [
+          {
+            "who": "player",
+            "text": "You're a good teacher, Colette. The best in this College."
+          },
+          {
+            "who": "narrator",
+            "text": "She flushes from her ears down to her breasts, laces her fingers through yours and rides you faster, grinding down hard each time she takes you to the root."
+          },
+          {
+            "who": "colette",
+            "text": "You can't say that while I'm... I'll never get through the... Say it again. No, don't, I'll come. Say it again.",
+            "emotion": "shy"
+          },
+          {
+            "who": "player",
+            "text": "*She's squeezing my hands as hard as her cunt squeezes my cock.*"
+          }
+        ]
+      },
+      "lecture": {
+        "scene": "LeitoAfBedAnalReCow-4",
+        "fallback": "OStimSingleBedRight2PCowgirlMF",
+        "next": "close-lesson",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You let her get through all of it. She turns round and rides you facing away, rubbing her clit while she grades her own performance aloud."
+          },
+          {
+            "who": "colette",
+            "text": "Section three. Depth. Excellent. Section four. My hand. Also excellent. Section five: I'm going to come on your cock, I'm afraid, and lose marks for it."
+          },
+          {
+            "who": "player",
+            "text": "*I can watch myself sliding in and out of her, shining wet. She's gripping so hard it's a fight to hold on.*"
+          }
+        ]
+      },
+      "close-lesson": {
+        "scene": "LeitoAfBedCowgirl-2",
+        "fallback": "OStimSingleBedRight2PCowgirlMF",
+        "climax": {
+          "player": "hold",
+          "colette": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She stops narrating. She wraps her arms round your neck and rocks on you, slow and deep, forehead to forehead."
+          },
+          {
+            "who": "colette",
+            "text": "Don't... don't come yet. Me first. Me first, and then I want...",
+            "emotion": "aroused"
+          }
+        ],
+        "next": "close-lesson-c"
+      },
+      "close-lesson-c": {
+        "climax": {
+          "colette": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She comes riding you, shaking, her cunt fluttering and clamping round your cock while she gasps into your mouth."
+          },
+          {
+            "who": "narrator",
+            "text": "She grinds through the last of it in small helpless jerks, then lifts off you, dripping."
+          },
+          {
+            "who": "player",
+            "text": "Colette. Don't stop now. I'm right there."
+          }
+        ],
+        "next": "on-her"
+      },
+      "on-her": {
+        "scene": "BillyyBboobj-5",
+        "fallback": "OStimSingleBedLeft2PBothSittingKissMF",
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "colette",
+            "text": "Not inside. I want to see it. I've never... I want to *see* it.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "narrator",
+            "text": "She slides down, kneels between your legs and wraps her small tits round your cock, slick from her own cunt, jerking the head against her skin."
+          },
+          {
+            "who": "player",
+            "text": "Squeeze them round me. Harder. I'm going to cover you."
+          }
+        ],
+        "next": "on-her-c"
+      },
+      "on-her-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You spurt across her chest in hot, thick ropes, up to her throat, and she holds you there and lets you."
+          },
+          {
+            "who": "narrator",
+            "text": "She watches every pulse with total scientific concentration, then drags a finger through it and tastes it."
+          },
+          {
+            "who": "colette",
+            "text": "Salt. Confirmed.",
+            "emotion": "happy"
+          }
+        ],
+        "next": "afterglow"
+      },
+      "afterglow": {
+        "scene": "OStimSingleBedRight2PBothSittingKissMF",
+        "prompt": "The candle is nearly out.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Later you sit side by side on the edge of the bed, sticky and wrecked, her head on your shoulder."
+          },
+          {
+            "who": "colette",
+            "text": "I talk too much in class because if I leave a pause somebody fills it with a joke."
+          },
+          {
+            "who": "player",
+            "text": "I like the pauses."
+          },
+          {
+            "who": "colette",
+            "text": "Yes. I think I'm beginning to like them too."
+          },
+          {
+            "who": "player",
+            "text": "*Her fingers are drawing slow circles on my thigh again. Higher each time.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Again. Slower this time",
+            "next": "again"
+          },
+          {
+            "text": "Hold her and sleep",
+            "next": "morning"
+          }
+        ]
+      },
+      "again": {
+        "scene": "AnubsBedEdge-2",
+        "fallback": "OStimSingleBedLeft2PBothSittingKissMF",
+        "climax": {
+          "player": "hold",
+          "colette": "hold"
+        },
+        "next": "again-slow",
+        "say": [
+          {
+            "who": "colette",
+            "text": "Again? You're... oh. You are. Already. That's medically remarkable."
+          },
+          {
+            "who": "narrator",
+            "text": "She leans over you and kisses you lazily while her hand works your cock back to full hardness, slow and slick with both of you."
+          },
+          {
+            "who": "player",
+            "text": "*There's no hurry now. I want to feel all of it this time.*"
+          }
+        ]
+      },
+      "again-slow": {
+        "scene": "OStimSingleBedLeft2PCowgirlMF",
+        "climax": {
+          "colette": "hold",
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You sit on the edge of the bed and pull her into your lap. She takes you in again, sore and soaked, and you barely move at all, just rocking together."
+          },
+          {
+            "who": "colette",
+            "text": "This one's not for the notes. This one's just mine.",
+            "emotion": "shy"
+          },
+          {
+            "who": "narrator",
+            "text": "It builds so slowly it hardly feels like it's happening."
+          }
+        ],
+        "next": "again-slow-c"
+      },
+      "again-slow-c": {
+        "climax": {
+          "colette": "now",
+          "player": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Then she shudders against you and clenches tight around your cock."
+          },
+          {
+            "who": "narrator",
+            "text": "Her cunt pulses round your cock, slow and soft, and she breathes out against your neck like she's been holding it all night."
+          },
+          {
+            "who": "colette",
+            "text": "Oh. There it is."
+          }
+        ],
+        "next": "again-slow-c2"
+      },
+      "again-slow-c2": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come deep inside her. One last throb makes her lift her head off your shoulder. She kisses the damp patch her cheek left there."
+          },
+          {
+            "who": "player",
+            "text": "*Quiet. Warm. I could sleep like this.*"
+          }
+        ],
+        "next": "morning"
+      },
+      "morning": {
+        "scene": "OStim2PStandingApartMF",
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "At dawn she warms the kettle with a healing spell. The snow at the window turns a little less blue."
+          },
+          {
+            "who": "colette",
+            "text": "There. The only use for Restoration the whole College would agree on. Do you take honey?",
+            "emotion": "happy"
+          },
+          {
+            "who": "player",
+            "text": "Honey, please. I'll bring the next tin of leaves. And another chair."
+          },
+          {
+            "who": "colette",
+            "text": "The one by my desk is yours already."
+          },
+          {
+            "who": "player",
+            "text": "*She's wearing my shirt. She hasn't noticed. I'm not going to tell her.*"
+          }
+        ]
+      }
+    }
+  },
+  "osvg-col-soft-night-ff": {
+    "versionOf": "osvg-col-soft-night",
+    "pairing": "FF",
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "player",
+        "colette"
+      ]
+    },
+    "start": "door",
+    "beats": {
+      "door": {
+        "scene": "OARE_StandingEmbraceCute",
+        "fallback": "OStim2PSittingFF",
+        "next": "kiss",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Colette shuts the door with her heel and walks straight into your arms, as if she's been planning it all through supper."
+          },
+          {
+            "who": "colette",
+            "text": "Faralda again? Sit. I'll heal the welts. No... I'll look at them first.",
+            "emotion": "shy",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.welts": "==1"
+              }
+            }
+          },
+          {
+            "who": "colette",
+            "text": "I've got tea leaves from Solitude. I was saving them for company, which is a very effective way to make tea last forever."
+          },
+          {
+            "who": "player",
+            "text": "We'll use them in the morning."
+          },
+          {
+            "who": "colette",
+            "text": "A morning. Yes. I'd like a morning with you.",
+            "emotion": "shy"
+          },
+          {
+            "who": "player",
+            "text": "*She's pressed against me from knee to chin. She's pretending that's an accident.*"
+          }
+        ]
+      },
+      "kiss": {
+        "scene": "OARE_StandingEmbraceKiss",
+        "fallback": "OStim2PSittingFF",
+        "climax": {
+          "player": "hold",
+          "colette": "hold"
+        },
+        "excitement": {
+          "player": 25,
+          "colette": 25
+        },
+        "prompt": "How do you take her?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She kisses you, laughing into it, then not laughing. Her thigh slides between yours and presses up, hard."
+          },
+          {
+            "who": "colette",
+            "text": "I'm going to talk the whole time. I always do. Tell me what you want, and I'll... no, I'll still talk. You'll have to decide what to do about it.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "*I'm grinding on her leg already. Gods, I've wanted this all term.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Kiss her quiet and lay her down",
+            "next": "touch",
+            "sets": {
+              "osvg.col.colette.night": 1
+            }
+          },
+          {
+            "text": "Lie back and let her have you",
+            "next": "worship",
+            "sets": {
+              "osvg.col.colette.night": 2
+            }
+          }
+        ]
+      },
+      "touch": {
+        "scene": "OARE_SpooningCuddleKissMasturbation",
+        "fallback": "OStim2PSittingFF",
+        "undress": {
+          "colette": "all"
+        },
+        "excitement": {
+          "colette": 45
+        },
+        "next": "taste",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You pull her down onto the rug, push her robe off her shoulders and spoon in behind her. Your hand slides down her belly and between her legs. She's soaked."
+          },
+          {
+            "who": "narrator",
+            "text": "You rub her clit in slow circles and she kisses you over her shoulder, messy, open-mouthed, grinding back against you."
+          },
+          {
+            "who": "colette",
+            "text": "That's... gods, yes. Slower. No. Exactly that. You're lovely when you do that.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "*Her clit is hard under my fingers. Every circle makes her hips jerk.*"
+          }
+        ]
+      },
+      "taste": {
+        "scene": "OARE_SittingCunnilingus",
+        "fallback": "OStim2PSittingFF",
+        "undress": {
+          "player": "all"
+        },
+        "excitement": {
+          "player": 40,
+          "colette": 60
+        },
+        "next": "ready",
+        "say": [
+          {
+            "who": "colette",
+            "text": "Let me sit up. I want to watch you. Is that strange? I want to watch you do it."
+          },
+          {
+            "who": "narrator",
+            "text": "She sits back with her knees spread, and you lie down between them and lick her open, slow, tongue flat, tasting salt and lavender soap."
+          },
+          {
+            "who": "player",
+            "text": "*She's dripping on my chin. Every time I find her clit she grabs a fistful of my hair.*"
+          },
+          {
+            "who": "colette",
+            "text": "Your tongue. Your tongue is... I keep losing the word. Don't stop, I'll find it.",
+            "emotion": "aroused"
+          }
+        ]
+      },
+      "ready": {
+        "scene": "NibblesLesbiancuddling-4",
+        "fallback": "OStim2PSittingFF",
+        "next": "close",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She crawls up over you and kisses you, tasting herself on your mouth. You push two fingers into her and she rides them, hips rolling."
+          },
+          {
+            "who": "colette",
+            "text": "Please. More. I'm not asking politely, I'm asking very impolitely."
+          },
+          {
+            "who": "player",
+            "text": "Tell me how wet you are."
+          },
+          {
+            "who": "colette",
+            "text": "Soaking. Ruined. You did that. Don't stop.",
+            "emotion": "shy"
+          },
+          {
+            "who": "player",
+            "text": "*She's never said it out loud before. I can tell by how red she's gone.*"
+          }
+        ]
+      },
+      "close": {
+        "scene": "NibblesLesbiancuddling-5",
+        "fallback": "OStim2PSittingFF",
+        "climax": {
+          "colette": "hold",
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You roll her under you, lace your legs through hers and press your cunt to hers, wet on wet. You grind slowly, then not slowly at all."
+          },
+          {
+            "who": "colette",
+            "text": "Don't stop, don't you dare stop, I'm... I'm...",
+            "emotion": "aroused"
+          }
+        ],
+        "next": "close-c"
+      },
+      "close-c": {
+        "climax": {
+          "colette": "now",
+          "player": "allow"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She comes with your name caught in her throat, bucking up against you, her slick smearing your thighs."
+          },
+          {
+            "who": "narrator",
+            "text": "Her nails drag down your back and her whole body tightens under you, once, twice, then shakes loose."
+          },
+          {
+            "who": "colette",
+            "text": "Hold me. Hold me there."
+          },
+          {
+            "who": "narrator",
+            "text": "Feeling her shake pushes you over with her. You come grinding hard against her, clit to clit, while she whispers \"yes, yes, all of it.\""
+          },
+          {
+            "who": "player",
+            "text": "*My whole body's ringing. Hers too.*"
+          }
+        ],
+        "next": "afterglow"
+      },
+      "worship": {
+        "scene": "BillyyLfing1-1",
+        "fallback": "OStim2PSittingFF",
+        "undress": {
+          "player": "all"
+        },
+        "excitement": {
+          "player": 40
+        },
+        "next": "mouth",
+        "say": [
+          {
+            "who": "colette",
+            "text": "No. You lie down. You've spent all term being polite to me. I'm going to be thorough with you."
+          },
+          {
+            "who": "narrator",
+            "text": "She strips you like a patient, briskly, then not briskly at all. She cups your breasts, rolls your nipples hard between her fingers and kisses your neck."
+          },
+          {
+            "who": "colette",
+            "text": "Look at you. Gods. You're beautiful. I'm going to describe every part of you, and you're going to lie there and take it.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "*Her hands are warm and slow, and she's studying my face like she'll be examined on it.*"
+          }
+        ]
+      },
+      "mouth": {
+        "scene": "LeitoLesbian1-2",
+        "fallback": "OStim2PSittingFF",
+        "undress": {
+          "colette": "all"
+        },
+        "excitement": {
+          "player": 60,
+          "colette": 40
+        },
+        "next": "lesson",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She kisses down your belly, settles between your thighs and licks you slowly from your hole to your clit, then slides a finger in."
+          },
+          {
+            "who": "colette",
+            "text": "Mm. You taste of salt. And you're so wet. I did that. I'd like that noted."
+          },
+          {
+            "who": "narrator",
+            "text": "She sucks your clit and curls her finger, wet and noisy, moaning into you."
+          },
+          {
+            "who": "player",
+            "text": "*She's moaning against my cunt. She's enjoying this more than I am, and I'm enjoying it a lot.*"
+          },
+          {
+            "who": "player",
+            "text": "Deeper. Curl it. I want to come on your tongue."
+          },
+          {
+            "who": "player",
+            "text": "Colette. Your mouth is wicked."
+          },
+          {
+            "who": "colette",
+            "text": "Thank you. I've had nobody to practise on but a sense of duty.",
+            "emotion": "happy"
+          }
+        ]
+      },
+      "lesson": {
+        "scene": "BillyyLfing1-3",
+        "fallback": "OStim2PSittingFF",
+        "excitement": {
+          "player": 70,
+          "colette": 55
+        },
+        "prompt": "While she lectures",
+        "say": [
+          {
+            "who": "colette",
+            "text": "Now. This part is in no textbook I own, so I'm going to narrate. Don't interrupt."
+          },
+          {
+            "who": "narrator",
+            "text": "She lies along your side and works two fingers into you slowly, describing it in her lecture voice, and the voice keeps breaking on the long words."
+          },
+          {
+            "who": "colette",
+            "text": "The patient presents with... oh. You're clenching. Considerable... clenching. That's my diagnosis.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "*She curls them just right every time. She knows exactly where everything is.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Tell her she's a good teacher",
+            "next": "praised"
+          },
+          {
+            "text": "Let her finish the lecture",
+            "next": "lecture"
+          }
+        ]
+      },
+      "praised": {
+        "scene": "BillyyLcunn5-3",
+        "fallback": "OStim2PSittingFF",
+        "next": "close-lesson",
+        "say": [
+          {
+            "who": "player",
+            "text": "You're a good teacher, Colette. The best in this College."
+          },
+          {
+            "who": "narrator",
+            "text": "She flushes from her ears down to her breasts, drops her head between your legs and eats you like she means to prove it, tongue fast on your clit."
+          },
+          {
+            "who": "colette",
+            "text": "You can't say that while I'm... I'll never get through the... Say it again. No, don't, you'll make me... Say it again.",
+            "emotion": "shy"
+          },
+          {
+            "who": "player",
+            "text": "*She's licking me with her eyes shut, humming. I'm about to come on her face.*"
+          }
+        ]
+      },
+      "lecture": {
+        "scene": "BillyyLfing5-2",
+        "fallback": "OStim2PSittingFF",
+        "next": "close-lesson",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You let her get through all of it. You sit up and she kneels between your knees, fingering you slowly while she grades her own work aloud."
+          },
+          {
+            "who": "colette",
+            "text": "Section three. Depth. Excellent. Section four. The thumb. Also excellent. Section five: you're going to come on my hand, I'm afraid, and I'll take full credit."
+          },
+          {
+            "who": "player",
+            "text": "*I can hear how wet I am every time she pushes in. She's watching her fingers go in and out with total concentration.*"
+          }
+        ]
+      },
+      "close-lesson": {
+        "scene": "BillyyLtrib1-2",
+        "fallback": "OStim2PSittingFF",
+        "climax": {
+          "colette": "hold",
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She stops narrating. She climbs over you, slots her legs through yours and presses her cunt to yours, grinding slow and deep, forehead to forehead."
+          },
+          {
+            "who": "colette",
+            "text": "Come with me. Please. I want to feel it.",
+            "emotion": "aroused"
+          }
+        ],
+        "next": "close-lesson-c"
+      },
+      "close-lesson-c": {
+        "climax": {
+          "colette": "now",
+          "player": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She comes first, shaking, her hips stuttering against yours while she gasps into your mouth."
+          },
+          {
+            "who": "narrator",
+            "text": "Her cunt pulses against yours, wet and hot, and her thighs clamp round your leg as if she could hold the feeling in."
+          },
+          {
+            "who": "colette",
+            "text": "Oh... oh, there..."
+          }
+        ],
+        "next": "close-lesson-c2"
+      },
+      "close-lesson-c2": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You follow a heartbeat later, clit throbbing against hers, soaked thighs sliding, and she rocks you through it with a dazed, delighted smile."
+          },
+          {
+            "who": "player",
+            "text": "*I can feel her heartbeat through her cunt. Or mine.*"
+          }
+        ],
+        "next": "afterglow"
+      },
+      "afterglow": {
+        "scene": "OARE_SpooningKiss",
+        "fallback": "OStim2PSittingFF",
+        "prompt": "The candle is nearly out.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Later you lie tangled on the rug, sticky and wrecked, her head on your shoulder."
+          },
+          {
+            "who": "colette",
+            "text": "I talk too much in class because if I leave a pause somebody fills it with a joke."
+          },
+          {
+            "who": "player",
+            "text": "I like the pauses."
+          },
+          {
+            "who": "colette",
+            "text": "Yes. I think I'm beginning to like them too."
+          },
+          {
+            "who": "player",
+            "text": "*Her fingers are drawing slow circles on my thigh again. Higher each time.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Again. Slower this time",
+            "next": "again"
+          },
+          {
+            "text": "Hold her and sleep",
+            "next": "morning"
+          }
+        ]
+      },
+      "again": {
+        "scene": "BillyyL69side-3",
+        "fallback": "OStim2PSittingFF",
+        "climax": {
+          "player": "hold",
+          "colette": "hold"
+        },
+        "next": "again-slow",
+        "say": [
+          {
+            "who": "colette",
+            "text": "Again? You're... oh. You are. That's medically remarkable."
+          },
+          {
+            "who": "narrator",
+            "text": "She turns on her side and buries her face between your thighs, and you do the same to her, licking each other lazily, in no hurry at all."
+          },
+          {
+            "who": "player",
+            "text": "*There's no hurry now. I want to feel all of it this time.*"
+          }
+        ]
+      },
+      "again-slow": {
+        "scene": "BillyyLfing5-1",
+        "fallback": "OStim2PSittingFF",
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She sits up beside you and rubs your clit with slow, lazy fingers, kissing you, both of you sore and soaked, barely moving at all."
+          },
+          {
+            "who": "colette",
+            "text": "This one's not for the notes. This one's just mine.",
+            "emotion": "shy"
+          },
+          {
+            "who": "narrator",
+            "text": "It builds so slowly it hardly feels like it's happening, until your thighs start to shake around her hand."
+          }
+        ],
+        "next": "again-slow-c"
+      },
+      "again-slow-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come with your lips against her cheek. Her fingers stay cupped over your clit, warm and still, until your knees ease apart."
+          },
+          {
+            "who": "player",
+            "text": "*Quiet. Warm. I could sleep like this.*"
+          }
+        ],
+        "next": "morning"
+      },
+      "morning": {
+        "scene": "OStim2PStandingCloseFF",
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "At dawn she warms the kettle with a healing spell. The snow at the window turns a little less blue."
+          },
+          {
+            "who": "colette",
+            "text": "There. The only use for Restoration the whole College would agree on. Do you take honey?",
+            "emotion": "happy"
+          },
+          {
+            "who": "player",
+            "text": "Honey, please. I'll bring the next tin of leaves. And another chair."
+          },
+          {
+            "who": "colette",
+            "text": "The one by my desk is yours already."
+          },
+          {
+            "who": "player",
+            "text": "*She's wearing my shirt. She hasn't noticed. I'm not going to tell her.*"
+          }
+        ]
+      }
+    }
+  }
+}

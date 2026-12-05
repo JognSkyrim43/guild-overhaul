@@ -1,0 +1,13 @@
+{
+  "_comment": "Adult vocabulary for tools/mod_metrics.py. 'explicit' = the explicitness proxy (share of sex beats with at least one line containing one of these words, narrator lines included). 'dirty' = M5 dirty talk (spoken lines only: not the narrator, not the player's thoughts). Case-insensitive, whole words; a trailing * matches any ending (fuck* = fuck, fucking, fucked); a space matches any whitespace. Add words freely.",
+  "explicit": [
+    "cock", "cocks", "dick", "prick", "shaft", "balls", "cunt", "pussy", "clit", "clitoris", "tits", "nipple*", "breasts",
+    "ass", "arse", "asshole", "anal", "fuck*", "cum*", "come inside", "orgasm*", "climax*", "suck*", "lick*", "swallow*", "gag*",
+    "thrust*", "grind*", "wet", "soaked", "dripping", "hard", "erect*", "moan*", "naked", "slick", "throbbing", "penetrat*"
+  ],
+  "dirty": [
+    "cock", "cunt", "pussy", "prick", "dick", "fuck*", "cum*", "come", "comes", "coming", "wet", "tits", "nipple*", "ass", "arse",
+    "clit", "suck*", "lick*", "throat", "mouth", "tongue", "spread", "ride", "riding", "harder", "deeper", "beg*", "slut",
+    "whore", "filthy", "dirty", "good girl", "good boy", "take it", "open your", "open for"
+  ]
+}

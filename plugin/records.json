@@ -1,0 +1,3651 @@
+[
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ColGradeDestruction",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ColGradeRestoration",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ColGradeConjuration",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ColGradeAlteration",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ColGradeIllusion",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ColGradeEnchanting",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ColCredits",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ColExamNights",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ColRep",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ColSpecialization",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ColEyeHeat",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ColResonance",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_RaceResult",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_RaceHow",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_RacePeak",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_RacePlayerPeak",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_RaceSeconds",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_RaceMult",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "1.0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_RaceEdge",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "80"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_RaceForceOnTimeout",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "1"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ArgGold",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ArgSchool",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ArgGrade",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ArgIndex",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ArgMarker",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_ArgDays",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_Rand",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_RandMax",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "2"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_Difficulty",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "2"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_AutoReward",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "1"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_XpPass",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "300"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_XpExcellent",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "800"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_GoldPass",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "50"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_GoldExcellent",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "150"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_MailPending",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_Debug",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "Npc",
+  "editorid": "GO_FlameAtronach",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Flame Atronach"
+   },
+   {
+    "field_path": "Race",
+    "value": "0131F5:Skyrim.esm"
+   },
+   {
+    "field_path": "Class",
+    "value": "039D30:Skyrim.esm"
+   },
+   {
+    "field_path": "Voice",
+    "value": "01F1D3:Skyrim.esm"
+   },
+   {
+    "field_path": "Configuration.Level.Level",
+    "value": "10"
+   },
+   {
+    "field_path": "Configuration.Flags",
+    "value": "Female, Essential, AutoCalcStats"
+   },
+   {
+    "field_path": "Configuration.SpeedMultiplier",
+    "value": "100"
+   },
+   {
+    "field_path": "AIData.Aggression",
+    "value": "Unaggressive"
+   },
+   {
+    "field_path": "AIData.Confidence",
+    "value": "Average"
+   },
+   {
+    "field_path": "AIData.EnergyLevel",
+    "value": "50"
+   },
+   {
+    "field_path": "AIData.Assistance",
+    "value": "HelpsNobody"
+   },
+   {
+    "field_path": "AIData.Responsibility",
+    "value": "NoCrime"
+   },
+   {
+    "field_path": "Height",
+    "value": "1"
+   },
+   {
+    "field_path": "Weight",
+    "value": "50"
+   },
+   {
+    "field_path": "SoundLevel",
+    "value": "Normal"
+   },
+   {
+    "field_path": "Factions",
+    "op": "Add",
+    "compose": {
+     "type": "RankPlacement",
+     "fields": {
+      "Faction": "000DB1:Skyrim.esm",
+      "Rank": "0"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "MiscItem",
+  "editorid": "GO_ColTuningFork",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "College Tuning Fork"
+   },
+   {
+    "field_path": "Model.File",
+    "value": "Clutter\\Dwemer\\DwarvenGear.nif"
+   },
+   {
+    "field_path": "Value",
+    "value": "10"
+   },
+   {
+    "field_path": "Weight",
+    "value": "0.2"
+   }
+  ]
+ },
+ {
+  "record_type": "SoulGem",
+  "editorid": "GO_ColChargedSoulGem",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Charged College Soul Gem"
+   },
+   {
+    "field_path": "Model.File",
+    "value": "Clutter\\SoulGem\\SoulGemCommon.nif"
+   },
+   {
+    "field_path": "Value",
+    "value": "100"
+   },
+   {
+    "field_path": "Weight",
+    "value": "0.3"
+   },
+   {
+    "field_path": "ContainedSoul",
+    "value": "Common"
+   },
+   {
+    "field_path": "MaximumCapacity",
+    "value": "Common"
+   }
+  ]
+ },
+ {
+  "record_type": "Book",
+  "editorid": "GO_ColCheatSheet",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Enthir\u2019s Crib Sheet"
+   },
+   {
+    "field_path": "BookText",
+    "value": "Start with the principle. State the exception. If they ask you to show your work, start again from the exception."
+   },
+   {
+    "field_path": "Model.File",
+    "value": "Clutter\\Books\\Note01.nif"
+   },
+   {
+    "field_path": "Value",
+    "value": "0"
+   },
+   {
+    "field_path": "Weight",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "Book",
+  "editorid": "GO_ColJzCheatSheet",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "J\u2019zargo\u2019s Crib Sheet"
+   },
+   {
+    "field_path": "BookText",
+    "value": "First line: confidence. Second line: evidence. If there is no evidence, repeat the first line."
+   },
+   {
+    "field_path": "Model.File",
+    "value": "Clutter\\Books\\Note01.nif"
+   },
+   {
+    "field_path": "Value",
+    "value": "0"
+   },
+   {
+    "field_path": "Weight",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "MagicEffect",
+  "editorid": "GO_StormMarkEffect",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Storm Mark"
+   },
+   {
+    "field_path": "Archetype",
+    "op": "Set",
+    "compose": {
+     "type": "MagicEffectArchetype",
+     "fields": {
+      "Type": "Script"
+     }
+    }
+   },
+   {
+    "field_path": "CastType",
+    "value": "FireAndForget"
+   },
+   {
+    "field_path": "TargetType",
+    "value": "Self"
+   },
+   {
+    "field_path": "Flags",
+    "value": "NoDuration, NoMagnitude, NoArea, HideInUI"
+   }
+  ]
+ },
+ {
+  "record_type": "Spell",
+  "editorid": "GO_StormMark",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Storm Mark"
+   },
+   {
+    "field_path": "Type",
+    "value": "Power"
+   },
+   {
+    "field_path": "CastType",
+    "value": "FireAndForget"
+   },
+   {
+    "field_path": "TargetType",
+    "value": "Self"
+   },
+   {
+    "field_path": "EquipmentType",
+    "value": "013F44:Skyrim.esm"
+   },
+   {
+    "field_path": "Flags",
+    "value": "ManualCostCalc, NoAbsorbOrReflect"
+   },
+   {
+    "field_path": "Description",
+    "value": "Your next shock spell is 50% stronger."
+   },
+   {
+    "field_path": "Effects",
+    "op": "Add",
+    "compose": {
+     "type": "Effect",
+     "sets": [
+      {
+       "path": "BaseEffect",
+       "value": "@GO_StormMarkEffect"
+      },
+      {
+       "path": "Data",
+       "verb": "Set",
+       "compose": {
+        "type": "EffectData",
+        "fields": {
+         "Magnitude": "0",
+         "Area": "0",
+         "Duration": "0"
+        }
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "Perk",
+  "editorid": "GO_StormMarkCharge",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Storm Mark Charged"
+   },
+   {
+    "field_path": "Description",
+    "value": "Your next shock spell is 50% stronger."
+   },
+   {
+    "field_path": "NumRanks",
+    "value": "1"
+   },
+   {
+    "field_path": "Playable",
+    "value": "True"
+   },
+   {
+    "field_path": "Effects",
+    "op": "Add",
+    "compose": {
+     "type": "PerkEntryPointModifyValue",
+     "fields": {
+      "Modification": "Multiply",
+      "Value": "1.5",
+      "EntryPoint": "ModSpellMagnitude",
+      "PerkConditionTabCount": "3"
+     },
+     "sets": [
+      {
+       "path": "Conditions",
+       "verb": "Add",
+       "compose": {
+        "type": "PerkCondition",
+        "fields": {
+         "RunOnTabIndex": "1"
+        },
+        "sets": [
+         {
+          "path": "Conditions",
+          "verb": "Add",
+          "compose": {
+           "type": "ConditionFloat",
+           "fields": {
+            "ComparisonValue": "1"
+           },
+           "sets": [
+            {
+             "path": "Data",
+             "verb": "Set",
+             "compose": {
+              "type": "EPMagic_SpellHasKeywordConditionData",
+              "fields": {
+               "Keyword": "01CEAF:Skyrim.esm"
+              }
+             }
+            }
+           ]
+          }
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "Perk",
+  "editorid": "GO_Incorrigible",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Incorrigible"
+   },
+   {
+    "field_path": "Description",
+    "value": "A failed College exam awards 10% of the usual passing training in that school."
+   },
+   {
+    "field_path": "NumRanks",
+    "value": "1"
+   },
+   {
+    "field_path": "Playable",
+    "value": "True"
+   }
+  ]
+ },
+ {
+  "record_type": "MagicEffect",
+  "editorid": "GO_ContractSummonEffect",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Contract Summon"
+   },
+   {
+    "field_path": "Archetype",
+    "op": "Set",
+    "compose": {
+     "type": "MagicEffectSummonCreatureArchetype",
+     "fields": {
+      "Association": "10DDEE:Skyrim.esm"
+     }
+    }
+   },
+   {
+    "field_path": "CastType",
+    "value": "FireAndForget"
+   },
+   {
+    "field_path": "TargetType",
+    "value": "TargetLocation"
+   },
+   {
+    "field_path": "MagicSkill",
+    "value": "Conjuration"
+   },
+   {
+    "field_path": "Flags",
+    "value": "SnapToNavmesh, NoMagnitude, NoArea, FXPersist, NoHitEffect"
+   }
+  ]
+ },
+ {
+  "record_type": "Spell",
+  "editorid": "GO_ContractSummon",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Contract Summon"
+   },
+   {
+    "field_path": "Type",
+    "value": "Power"
+   },
+   {
+    "field_path": "CastType",
+    "value": "FireAndForget"
+   },
+   {
+    "field_path": "TargetType",
+    "value": "TargetLocation"
+   },
+   {
+    "field_path": "EquipmentType",
+    "value": "013F44:Skyrim.esm"
+   },
+   {
+    "field_path": "Flags",
+    "value": "ManualCostCalc, NoAbsorbOrReflect"
+   },
+   {
+    "field_path": "Description",
+    "value": "Summon a Dremora ally for 60 seconds."
+   },
+   {
+    "field_path": "Effects",
+    "op": "Add",
+    "compose": {
+     "type": "Effect",
+     "sets": [
+      {
+       "path": "BaseEffect",
+       "value": "@GO_ContractSummonEffect"
+      },
+      {
+       "path": "Data",
+       "verb": "Set",
+       "compose": {
+        "type": "EffectData",
+        "fields": {
+         "Magnitude": "0",
+         "Area": "0",
+         "Duration": "60"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Range",
+    "value": "24"
+   },
+   {
+    "field_path": "ChargeTime",
+    "value": "0.5"
+   }
+  ]
+ },
+ {
+  "record_type": "Perk",
+  "editorid": "GO_ResonancePerk",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Resonance"
+   },
+   {
+    "field_path": "Description",
+    "value": "Magicka regenerates 20% faster for a day after a Guild Overhaul story."
+   },
+   {
+    "field_path": "NumRanks",
+    "value": "1"
+   },
+   {
+    "field_path": "Playable",
+    "value": "True"
+   }
+  ]
+ },
+ {
+  "record_type": "MagicEffect",
+  "editorid": "GO_ResonanceEffect",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Resonance"
+   },
+   {
+    "field_path": "Archetype",
+    "op": "Set",
+    "compose": {
+     "type": "MagicEffectArchetype",
+     "fields": {
+      "Type": "ValueModifier",
+      "ActorValue": "MagickaRateMult"
+     }
+    }
+   },
+   {
+    "field_path": "CastType",
+    "value": "ConstantEffect"
+   },
+   {
+    "field_path": "TargetType",
+    "value": "Self"
+   },
+   {
+    "field_path": "Flags",
+    "value": "Recover, NoDuration, NoArea"
+   }
+  ]
+ },
+ {
+  "record_type": "Spell",
+  "editorid": "GO_ResonanceSpell",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Resonance"
+   },
+   {
+    "field_path": "Type",
+    "value": "Ability"
+   },
+   {
+    "field_path": "CastType",
+    "value": "ConstantEffect"
+   },
+   {
+    "field_path": "TargetType",
+    "value": "Self"
+   },
+   {
+    "field_path": "EquipmentType",
+    "value": "013F44:Skyrim.esm"
+   },
+   {
+    "field_path": "Flags",
+    "value": "ManualCostCalc, NoAbsorbOrReflect"
+   },
+   {
+    "field_path": "Description",
+    "value": "Magicka regenerates 20% faster."
+   },
+   {
+    "field_path": "Effects",
+    "op": "Add",
+    "compose": {
+     "type": "Effect",
+     "sets": [
+      {
+       "path": "BaseEffect",
+       "value": "@GO_ResonanceEffect"
+      },
+      {
+       "path": "Data",
+       "verb": "Set",
+       "compose": {
+        "type": "EffectData",
+        "fields": {
+         "Magnitude": "20",
+         "Area": "0",
+         "Duration": "0"
+        }
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "MagicEffect",
+  "editorid": "GO_ColTailMarkEffect",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Tail Mark"
+   },
+   {
+    "field_path": "Archetype",
+    "op": "Set",
+    "compose": {
+     "type": "MagicEffectArchetype",
+     "fields": {
+      "Type": "Script"
+     }
+    }
+   },
+   {
+    "field_path": "CastType",
+    "value": "ConstantEffect"
+   },
+   {
+    "field_path": "TargetType",
+    "value": "Self"
+   },
+   {
+    "field_path": "Flags",
+    "value": "NoDuration, NoMagnitude, NoArea, HideInUI"
+   }
+  ]
+ },
+ {
+  "record_type": "Spell",
+  "editorid": "GO_ColTailMark",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Tail Mark"
+   },
+   {
+    "field_path": "Type",
+    "value": "Ability"
+   },
+   {
+    "field_path": "CastType",
+    "value": "ConstantEffect"
+   },
+   {
+    "field_path": "TargetType",
+    "value": "Self"
+   },
+   {
+    "field_path": "EquipmentType",
+    "value": "013F44:Skyrim.esm"
+   },
+   {
+    "field_path": "Flags",
+    "value": "ManualCostCalc, NoAbsorbOrReflect"
+   },
+   {
+    "field_path": "Description",
+    "value": "A College practicum mark."
+   },
+   {
+    "field_path": "Effects",
+    "op": "Add",
+    "compose": {
+     "type": "Effect",
+     "sets": [
+      {
+       "path": "BaseEffect",
+       "value": "@GO_ColTailMarkEffect"
+      },
+      {
+       "path": "Data",
+       "verb": "Set",
+       "compose": {
+        "type": "EffectData",
+        "fields": {
+         "Magnitude": "0",
+         "Area": "0",
+         "Duration": "0"
+        }
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "MagicEffect",
+  "editorid": "GO_ColVoiceMarkEffect",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Voice Mark"
+   },
+   {
+    "field_path": "Archetype",
+    "op": "Set",
+    "compose": {
+     "type": "MagicEffectArchetype",
+     "fields": {
+      "Type": "Script"
+     }
+    }
+   },
+   {
+    "field_path": "CastType",
+    "value": "ConstantEffect"
+   },
+   {
+    "field_path": "TargetType",
+    "value": "Self"
+   },
+   {
+    "field_path": "Flags",
+    "value": "NoDuration, NoMagnitude, NoArea, HideInUI"
+   }
+  ]
+ },
+ {
+  "record_type": "Spell",
+  "editorid": "GO_ColVoiceMark",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Voice Mark"
+   },
+   {
+    "field_path": "Type",
+    "value": "Ability"
+   },
+   {
+    "field_path": "CastType",
+    "value": "ConstantEffect"
+   },
+   {
+    "field_path": "TargetType",
+    "value": "Self"
+   },
+   {
+    "field_path": "EquipmentType",
+    "value": "013F44:Skyrim.esm"
+   },
+   {
+    "field_path": "Flags",
+    "value": "ManualCostCalc, NoAbsorbOrReflect"
+   },
+   {
+    "field_path": "Description",
+    "value": "A College practicum mark."
+   },
+   {
+    "field_path": "Effects",
+    "op": "Add",
+    "compose": {
+     "type": "Effect",
+     "sets": [
+      {
+       "path": "BaseEffect",
+       "value": "@GO_ColVoiceMarkEffect"
+      },
+      {
+       "path": "Data",
+       "verb": "Set",
+       "compose": {
+        "type": "EffectData",
+        "fields": {
+         "Magnitude": "0",
+         "Area": "0",
+         "Duration": "0"
+        }
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "FormList",
+  "editorid": "GO_CollegeRewards",
+  "ops": [
+   {
+    "field_path": "Items",
+    "value": "@GO_StormMark",
+    "op": "Add"
+   },
+   {
+    "field_path": "Items",
+    "value": "@GO_StormMarkCharge",
+    "op": "Add"
+   },
+   {
+    "field_path": "Items",
+    "value": "@GO_Incorrigible",
+    "op": "Add"
+   },
+   {
+    "field_path": "Items",
+    "value": "@GO_ContractSummon",
+    "op": "Add"
+   },
+   {
+    "field_path": "Items",
+    "value": "@GO_ResonancePerk",
+    "op": "Add"
+   },
+   {
+    "field_path": "Items",
+    "value": "@GO_ResonanceSpell",
+    "op": "Add"
+   }
+  ]
+ },
+ {
+  "record_type": "FormList",
+  "editorid": "GO_Weathers",
+  "ops": [
+   {
+    "field_path": "Items",
+    "value": "0C8221:Skyrim.esm",
+    "op": "Add"
+   },
+   {
+    "field_path": "Items",
+    "value": "04D7FB:Skyrim.esm",
+    "op": "Add"
+   }
+  ]
+ },
+ {
+  "record_type": "FormList",
+  "editorid": "GO_Items",
+  "ops": [
+   {
+    "field_path": "Items",
+    "value": "@GO_ColTuningFork",
+    "op": "Add"
+   },
+   {
+    "field_path": "Items",
+    "value": "@GO_ColChargedSoulGem",
+    "op": "Add"
+   },
+   {
+    "field_path": "Items",
+    "value": "@GO_ColCheatSheet",
+    "op": "Add"
+   },
+   {
+    "field_path": "Items",
+    "value": "@GO_ColJzCheatSheet",
+    "op": "Add"
+   },
+   {
+    "field_path": "Items",
+    "value": "@GO_ColTailMark",
+    "op": "Add"
+   },
+   {
+    "field_path": "Items",
+    "value": "@GO_ColVoiceMark",
+    "op": "Add"
+   }
+  ]
+ },
+ {
+  "record_type": "FormList",
+  "editorid": "GO_Refs",
+  "ops": [
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "01A697:Skyrim.esm"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "01C1A3:Skyrim.esm"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "01C1A5:Skyrim.esm"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "01C1A8:Skyrim.esm"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "01C1B9:Skyrim.esm"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "01C1A4:Skyrim.esm"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "01C1A9:Skyrim.esm"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "01C1A2:Skyrim.esm"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "01C23F:Skyrim.esm"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "01C1AB:Skyrim.esm"
+   }
+  ]
+ },
+ {
+  "record_type": "FormList",
+  "editorid": "GO_Markers",
+  "ops": [
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "@GO_CmpCreekMarker"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "0A3ECF:Skyrim.esm"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "@GO_CollegeMiddenMarker"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "@GO_ColCourtyardStatue"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "@GO_ColEyeCircle"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "@GO_ColArchMageQuarters"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "@GO_ColCountenanceTable"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "@GO_ColCountenanceBench"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "@GO_ColAttainmentChair"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "@GO_ColArcanaeumTable"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "@GO_ColArcanaeumWestBench"
+   },
+   {
+    "field_path": "Items",
+    "op": "Add",
+    "value": "@GO_ColArcanaeumEastBench"
+   }
+  ]
+ },
+ {
+  "record_type": "FormList",
+  "editorid": "GO_SummonBases",
+  "ops": [
+   {
+    "field_path": "Items",
+    "value": "00082A:GuildOverhaul.esp",
+    "op": "Add"
+   },
+   {
+    "field_path": "Items",
+    "value": "00082B:GuildOverhaul.esp",
+    "op": "Add"
+   },
+   {
+    "field_path": "Items",
+    "value": "01C198:Skyrim.esm",
+    "op": "Add"
+   },
+   {
+    "field_path": "Items",
+    "value": "@GO_FlameAtronach",
+    "op": "Add"
+   }
+  ]
+ },
+ {
+  "record_type": "Quest",
+  "editorid": "GO_Helper",
+  "ops": [
+   {
+    "field_path": "Flags",
+    "value": "StartGameEnabled, RunOnce"
+   },
+   {
+    "field_path": "Priority",
+    "value": "50"
+   },
+   {
+    "field_path": "Type",
+    "value": "None"
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "0",
+      "Flags": "StartUpStage"
+     }
+    }
+   },
+   {
+    "field_path": "Aliases",
+    "op": "Add",
+    "compose": {
+     "type": "QuestAlias",
+     "fields": {
+      "ID": "0",
+      "Name": "Player",
+      "Type": "Reference",
+      "ForcedReference": "000014:Skyrim.esm"
+     }
+    }
+   },
+   {
+    "field_path": "NextAliasID",
+    "value": "1"
+   },
+   {
+    "field_path": "VirtualMachineAdapter",
+    "compose": {
+     "type": "QuestAdapter",
+     "fields": {
+      "Version": "5",
+      "ObjectFormat": "2",
+      "ExtraBindDataVersion": "2",
+      "FileName": ""
+     },
+     "sets": [
+      {
+       "path": "Scripts",
+       "verb": "Add",
+       "compose": {
+        "type": "ScriptEntry",
+        "fields": {
+         "Name": "GO_HelperScript",
+         "Flags": "Local"
+        },
+        "sets": [
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "PlayerRef",
+            "Object": "000014:Skyrim.esm",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "Gold001",
+            "Object": "00000F:Skyrim.esm",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ColGradeDestruction",
+            "Object": "@GO_ColGradeDestruction",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ColGradeRestoration",
+            "Object": "@GO_ColGradeRestoration",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ColGradeConjuration",
+            "Object": "@GO_ColGradeConjuration",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ColGradeAlteration",
+            "Object": "@GO_ColGradeAlteration",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ColGradeIllusion",
+            "Object": "@GO_ColGradeIllusion",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ColGradeEnchanting",
+            "Object": "@GO_ColGradeEnchanting",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ColCredits",
+            "Object": "@GO_ColCredits",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ColExamNights",
+            "Object": "@GO_ColExamNights",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ColRep",
+            "Object": "@GO_ColRep",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ColSpecialization",
+            "Object": "@GO_ColSpecialization",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ColEyeHeat",
+            "Object": "@GO_ColEyeHeat",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ColResonance",
+            "Object": "@GO_ColResonance",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_RaceResult",
+            "Object": "@GO_RaceResult",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_RaceHow",
+            "Object": "@GO_RaceHow",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_RacePeak",
+            "Object": "@GO_RacePeak",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_RacePlayerPeak",
+            "Object": "@GO_RacePlayerPeak",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_RaceSeconds",
+            "Object": "@GO_RaceSeconds",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_RaceMult",
+            "Object": "@GO_RaceMult",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_RaceEdge",
+            "Object": "@GO_RaceEdge",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_RaceForceOnTimeout",
+            "Object": "@GO_RaceForceOnTimeout",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ArgGold",
+            "Object": "@GO_ArgGold",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ArgSchool",
+            "Object": "@GO_ArgSchool",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ArgGrade",
+            "Object": "@GO_ArgGrade",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ArgIndex",
+            "Object": "@GO_ArgIndex",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ArgMarker",
+            "Object": "@GO_ArgMarker",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_ArgDays",
+            "Object": "@GO_ArgDays",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_Rand",
+            "Object": "@GO_Rand",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_RandMax",
+            "Object": "@GO_RandMax",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_Difficulty",
+            "Object": "@GO_Difficulty",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_AutoReward",
+            "Object": "@GO_AutoReward",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_XpPass",
+            "Object": "@GO_XpPass",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_XpExcellent",
+            "Object": "@GO_XpExcellent",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_GoldPass",
+            "Object": "@GO_GoldPass",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_GoldExcellent",
+            "Object": "@GO_GoldExcellent",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_MailPending",
+            "Object": "@GO_MailPending",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_Debug",
+            "Object": "@GO_Debug",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GiftDestruction",
+            "Object": "045F9C:Skyrim.esm",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GiftRestoration",
+            "Object": "0B62EF:Skyrim.esm",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GiftConjuration",
+            "Object": "0204C5:Skyrim.esm",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GiftAlteration",
+            "Object": "05AD5F:Skyrim.esm",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GiftIllusion",
+            "Object": "027EB6:Skyrim.esm",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_Items",
+            "Object": "@GO_Items",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_Refs",
+            "Object": "@GO_Refs",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_Markers",
+            "Object": "@GO_Markers",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "GO_SummonBases",
+            "Object": "@GO_SummonBases",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         }
+        ]
+       }
+      },
+      {
+       "path": "Aliases",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestFragmentAlias",
+        "fields": {
+         "Version": "5",
+         "ObjectFormat": "2"
+        },
+        "sets": [
+         {
+          "path": "Property",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "",
+            "Object": "@GO_Helper",
+            "Alias": "0",
+            "Flags": "Edited"
+           }
+          }
+         },
+         {
+          "path": "Scripts",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptEntry",
+           "fields": {
+            "Name": "GO_PlayerAliasScript",
+            "Flags": "Local"
+           }
+          }
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "Quest",
+  "editorid": "GO_Control",
+  "ops": [
+   {
+    "field_path": "Flags",
+    "value": "StartGameEnabled"
+   },
+   {
+    "field_path": "Flags",
+    "op": "Add",
+    "value": "AllowRepeatedStages"
+   },
+   {
+    "field_path": "Priority",
+    "value": "50"
+   },
+   {
+    "field_path": "Type",
+    "value": "None"
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "0",
+      "Flags": "StartUpStage"
+     }
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "100"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "110"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "120"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "130"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "140"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "200"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "210"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "300"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "310"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "320"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "330"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "340"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "350"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "360"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "400"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "500"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "510"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "600"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "610"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "900"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "VirtualMachineAdapter",
+    "compose": {
+     "type": "QuestAdapter",
+     "fields": {
+      "Version": "5",
+      "ObjectFormat": "2",
+      "ExtraBindDataVersion": "2",
+      "FileName": "GO_ControlScript"
+     },
+     "sets": [
+      {
+       "path": "Scripts",
+       "verb": "Add",
+       "compose": {
+        "type": "ScriptEntry",
+        "fields": {
+         "Name": "GO_ControlScript",
+         "Flags": "Local"
+        },
+        "sets": [
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "Helper",
+            "Object": "@GO_Helper",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         }
+        ]
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "100",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_100"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "110",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_110"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "120",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_120"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "130",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_130"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "140",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_140"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "200",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_200"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "210",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_210"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "300",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_300"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "310",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_310"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "320",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_320"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "330",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_330"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "340",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_340"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "350",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_350"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "360",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_360"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "400",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_400"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "500",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_500"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "510",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_510"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "600",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_600"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "610",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_610"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "900",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_900"
+        }
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "Npc",
+  "editorid": "GO_DremoraF",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Dremora"
+   },
+   {
+    "field_path": "Race",
+    "value": "0131F0:Skyrim.esm"
+   },
+   {
+    "field_path": "Class",
+    "value": "017008:Skyrim.esm"
+   },
+   {
+    "field_path": "Voice",
+    "value": "01F1CE:Skyrim.esm"
+   },
+   {
+    "field_path": "Configuration.Level.Level",
+    "value": "30"
+   },
+   {
+    "field_path": "Configuration.Flags",
+    "value": "Female, Essential, Protected, Unique"
+   },
+   {
+    "field_path": "Configuration.DispositionBase",
+    "value": "50"
+   },
+   {
+    "field_path": "Configuration.SpeedMultiplier",
+    "value": "100"
+   },
+   {
+    "field_path": "AIData.Aggression",
+    "value": "Unaggressive"
+   },
+   {
+    "field_path": "AIData.Confidence",
+    "value": "Average"
+   },
+   {
+    "field_path": "AIData.EnergyLevel",
+    "value": "50"
+   },
+   {
+    "field_path": "AIData.Assistance",
+    "value": "HelpsNobody"
+   },
+   {
+    "field_path": "AIData.Responsibility",
+    "value": "NoCrime"
+   },
+   {
+    "field_path": "HeadParts",
+    "value": "0C824E:Skyrim.esm",
+    "op": "Add"
+   },
+   {
+    "field_path": "Height",
+    "value": "1"
+   },
+   {
+    "field_path": "Weight",
+    "value": "50"
+   },
+   {
+    "field_path": "SoundLevel",
+    "value": "Normal"
+   },
+   {
+    "field_path": "ObjectBounds.First",
+    "value": "-22,-14,0"
+   },
+   {
+    "field_path": "ObjectBounds.Second",
+    "value": "22,14,128"
+   },
+   {
+    "field_path": "PlayerSkills.Health",
+    "value": "400"
+   },
+   {
+    "field_path": "PlayerSkills.Magicka",
+    "value": "200"
+   },
+   {
+    "field_path": "PlayerSkills.Stamina",
+    "value": "200"
+   },
+   {
+    "field_path": "DefaultOutfit",
+    "value": "0F1ABF:Skyrim.esm"
+   },
+   {
+    "field_path": "Factions",
+    "op": "Add",
+    "compose": {
+     "type": "RankPlacement",
+     "fields": {
+      "Faction": "000DB1:Skyrim.esm",
+      "Rank": "0"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "Npc",
+  "editorid": "GO_DremoraM",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Dremora"
+   },
+   {
+    "field_path": "Race",
+    "value": "0131F0:Skyrim.esm"
+   },
+   {
+    "field_path": "Class",
+    "value": "017008:Skyrim.esm"
+   },
+   {
+    "field_path": "Voice",
+    "value": "01F1CE:Skyrim.esm"
+   },
+   {
+    "field_path": "Configuration.Level.Level",
+    "value": "30"
+   },
+   {
+    "field_path": "Configuration.Flags",
+    "value": "Essential, Protected, Unique"
+   },
+   {
+    "field_path": "Configuration.DispositionBase",
+    "value": "50"
+   },
+   {
+    "field_path": "Configuration.SpeedMultiplier",
+    "value": "100"
+   },
+   {
+    "field_path": "AIData.Aggression",
+    "value": "Unaggressive"
+   },
+   {
+    "field_path": "AIData.Confidence",
+    "value": "Average"
+   },
+   {
+    "field_path": "AIData.EnergyLevel",
+    "value": "50"
+   },
+   {
+    "field_path": "AIData.Assistance",
+    "value": "HelpsNobody"
+   },
+   {
+    "field_path": "AIData.Responsibility",
+    "value": "NoCrime"
+   },
+   {
+    "field_path": "HeadParts",
+    "value": "0C824E:Skyrim.esm",
+    "op": "Add"
+   },
+   {
+    "field_path": "Height",
+    "value": "1"
+   },
+   {
+    "field_path": "Weight",
+    "value": "50"
+   },
+   {
+    "field_path": "SoundLevel",
+    "value": "Normal"
+   },
+   {
+    "field_path": "ObjectBounds.First",
+    "value": "-22,-14,0"
+   },
+   {
+    "field_path": "ObjectBounds.Second",
+    "value": "22,14,128"
+   },
+   {
+    "field_path": "PlayerSkills.Health",
+    "value": "400"
+   },
+   {
+    "field_path": "PlayerSkills.Magicka",
+    "value": "200"
+   },
+   {
+    "field_path": "PlayerSkills.Stamina",
+    "value": "200"
+   },
+   {
+    "field_path": "DefaultOutfit",
+    "value": "0F1ABF:Skyrim.esm"
+   },
+   {
+    "field_path": "Factions",
+    "op": "Add",
+    "compose": {
+     "type": "RankPlacement",
+     "fields": {
+      "Faction": "000DB1:Skyrim.esm",
+      "Rank": "0"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "MagicEffect",
+  "editorid": "GO_InvisEffect",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Guild Overhaul Invisibility"
+   },
+   {
+    "field_path": "Archetype",
+    "compose": {
+     "type": "MagicEffectArchetype",
+     "fields": {
+      "Type": "Invisibility",
+      "ActorValue": "Invisibility"
+     }
+    }
+   },
+   {
+    "field_path": "CastType",
+    "value": "ConstantEffect"
+   },
+   {
+    "field_path": "TargetType",
+    "value": "Self"
+   },
+   {
+    "field_path": "Flags",
+    "value": "NoDuration, NoArea, HideInUI, NoRecast"
+   }
+  ]
+ },
+ {
+  "record_type": "Spell",
+  "editorid": "GO_InvisSpell",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Guild Overhaul Invisibility"
+   },
+   {
+    "field_path": "Type",
+    "value": "Ability"
+   },
+   {
+    "field_path": "CastType",
+    "value": "ConstantEffect"
+   },
+   {
+    "field_path": "TargetType",
+    "value": "Self"
+   },
+   {
+    "field_path": "Flags",
+    "value": "ManualCostCalc"
+   },
+   {
+    "field_path": "Effects",
+    "op": "Add",
+    "compose": {
+     "type": "Effect",
+     "sets": [
+      {
+       "path": "BaseEffect",
+       "value": "@GO_InvisEffect"
+      },
+      {
+       "path": "Data",
+       "compose": {
+        "type": "EffectData",
+        "fields": {
+         "Magnitude": "0",
+         "Area": "0",
+         "Duration": "0"
+        }
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "PlacedObject",
+  "editorid": "GO_CmpCreekMarker",
+  "parent": "000D74:Skyrim.esm",
+  "collection": "Persistent",
+  "ops": [
+   {
+    "field_path": "Base",
+    "value": "000034:Skyrim.esm"
+   },
+   {
+    "field_path": "MajorRecordFlagsRaw",
+    "value": "1024"
+   },
+   {
+    "field_path": "Placement",
+    "compose": {
+     "type": "Placement",
+     "fields": {
+      "Position": "25776,-13568,-4694",
+      "Rotation": "0,0,0"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_CmpAtCreek",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "Quest",
+  "editorid": "GO_CmpAelaWait",
+  "ops": [
+   {
+    "field_path": "Priority",
+    "value": "81"
+   },
+   {
+    "field_path": "NextAliasID",
+    "value": "1"
+   },
+   {
+    "field_path": "Aliases",
+    "op": "Add",
+    "compose": {
+     "type": "QuestAlias",
+     "fields": {
+      "ID": "0",
+      "Name": "Aela",
+      "Type": "Reference",
+      "Flags": "AllowReserved",
+      "ForcedReference": "01A697:Skyrim.esm"
+     },
+     "sets": [
+      {
+       "path": "PackageData",
+       "verb": "Add",
+       "value": "04D364:Skyrim.esm"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "PlacedObject",
+  "editorid": "GO_CollegeMiddenMarker",
+  "parent": "02BCD7:Skyrim.esm",
+  "collection": "Persistent",
+  "ops": [
+   {
+    "field_path": "Base",
+    "value": "000034:Skyrim.esm"
+   },
+   {
+    "field_path": "MajorRecordFlagsRaw",
+    "value": "1024"
+   },
+   {
+    "field_path": "Placement",
+    "compose": {
+     "type": "Placement",
+     "fields": {
+      "Position": "-2395.85,-2254.87,565.42",
+      "Rotation": "0,0,4.7"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "Quest",
+  "editorid": "GO_CollegeMiddenWait",
+  "ops": [
+   {
+    "field_path": "Priority",
+    "value": "70"
+   },
+   {
+    "field_path": "NextAliasID",
+    "value": "1"
+   },
+   {
+    "field_path": "Aliases",
+    "op": "Add",
+    "compose": {
+     "type": "QuestAlias",
+     "fields": {
+      "ID": "0",
+      "Name": "Guest",
+      "Type": "Reference",
+      "Flags": "Optional, AllowReserved",
+      "ForcedReference": "Null"
+     },
+     "sets": [
+      {
+       "path": "PackageData",
+       "verb": "Add",
+       "value": "04D364:Skyrim.esm"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "GlobalFloat",
+  "editorid": "GO_CollegeAtMidden",
+  "ops": [
+   {
+    "field_path": "Data",
+    "value": "0"
+   }
+  ]
+ },
+ {
+  "record_type": "PlacedObject",
+  "editorid": "GO_ColCourtyardStatue",
+  "parent": "000D74:Skyrim.esm",
+  "collection": "Persistent",
+  "ops": [
+   {
+    "field_path": "Base",
+    "value": "000034:Skyrim.esm"
+   },
+   {
+    "field_path": "MajorRecordFlagsRaw",
+    "value": "1024"
+   },
+   {
+    "field_path": "Placement",
+    "compose": {
+     "type": "Placement",
+     "fields": {
+      "Position": "116750,111640,-7744",
+      "Rotation": "0,0,0.7854"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "PlacedObject",
+  "editorid": "GO_ColEyeCircle",
+  "parent": "01380E:Skyrim.esm",
+  "collection": "Persistent",
+  "ops": [
+   {
+    "field_path": "Base",
+    "value": "000034:Skyrim.esm"
+   },
+   {
+    "field_path": "MajorRecordFlagsRaw",
+    "value": "1024"
+   },
+   {
+    "field_path": "Placement",
+    "compose": {
+     "type": "Placement",
+     "fields": {
+      "Position": "-14,-2465,-48",
+      "Rotation": "0,0,0"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "PlacedObject",
+  "editorid": "GO_ColArchMageQuarters",
+  "parent": "0CAB92:Skyrim.esm",
+  "collection": "Persistent",
+  "ops": [
+   {
+    "field_path": "Base",
+    "value": "000034:Skyrim.esm"
+   },
+   {
+    "field_path": "MajorRecordFlagsRaw",
+    "value": "1024"
+   },
+   {
+    "field_path": "Placement",
+    "compose": {
+     "type": "Placement",
+     "fields": {
+      "Position": "0,-625,0",
+      "Rotation": "0,0,0"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "PlacedObject",
+  "editorid": "GO_ColCountenanceTable",
+  "parent": "01380F:Skyrim.esm",
+  "collection": "Persistent",
+  "ops": [
+   {
+    "field_path": "Base",
+    "value": "000034:Skyrim.esm"
+   },
+   {
+    "field_path": "MajorRecordFlagsRaw",
+    "value": "1024"
+   },
+   {
+    "field_path": "Placement",
+    "compose": {
+     "type": "Placement",
+     "fields": {
+      "Position": "0,-560,0",
+      "Rotation": "0,0,3.14159"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "PlacedObject",
+  "editorid": "GO_ColCountenanceBench",
+  "parent": "01380F:Skyrim.esm",
+  "collection": "Persistent",
+  "ops": [
+   {
+    "field_path": "Base",
+    "value": "000034:Skyrim.esm"
+   },
+   {
+    "field_path": "MajorRecordFlagsRaw",
+    "value": "1024"
+   },
+   {
+    "field_path": "Placement",
+    "compose": {
+     "type": "Placement",
+     "fields": {
+      "Position": "-449,-270,0",
+      "Rotation": "0,0,4.71239"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "PlacedObject",
+  "editorid": "GO_ColAttainmentChair",
+  "parent": "0CAB91:Skyrim.esm",
+  "collection": "Persistent",
+  "ops": [
+   {
+    "field_path": "Base",
+    "value": "000034:Skyrim.esm"
+   },
+   {
+    "field_path": "MajorRecordFlagsRaw",
+    "value": "1024"
+   },
+   {
+    "field_path": "Placement",
+    "compose": {
+     "type": "Placement",
+     "fields": {
+      "Position": "-610,100,0",
+      "Rotation": "0,0,1.5708"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "PlacedObject",
+  "editorid": "GO_ColArcanaeumTable",
+  "parent": "013810:Skyrim.esm",
+  "collection": "Persistent",
+  "ops": [
+   {
+    "field_path": "Base",
+    "value": "000034:Skyrim.esm"
+   },
+   {
+    "field_path": "MajorRecordFlagsRaw",
+    "value": "1024"
+   },
+   {
+    "field_path": "Placement",
+    "compose": {
+     "type": "Placement",
+     "fields": {
+      "Position": "0,48,-48",
+      "Rotation": "0,0,1.5708"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "PlacedObject",
+  "editorid": "GO_ColArcanaeumWestBench",
+  "parent": "013810:Skyrim.esm",
+  "collection": "Persistent",
+  "ops": [
+   {
+    "field_path": "Base",
+    "value": "000034:Skyrim.esm"
+   },
+   {
+    "field_path": "MajorRecordFlagsRaw",
+    "value": "1024"
+   },
+   {
+    "field_path": "Placement",
+    "compose": {
+     "type": "Placement",
+     "fields": {
+      "Position": "-150,150,-48",
+      "Rotation": "0,0,0"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "PlacedObject",
+  "editorid": "GO_ColArcanaeumEastBench",
+  "parent": "013810:Skyrim.esm",
+  "collection": "Persistent",
+  "ops": [
+   {
+    "field_path": "Base",
+    "value": "000034:Skyrim.esm"
+   },
+   {
+    "field_path": "MajorRecordFlagsRaw",
+    "value": "1024"
+   },
+   {
+    "field_path": "Placement",
+    "compose": {
+     "type": "Placement",
+     "fields": {
+      "Position": "150,150,-48",
+      "Rotation": "0,0,0"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "Quest",
+  "editorid": "GO_CollegeBookingWait",
+  "ops": [
+   {
+    "field_path": "Priority",
+    "value": "81"
+   },
+   {
+    "field_path": "NextAliasID",
+    "value": "3"
+   },
+   {
+    "field_path": "Aliases",
+    "op": "Add",
+    "compose": {
+     "type": "QuestAlias",
+     "fields": {
+      "ID": "0",
+      "Name": "Guest1",
+      "Type": "Reference",
+      "Flags": "Optional, AllowReserved",
+      "ForcedReference": "Null"
+     },
+     "sets": [
+      {
+       "path": "PackageData",
+       "verb": "Add",
+       "value": "04D364:Skyrim.esm"
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Aliases",
+    "op": "Add",
+    "compose": {
+     "type": "QuestAlias",
+     "fields": {
+      "ID": "1",
+      "Name": "Guest2",
+      "Type": "Reference",
+      "Flags": "Optional, AllowReserved",
+      "ForcedReference": "Null"
+     },
+     "sets": [
+      {
+       "path": "PackageData",
+       "verb": "Add",
+       "value": "04D364:Skyrim.esm"
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Aliases",
+    "op": "Add",
+    "compose": {
+     "type": "QuestAlias",
+     "fields": {
+      "ID": "2",
+      "Name": "Guest3",
+      "Type": "Reference",
+      "Flags": "Optional, AllowReserved",
+      "ForcedReference": "Null"
+     },
+     "sets": [
+      {
+       "path": "PackageData",
+       "verb": "Add",
+       "value": "04D364:Skyrim.esm"
+      }
+     ]
+    }
+   }
+  ]
+ }
+]

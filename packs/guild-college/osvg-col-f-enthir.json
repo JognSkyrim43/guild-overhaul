@@ -1,0 +1,548 @@
+{
+  "osvg-col-f-enthir": {
+    "title": "Certainty, Wholesale",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "enthir": {
+        "id": "Skyrim.esm|01C19C"
+      }
+    },
+    "setup": {
+      "furniture": {
+        "type": "chair"
+      },
+      "auto": false,
+      "positions": [
+        "enthir",
+        "player"
+      ]
+    },
+    "requires": {
+      "hour": [
+        20,
+        6
+      ],
+      "where": {
+        "places": [
+          "Skyrim.esm|0D16E5"
+        ],
+        "indoors": true
+      }
+    },
+    "start": "room",
+    "beats": {
+      "room": {
+        "scene": "OStimChair2PSittingStandingMF",
+        "climax": {
+          "player": "hold",
+          "enthir": "hold"
+        },
+        "excitement": {
+          "player": 10,
+          "enthir": 15
+        },
+        "prompt": "Every cup in this room is drugged.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Enthir's room smells of incense with something cheaper underneath. He's lounging in his good chair with two cups of wine already poured, as if he's been expecting you for days."
+          },
+          {
+            "who": "enthir",
+            "text": "You've come about the practicals. Everyone does, eventually. Answers, tickets, a word in Mirabelle's ear. All for sale.",
+            "emotion": "smug"
+          },
+          {
+            "who": "player",
+            "text": "I don't have the coin."
+          },
+          {
+            "who": "enthir",
+            "text": "Nobody ever does. And yet here you are, with that lovely mouth."
+          },
+          {
+            "who": "player",
+            "text": "(I'm not here to pay him. I'm here to rob him. He probably knows. He's smiling like he knows.)"
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.f.jz.ally": 1
+              }
+            },
+            "who": "player",
+            "text": "(J'zargo said under a floorboard. Now I need to know which one.)"
+          },
+          {
+            "who": "enthir",
+            "text": "Drink first. Then we negotiate."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Drink his",
+            "next": "drunk",
+            "sets": {
+              "osvg.col.f.enthir.wine": 1
+            }
+          },
+          {
+            "text": "Make him drink both",
+            "next": "sober",
+            "sets": {
+              "osvg.col.f.enthir.wine": 2
+            }
+          }
+        ]
+      },
+      "drunk": {
+        "excitement": {
+          "player": 25,
+          "enthir": 20
+        },
+        "next": "tie",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You swap the cups while he watches and drink his. He laughs and drinks yours. Both were the same: something warm and sweet and slow that spreads from your belly downward."
+          },
+          {
+            "who": "enthir",
+            "text": "Ah. You've found my private vintage. It doesn't make you stupid. Only honest about what you want."
+          },
+          {
+            "who": "player",
+            "text": "(My nipples are hard against my robe and my cunt aches. And he's flushed to the tips of his ears. Good. We're both bought.)"
+          }
+        ]
+      },
+      "sober": {
+        "excitement": {
+          "player": 15,
+          "enthir": 30
+        },
+        "next": "tie",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You hand him both cups and stand over him until he drinks them. He does, slowly, eyes on yours over the rim."
+          },
+          {
+            "who": "enthir",
+            "text": "Two doses. You're cruel. In a quarter of an hour I'll be very talkative."
+          },
+          {
+            "who": "player",
+            "text": "That's the idea."
+          },
+          {
+            "who": "player",
+            "text": "(Clear head, steady hands. He's already hard in his breeches. One of us will remember tonight properly, and it's going to be me.)"
+          }
+        ]
+      },
+      "tie": {
+        "scene": "AnubsAfChairfemdom-1",
+        "fallback": "OStimChair2PSittingStandingMF",
+        "undress": {
+          "player": "all"
+        },
+        "excitement": {
+          "player": 30,
+          "enthir": 40
+        },
+        "next": "tits",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You take a length of silk off his own shelf of stock, the kind he soaks in paralysis poison for buyers who don't ask questions, and bind his wrists behind the chair back."
+          },
+          {
+            "who": "narrator",
+            "text": "His fingers go slack at once. He can still feel everything. He just can't pull."
+          },
+          {
+            "who": "enthir",
+            "text": "That's my merchandise. You'll be billed."
+          },
+          {
+            "who": "narrator",
+            "text": "You strip in front of him, tip his chin up with one hand and slide the other between your legs, rubbing your clit slowly where he can see every stroke."
+          },
+          {
+            "who": "enthir",
+            "text": "Gods, look at that cunt. Rub it slower. I'm paying for the view."
+          },
+          {
+            "who": "player",
+            "text": "Look at my cunt, not the door. Truth gets you my tits. Lies get you this, from over here."
+          },
+          {
+            "who": "player",
+            "text": "(While he's staring at my fingers, I'm counting his floorboards. Which one sounds hollow?)"
+          }
+        ]
+      },
+      "tits": {
+        "scene": "AnubsAfChairfemdom-2",
+        "fallback": "OStimChair2PSittingKneelingMF",
+        "undress": {
+          "enthir": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "player": 35,
+          "enthir": 55
+        },
+        "next": "ride",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You kneel between his legs, open his breeches and let his cock spring out. Then you squeeze your tits together around it and slide them down to the root."
+          },
+          {
+            "who": "player",
+            "text": "Where do you keep the tickets?"
+          },
+          {
+            "who": "enthir",
+            "text": "In my heart."
+          },
+          {
+            "who": "narrator",
+            "text": "You stop. You stay right where you are, his cock trapped and throbbing between your tits, and wait."
+          },
+          {
+            "who": "enthir",
+            "text": "A room. They're in a room. That's a better answer. Surely that's worth a stroke."
+          },
+          {
+            "who": "enthir",
+            "text": "Gods. Your tits are worth more than my whole stock. Don't stop."
+          },
+          {
+            "who": "narrator",
+            "text": "You pay him for that: one long slow slide up and down, a string of spit dripping from your lips onto him to make it slick. He groans and his head falls back."
+          },
+          {
+            "who": "player",
+            "text": "(Honest answers buy strokes. I'm buying the truth with my tits. Best bargain I've ever struck.)"
+          }
+        ]
+      },
+      "ride": {
+        "scene": "AnubsAfChairfemdom-4",
+        "fallback": "OStimChair2PSittingOnLapMF",
+        "excitement": {
+          "player": 50,
+          "enthir": 65
+        },
+        "next": "throne",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You climb into his lap facing away from him, reach down, guide his cock into your cunt and sink onto it. Then you go perfectly still."
+          },
+          {
+            "who": "enthir",
+            "text": "Move. Please."
+          },
+          {
+            "who": "player",
+            "text": "Feel that? That's my cunt, and it's not moving till you talk."
+          },
+          {
+            "who": "player",
+            "text": "Whose room?"
+          },
+          {
+            "who": "enthir",
+            "text": "Not mine. Mine gets searched. One of the students keeps it for me."
+          },
+          {
+            "who": "narrator",
+            "text": "You roll your hips once, slowly. He moans. You arch back until your cheek rests against his."
+          },
+          {
+            "who": "player",
+            "text": "(He's so hard inside me. I want to bounce on him until I scream. I want the name more.)"
+          }
+        ]
+      },
+      "throne": {
+        "scene": "AnubsAfChairfemdom-5",
+        "fallback": "OStimChair2PSittingKneelingMF",
+        "excitement": {
+          "player": 70,
+          "enthir": 75
+        },
+        "next": "haggle",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You stand, put a foot on the seat between his legs and push. The chair goes over backwards with him still tied to it, his arms pinned under its back."
+          },
+          {
+            "who": "enthir",
+            "text": "That chair was imported!"
+          },
+          {
+            "who": "narrator",
+            "text": "You kneel over his face, lower your cunt onto his mouth, and reach back to wrap your hand round his cock."
+          },
+          {
+            "who": "player",
+            "text": "Talk with your tongue. Slower. That's a yes."
+          },
+          {
+            "who": "narrator",
+            "text": "He licks like a man paying off a debt, long flat strokes, and when you squeeze his cock he moans an answer into you."
+          },
+          {
+            "who": "player",
+            "text": "(A fence licking for his life under my cunt. I could stay here all night. I still need the board.)"
+          }
+        ]
+      },
+      "haggle": {
+        "scene": "AnubsAfChairfemdom-4",
+        "fallback": "OStimChair2PSittingOnLapMF",
+        "excitement": {
+          "player": 90,
+          "enthir": 80
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You haul the chair upright, him still tied to it, and sink back onto his cock. Then it becomes a market: every truth buys a stroke, and every dodge buys him your stillness, clenched tight round his cock."
+          },
+          {
+            "who": "enthir",
+            "text": "The cat's room."
+          },
+          {
+            "who": "enthir",
+            "text": "Ride it. Fuck, ride it, I'll give you the key to the Arch-Mage's quarters."
+          },
+          {
+            "who": "player",
+            "text": "One more board. One more inch."
+          },
+          {
+            "who": "enthir",
+            "text": "Under the bed. The cat's bed. Three boards from the wall."
+          },
+          {
+            "who": "narrator",
+            "text": "You give him the inch. You give him all of them, bouncing on his cock until it's slapping wet and the chair creaks under you both."
+          }
+        ],
+        "next": "haggle-c"
+      },
+      "haggle-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come on him with the answer still ringing in your ears, clenching and shuddering, grinding down hard."
+          },
+          {
+            "who": "player",
+            "text": "(The vintage is making me honest too. I tell him exactly how good his cock is, and I mean every word.)",
+            "requires": {
+              "flags": {
+                "osvg.col.f.enthir.wine": 1
+              }
+            }
+          },
+          {
+            "who": "enthir",
+            "text": "Two doses. I'm telling you things I've never told my mother.",
+            "requires": {
+              "flags": {
+                "osvg.col.f.enthir.wine": 2
+              }
+            }
+          },
+          {
+            "who": "player",
+            "text": "(J'zargo's room. Under his own bed. Third board. And I just came on a fence's cock to get it.)"
+          },
+          {
+            "who": "enthir",
+            "text": "Did you just... on my information? That's theft."
+          }
+        ],
+        "next": "edge"
+      },
+      "edge": {
+        "scene": "AnubsAfChairfemdom-3",
+        "fallback": "OStimChair2PSittingKneelingMF",
+        "excitement": {
+          "player": 70,
+          "enthir": 95
+        },
+        "prompt": "He's yours to finish. Or not.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You lift off him and bend down between his knees and take him in your mouth instead, tasting yourself on him. You suck him right to the edge."
+          },
+          {
+            "who": "narrator",
+            "text": "Then you stop, lips resting on the tip, and look up at him."
+          },
+          {
+            "who": "player",
+            "text": "Beg for my mouth. Properly. Like a merchant."
+          },
+          {
+            "who": "enthir",
+            "text": "Please. Your mouth. I'll pay retail."
+          },
+          {
+            "who": "player",
+            "text": "Is that everything?"
+          },
+          {
+            "who": "enthir",
+            "text": "Everything. On my mother. On my reputation, which is worth more."
+          },
+          {
+            "who": "player",
+            "text": "(He's shaking. There's precome on my tongue and his cock is twitching against my lip. One more stroke and he's done. I decide when.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Finish him",
+            "next": "finish"
+          },
+          {
+            "text": "Leave him tied",
+            "next": "leave"
+          }
+        ]
+      },
+      "finish": {
+        "scene": "AnubsAfChairfemdom-2",
+        "fallback": "OStimChair2PSittingKneelingMF",
+        "climax": {
+          "enthir": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You slide his cock back between your tits and squeeze."
+          },
+          {
+            "who": "enthir",
+            "text": "Your tits... I'm coming on your tits, oh gods."
+          }
+        ],
+        "next": "finish-c"
+      },
+      "finish-c": {
+        "climax": {
+          "enthir": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Three strokes, and he comes with a sob, thick hot spurts across your chest and up to your throat."
+          },
+          {
+            "who": "narrator",
+            "text": "You rub it into your skin with your palm, slowly, while he watches you do it."
+          },
+          {
+            "who": "player",
+            "text": "Receipt."
+          },
+          {
+            "who": "enthir",
+            "text": "I want that framed.",
+            "emotion": "happy"
+          }
+        ],
+        "next": "bill"
+      },
+      "leave": {
+        "scene": "AnubsAfChairfemdom-1",
+        "fallback": "OStimChair2PSittingStandingMF",
+        "noBack": true,
+        "next": "bill",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You stand, still naked, and tip his chin up one last time. Then you touch yourself in front of him, two fingers, slow, until they're slick again, and paint his lips with them."
+          },
+          {
+            "who": "player",
+            "text": "That's your payment. The rest goes on account."
+          },
+          {
+            "who": "narrator",
+            "text": "You dress and go, and leave the door ajar behind you. Anyone passing in the corridor can see him: bound, flushed, his cock still standing."
+          },
+          {
+            "who": "enthir",
+            "text": "I respect a thief! I'd respect one more if she closed the door!"
+          },
+          {
+            "who": "player",
+            "text": "(He's laughing. Tied up, hard as a rod, door open, and he's laughing.)"
+          }
+        ]
+      },
+      "bill": {
+        "scene": "OStimChair2PSittingStandingMF",
+        "dress": "all",
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "In the morning a folded bill is waiting in your pigeonhole, in Enthir's tidy hand."
+          },
+          {
+            "who": "narrator",
+            "text": "\"One chair, cleaning of. One length of silk, used. Information, wholesale. Paid in kind. Pleasure doing business.\""
+          },
+          {
+            "who": "narrator",
+            "text": "\"Postscript: the vintage, billed separately. Worth it, wasn't it?\"",
+            "requires": {
+              "flags": {
+                "osvg.col.f.enthir.wine": 1
+              }
+            }
+          },
+          {
+            "who": "narrator",
+            "text": "\"Postscript: two doses. I told you things I'd forgotten I knew. Don't sell them retail.\"",
+            "requires": {
+              "flags": {
+                "osvg.col.f.enthir.wine": 2
+              }
+            }
+          },
+          {
+            "who": "player",
+            "text": "(Third board from the wall under J'zargo's bed. Now I just need an excuse to be in his room.)"
+          }
+        ]
+      }
+    }
+  }
+}

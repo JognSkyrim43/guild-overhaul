@@ -1,0 +1,453 @@
+{
+  "_draft": true,
+  "_comment": "DRAFT tags for the College pack (guild-college): best guesses from reading the stories on 2026-12-05, not the author's decisions. Copy to <pack>/tags.json or pass --tags. Format: R5-balance.md section 5. Fields are all optional. kinks = numbers of KINKS.md. tone: humiliation | worship | playful | tender | dangerous | clinical | feral. hardSoft: hard | soft. lead: player | npc | shift. intensity: 1-5. endTypes: ending beat id -> satisfied | bored | mercy | called | winddown | player-decides | grade | tender | cliff. afterglow: none | talk | sleep | morning | cleanup | leave | called | praise. leadBeats: beat id -> who leads that beat (optional). quests.<id>.order = play order of the stories (the F-dremora route for conjuration; the he-* stories are the M-dremora alternatives and stay out of the series).",
+  "osvg-col-gate": {
+    "kinks": [
+      1,
+      2,
+      7,
+      14,
+      15,
+      16,
+      34,
+      40
+    ],
+    "tone": "dangerous",
+    "hardSoft": "hard",
+    "lead": "shift",
+    "intensity": 4,
+    "endTypes": {
+      "passed": "grade",
+      "failed": "grade"
+    },
+    "afterglow": "leave"
+  },
+  "osvg-col-enrolment": {
+    "kinks": [
+      7,
+      11,
+      40
+    ],
+    "tone": "clinical",
+    "intensity": 1,
+    "endTypes": {
+      "drawer": "cliff"
+    },
+    "afterglow": "none"
+  },
+  "osvg-col-destruction": {
+    "kinks": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      9,
+      34,
+      35,
+      39,
+      40,
+      44
+    ],
+    "tone": "clinical",
+    "hardSoft": "hard",
+    "lead": "player",
+    "intensity": 3,
+    "endTypes": {
+      "ink": "grade",
+      "early": "grade",
+      "late": "grade"
+    },
+    "afterglow": "none"
+  },
+  "osvg-col-destruction-hard": {
+    "kinks": [
+      1,
+      3,
+      4,
+      7,
+      14,
+      15,
+      16
+    ],
+    "tone": "humiliation",
+    "hardSoft": "hard",
+    "lead": "shift",
+    "intensity": 4,
+    "endTypes": {
+      "pass": "grade",
+      "excellent": "grade",
+      "early": "grade"
+    },
+    "afterglow": "none"
+  },
+  "osvg-col-restoration": {
+    "kinks": [
+      1,
+      3,
+      4,
+      8,
+      34,
+      39,
+      40
+    ],
+    "tone": "clinical",
+    "hardSoft": "hard",
+    "lead": "shift",
+    "intensity": 3,
+    "endTypes": {
+      "coda-end": "player-decides",
+      "notes": "tender",
+      "settle": "winddown",
+      "broke-end": "grade"
+    },
+    "afterglow": "talk"
+  },
+  "osvg-col-retake": {
+    "kinks": [
+      1,
+      3,
+      7,
+      9,
+      36,
+      40,
+      44
+    ],
+    "tone": "humiliation",
+    "hardSoft": "hard",
+    "lead": "npc",
+    "intensity": 4,
+    "endTypes": {
+      "called": "called",
+      "credit": "grade",
+      "marked-end": "grade",
+      "dismissed": "bored"
+    },
+    "afterglow": "none"
+  },
+  "osvg-col-after-class": {
+    "kinks": [
+      8,
+      40,
+      46,
+      47
+    ],
+    "tone": "playful",
+    "hardSoft": "soft",
+    "lead": "player",
+    "intensity": 1,
+    "endTypes": {
+      "goodnight": "tender",
+      "late": "winddown"
+    },
+    "afterglow": "talk"
+  },
+  "osvg-col-soft-night": {
+    "kinks": [
+      8,
+      34,
+      38,
+      46,
+      48
+    ],
+    "tone": "tender",
+    "hardSoft": "soft",
+    "lead": "shift",
+    "intensity": 1,
+    "endTypes": {
+      "morning": "tender"
+    },
+    "afterglow": "morning"
+  },
+  "osvg-col-conj-contract": {
+    "kinks": [
+      11,
+      28
+    ],
+    "tone": "clinical",
+    "intensity": 1,
+    "endTypes": {
+      "summon": "called"
+    },
+    "afterglow": "none"
+  },
+  "osvg-col-conj-she-lead": {
+    "kinks": [
+      2,
+      7,
+      11,
+      28,
+      34
+    ],
+    "tone": "humiliation",
+    "hardSoft": "hard",
+    "lead": "player",
+    "intensity": 3,
+    "endTypes": {
+      "notes": "winddown"
+    },
+    "afterglow": "talk"
+  },
+  "osvg-col-conj-she-taken": {
+    "kinks": [
+      1,
+      11,
+      13,
+      28,
+      36
+    ],
+    "tone": "dangerous",
+    "hardSoft": "hard",
+    "lead": "npc",
+    "intensity": 4,
+    "endTypes": {
+      "notes": "winddown"
+    },
+    "afterglow": "talk"
+  },
+  "osvg-col-conj-she-overtime-word": {
+    "kinks": [
+      1,
+      3,
+      4,
+      7,
+      11,
+      15,
+      28
+    ],
+    "tone": "dangerous",
+    "hardSoft": "hard",
+    "lead": "npc",
+    "intensity": 4,
+    "endTypes": {
+      "notes": "winddown"
+    },
+    "afterglow": "talk"
+  },
+  "osvg-col-conj-she-overtime": {
+    "kinks": [
+      1,
+      3,
+      4,
+      7,
+      11,
+      15,
+      28
+    ],
+    "tone": "humiliation",
+    "hardSoft": "hard",
+    "lead": "npc",
+    "intensity": 5,
+    "endTypes": {
+      "notes": "winddown"
+    },
+    "afterglow": "talk"
+  },
+  "osvg-col-conj-he-lead": {
+    "kinks": [
+      1,
+      7,
+      11,
+      28,
+      34
+    ],
+    "tone": "humiliation",
+    "hardSoft": "hard",
+    "lead": "player",
+    "intensity": 3,
+    "endTypes": {
+      "notes": "winddown"
+    },
+    "afterglow": "talk"
+  },
+  "osvg-col-conj-he-taken": {
+    "kinks": [
+      2,
+      11,
+      13,
+      28,
+      34,
+      44
+    ],
+    "tone": "dangerous",
+    "hardSoft": "hard",
+    "lead": "npc",
+    "intensity": 4,
+    "endTypes": {
+      "notes": "winddown"
+    },
+    "afterglow": "talk"
+  },
+  "osvg-col-conj-he-overtime-word": {
+    "kinks": [
+      2,
+      3,
+      4,
+      7,
+      11,
+      28,
+      35,
+      44
+    ],
+    "tone": "dangerous",
+    "hardSoft": "hard",
+    "lead": "npc",
+    "intensity": 4,
+    "endTypes": {
+      "notes": "winddown"
+    },
+    "afterglow": "talk"
+  },
+  "osvg-col-conj-he-overtime": {
+    "kinks": [
+      2,
+      3,
+      4,
+      7,
+      11,
+      15,
+      28,
+      35,
+      44
+    ],
+    "tone": "humiliation",
+    "hardSoft": "hard",
+    "lead": "npc",
+    "intensity": 5,
+    "endTypes": {
+      "notes": "winddown"
+    },
+    "afterglow": "talk"
+  },
+  "osvg-col-f-drevis": {
+    "kinks": [
+      33,
+      32,
+      16,
+      15,
+      22,
+      14
+    ],
+    "tone": "playful",
+    "hardSoft": "hard",
+    "lead": "npc",
+    "intensity": 4,
+    "endTypes": {
+      "coda": "satisfied",
+      "handoff": "cliff"
+    },
+    "afterglow": "talk"
+  },
+  "osvg-col-f-drevis-double": {
+    "kinks": [
+      33,
+      22,
+      16
+    ],
+    "tone": "playful",
+    "hardSoft": "hard",
+    "lead": "npc",
+    "intensity": 5,
+    "endTypes": {
+      "fade": "satisfied"
+    },
+    "afterglow": "talk"
+  },
+  "osvg-col-f-urag": {
+    "kinks": [
+      12,
+      9,
+      34,
+      52,
+      55,
+      42
+    ],
+    "tone": "humiliation",
+    "hardSoft": "hard",
+    "lead": "npc",
+    "intensity": 4,
+    "endTypes": {
+      "bored": "bored",
+      "closing": "satisfied"
+    },
+    "afterglow": "leave"
+  },
+  "osvg-col-f-jzargo": {
+    "kinks": [
+      18,
+      43,
+      44,
+      2,
+      1,
+      35
+    ],
+    "tone": "feral",
+    "hardSoft": "hard",
+    "lead": "shift",
+    "intensity": 4,
+    "endTypes": {
+      "ticket": "satisfied",
+      "go": "satisfied"
+    },
+    "afterglow": "talk"
+  },
+  "osvg-col-f-enthir": {
+    "kinks": [
+      20,
+      32,
+      10,
+      39,
+      42,
+      14
+    ],
+    "tone": "dangerous",
+    "hardSoft": "hard",
+    "lead": "player",
+    "intensity": 4,
+    "endTypes": {
+      "bill": "satisfied"
+    },
+    "afterglow": "morning"
+  },
+  "osvg-col-f-onmund": {
+    "kinks": [
+      46,
+      50,
+      5,
+      8,
+      55,
+      48
+    ],
+    "tone": "tender",
+    "hardSoft": "soft",
+    "lead": "player",
+    "intensity": 2,
+    "endTypes": {
+      "candle": "tender"
+    },
+    "afterglow": "talk"
+  },
+  "quests": {
+    "practicals": {
+      "order": [
+        "osvg-col-gate",
+        "osvg-col-enrolment",
+        "osvg-col-destruction",
+        "osvg-col-destruction-hard",
+        "osvg-col-restoration",
+        "osvg-col-retake",
+        "osvg-col-after-class",
+        "osvg-col-soft-night",
+        "osvg-col-conj-contract"
+      ]
+    },
+    "conjuration": {
+      "order": [
+        "osvg-col-conj-she-lead",
+        "osvg-col-conj-she-taken",
+        "osvg-col-conj-she-overtime-word",
+        "osvg-col-conj-she-overtime"
+      ]
+    }
+  }
+}

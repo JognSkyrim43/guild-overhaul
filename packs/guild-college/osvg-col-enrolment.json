@@ -1,0 +1,836 @@
+{
+  "osvg-col-enrolment": {
+    "title": "The Additional Programme",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "mirabelle": {
+        "id": "Skyrim.esm|01C1A0"
+      }
+    },
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "player",
+        "mirabelle"
+      ]
+    },
+    "start": "register",
+    "beats": {
+      "register": {
+        "scene": "OARE_Standing",
+        "fallback": "OStim2PStandingApartMF",
+        "prompt": "What do you ask her?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Mirabelle turns a ledger over with one finger. The College seal is on the underside, pressed so hard the wax has split."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Every school has a practical examination. These particular examinations are filed under the additional programme."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Your tutors set the marks. How they arrive at them is their business. Mine is the paper."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Faralda sent a note ahead of you. One word. I've never seen her write it about a person. I filed it under 'irregular'.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 1
+              }
+            }
+          },
+          {
+            "who": "player",
+            "text": "*One word. I can guess which one. She said it to me on the bridge, and I was still shaking.*",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 1
+              }
+            }
+          },
+          {
+            "who": "mirabelle",
+            "text": "Faralda sent a sealed note about you. I'm not permitted to read it aloud, and I wouldn't.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 2
+              }
+            }
+          },
+          {
+            "who": "mirabelle",
+            "text": "Questions first, if you have them. People usually do."
+          },
+          {
+            "who": "player",
+            "text": "*She hasn't blinked since I came in. Her lips are moving very slightly, as if she's counting something.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Ask what the marks are for",
+            "next": "marks",
+            "sets": {
+              "osvg.col.enrol.manner": 1
+            }
+          },
+          {
+            "text": "Ask who reads the ledger",
+            "next": "readers",
+            "sets": {
+              "osvg.col.enrol.manner": 2
+            }
+          },
+          {
+            "text": "Sign without asking",
+            "next": "blind",
+            "sets": {
+              "osvg.col.enrol.manner": 3
+            }
+          }
+        ]
+      },
+      "marks": {
+        "scene": "OARE_StandingHolding",
+        "fallback": "OStim2PStandingApartMF",
+        "next": "pulse",
+        "say": [
+          {
+            "who": "player",
+            "text": "What are the marks for? Nobody grades a student for... whatever this is, without a reason."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Control. A mage who can't keep her breath steady with a hand on her can't keep a ward steady with a troll on it. Or so the founding memorandum argues."
+          },
+          {
+            "who": "mirabelle",
+            "text": "I didn't write the memorandum. I only file it. Your hands moved when I said 'a hand on her'. I'll take that as a question."
+          },
+          {
+            "who": "player",
+            "text": "*She noticed. Now I can't stop noticing my own hands.*"
+          }
+        ]
+      },
+      "readers": {
+        "scene": "OARE_StandingHolding",
+        "fallback": "OStim2PStandingApartMF",
+        "next": "pulse",
+        "say": [
+          {
+            "who": "player",
+            "text": "Who reads it? The ledger."
+          },
+          {
+            "who": "mirabelle",
+            "text": "The Arch-Mage, in theory. In practice Urag, who reads everything aloud, and anyone who can bribe a candle out of him. Your marks will be public property by breakfast."
+          },
+          {
+            "who": "mirabelle",
+            "text": "That's rather the point. Shame is a very efficient tutor. It never sleeps and it works for free."
+          },
+          {
+            "who": "player",
+            "text": "*She says \"shame\" the way other people say \"ink\". Like it's just something you buy in bulk.*"
+          }
+        ]
+      },
+      "blind": {
+        "scene": "OARE_StandingHolding",
+        "fallback": "OStim2PStandingApartMF",
+        "next": "pulse",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You take the quill before she's finished turning the page and sign at the bottom, where the ink is already pooled."
+          },
+          {
+            "who": "mirabelle",
+            "text": "You didn't read it."
+          },
+          {
+            "who": "player",
+            "text": "I'd rather find out the hard way."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Everyone does, eventually. You're simply the first to say so to my face. I'll note \"eager\". It sounds better than the alternative."
+          },
+          {
+            "who": "player",
+            "text": "*I have no idea what I just agreed to. My heart is going like I've stolen something.*"
+          }
+        ]
+      },
+      "pulse": {
+        "scene": "OARE_StandingHandHolding",
+        "fallback": "OStim2PStandingApartMF",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Mirabelle takes your wrist without asking and lays two cool fingers over the vein. It's a clerk's grip, perfectly correct. She stands closer than a clerk needs to."
+          },
+          {
+            "who": "mirabelle",
+            "text": "The programme wants a baseline. Resting pulse, before anyone has touched you. Be still. One. Two. Three..."
+          },
+          {
+            "who": "player",
+            "text": "*Her thumb is on the inside of my wrist. I can smell her soap and old paper. I'm the opposite of resting.*"
+          },
+          {
+            "who": "mirabelle",
+            "text": "...Eleven. Twelve. Fourteen. No. I've lost it. You'll have to stop doing that."
+          }
+        ],
+        "prompt": "She hasn't let go of your wrist.",
+        "choices": [
+          {
+            "text": "Ask what it reads when someone has touched you",
+            "next": "pulse-2",
+            "sets": {
+              "osvg.col.enrol.aroused": 1
+            }
+          },
+          {
+            "text": "Take your hand back",
+            "next": "school"
+          }
+        ]
+      },
+      "pulse-2": {
+        "scene": "OARE_StandingTwoHandsHolding",
+        "fallback": "OStim2PStandingApartMF",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She turns the page with her free hand. The second column is headed in a neat, small script: *Aroused.* Under it, smaller: *by whatever means the examiner finds convenient.*"
+          },
+          {
+            "who": "player",
+            "text": "And when someone has touched me? What does it read then?"
+          },
+          {
+            "who": "mirabelle",
+            "text": "Higher, I'd expect. The memorandum wants that number too. It doesn't say who's to take it. So I'll take it."
+          },
+          {
+            "who": "narrator",
+            "text": "Her fingers leave your wrist and press into the side of your throat, under the jaw, where the pulse is loudest. Her other hand slides under the hem of your shirt and settles against your chest. Her palm is cold."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Faralda's ticket comes first, whatever you choose. She'll lock the door and drop the key somewhere you'd have to go looking for it.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": "!=2"
+              }
+            }
+          },
+          {
+            "who": "mirabelle",
+            "text": "Faralda's ticket comes first, whatever you choose. For you she's written 'door unlocked'. I don't know what it means, and I'd rather not file it.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 2
+              }
+            }
+          },
+          {
+            "who": "mirabelle",
+            "text": "She grades the noise you make, not the spell. One. Two. Three..."
+          },
+          {
+            "who": "player",
+            "text": "*Her voice hasn't changed at all. It's the voice for a library fine. Her thumb has found my nipple and rubs it as if she's checking the ink is dry, and my cock is pressing against my trousers an inch from her ledger.*"
+          },
+          {
+            "who": "mirabelle",
+            "text": "...Nineteen. Twenty. Twenty-one. Twenty— no."
+          },
+          {
+            "who": "narrator",
+            "text": "Her thumb has stopped. Her hand hasn't moved. For a moment the only sound in the room is the two of you breathing out of step."
+          },
+          {
+            "who": "mirabelle",
+            "text": "That's twice tonight. I'll write 'pronounced'. It's the word we use."
+          },
+          {
+            "who": "player",
+            "text": "Yours is going too. I can see it in your throat."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Mine isn't in the memorandum."
+          },
+          {
+            "who": "narrator",
+            "text": "She takes both hands back a fraction too fast and writes with her eyes on the front of your trousers the whole time. Ink pools at the end of the word. She shuts the ledger on it."
+          },
+          {
+            "who": "player",
+            "text": "*I wasn't the only one being counted. I'm going to lie awake with that cool hand still on my chest.*"
+          }
+        ],
+        "next": "school"
+      },
+      "school": {
+        "scene": "OARE_Standing",
+        "fallback": "OStim2PStandingApartMF",
+        "prompt": "Which school goes in the ledger?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She writes a number that isn't any number she counted. Then she turns the ledger toward you and taps the empty column."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Your specialty. Its marks go in bold, and its tutor will see you first and longest. Choose the person as much as the school. You'll be spending your evenings with them."
+          },
+          {
+            "who": "player",
+            "text": "*Faralda on the bridge, with a torch on the stairs. Colette, who apologises to doors. Phinis, whom I've only ever seen through the Arcanaeum door. Every name in this column is a night I haven't had yet.*",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": ">=1"
+              }
+            }
+          },
+          {
+            "who": "player",
+            "text": "*Faralda, who looks at apprentices like she's pricing them. Colette, who apologises to doors. Phinis, whom I've only ever seen through the Arcanaeum door. Every name in this column is a night I haven't had yet.*",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 0
+              }
+            }
+          }
+        ],
+        "choices": [
+          {
+            "text": "Destruction",
+            "next": "destruction",
+            "sets": {
+              "osvg.col.spec": 1
+            }
+          },
+          {
+            "text": "Restoration",
+            "next": "restoration",
+            "sets": {
+              "osvg.col.spec": 2
+            }
+          },
+          {
+            "text": "Conjuration",
+            "next": "conjuration",
+            "sets": {
+              "osvg.col.spec": 3
+            }
+          }
+        ]
+      },
+      "destruction": {
+        "scene": "OARE_Standing",
+        "fallback": "OStim2PStandingApartMF",
+        "next": "drawer",
+        "say": [
+          {
+            "who": "player",
+            "text": "Destruction."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Faralda keeps her own hours. Take her Destruction ticket first. If she calls a result acceptable, you may put it in ink."
+          },
+          {
+            "who": "mirabelle",
+            "text": "She will try to frighten you. Let her. It's the only way she can tell whether she likes you."
+          }
+        ]
+      },
+      "restoration": {
+        "scene": "OARE_Standing",
+        "fallback": "OStim2PStandingApartMF",
+        "next": "drawer",
+        "say": [
+          {
+            "who": "player",
+            "text": "Restoration."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Colette has my authority to mark the paper, whatever the students say about her school. Faralda will issue the first ticket. Report to Colette after that."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Be kind about her notes. She writes everything down because nobody else ever remembers she was there."
+          }
+        ]
+      },
+      "conjuration": {
+        "scene": "OARE_Standing",
+        "fallback": "OStim2PStandingApartMF",
+        "next": "drawer",
+        "say": [
+          {
+            "who": "player",
+            "text": "Conjuration."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Phinis files his own practicals. Contracts. He'll hand you a page and a quill, and he won't have read either. Find him in the evening; he keeps the Arcanaeum until ten and his rooms after."
+          },
+          {
+            "who": "player",
+            "text": "*He won't have read it. So the only one in that room who knows the terms will be me, if I bother.*"
+          },
+          {
+            "who": "mirabelle",
+            "text": "Faralda's ticket still stands, specialty or not. Read whatever Phinis gives you. All of it."
+          }
+        ]
+      },
+      "drawer": {
+        "scene": "OStim2PStandingApartMF",
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Mirabelle blows sand across your signature and slides the ledger into a drawer without a label. She locks it, then checks the lock twice."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Baseline recorded. Go and have a quiet evening. It will be your last one in the ledger."
+          },
+          {
+            "who": "player",
+            "text": "*She was counting again when I turned to go. I'm almost sure she was counting me.*"
+          }
+        ]
+      }
+    }
+  },
+  "osvg-col-enrolment-ff": {
+    "versionOf": "osvg-col-enrolment",
+    "pairing": "FF",
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "player",
+        "mirabelle"
+      ]
+    },
+    "start": "register",
+    "beats": {
+      "register": {
+        "scene": "OARE_Standing",
+        "fallback": "OStim2PStandingCloseFF",
+        "prompt": "What do you ask her?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Mirabelle turns a ledger over with one finger. The College seal is on the underside, pressed so hard the wax has split."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Every school has a practical examination. These particular examinations are filed under the additional programme."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Your tutors set the marks. How they arrive at them is their business. Mine is the paper."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Faralda sent a note ahead of you. One word. I've never seen her write it about a person. I filed it under 'irregular'.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 1
+              }
+            }
+          },
+          {
+            "who": "player",
+            "text": "*One word. I can guess which one. She said it to me on the bridge, and I was still shaking.*",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 1
+              }
+            }
+          },
+          {
+            "who": "mirabelle",
+            "text": "Faralda sent a sealed note about you. I'm not permitted to read it aloud, and I wouldn't.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 2
+              }
+            }
+          },
+          {
+            "who": "mirabelle",
+            "text": "Questions first, if you have them. People usually do."
+          },
+          {
+            "who": "player",
+            "text": "*She hasn't blinked since I came in. Her lips are moving very slightly, as if she's counting something.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Ask what the marks are for",
+            "next": "marks",
+            "sets": {
+              "osvg.col.enrol.manner": 1
+            }
+          },
+          {
+            "text": "Ask who reads the ledger",
+            "next": "readers",
+            "sets": {
+              "osvg.col.enrol.manner": 2
+            }
+          },
+          {
+            "text": "Sign without asking",
+            "next": "blind",
+            "sets": {
+              "osvg.col.enrol.manner": 3
+            }
+          }
+        ]
+      },
+      "marks": {
+        "scene": "OARE_StandingHolding",
+        "fallback": "OStim2PStandingCloseFF",
+        "next": "pulse",
+        "say": [
+          {
+            "who": "player",
+            "text": "What are the marks for? Nobody grades a student for... whatever this is, without a reason."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Control. A mage who can't keep her breath steady with a hand on her can't keep a ward steady with a troll on it. Or so the founding memorandum argues."
+          },
+          {
+            "who": "mirabelle",
+            "text": "I didn't write the memorandum. I only file it. Your hands moved when I said 'a hand on her'. I'll take that as a question."
+          },
+          {
+            "who": "player",
+            "text": "*She noticed. Now I can't stop noticing my own hands.*"
+          }
+        ]
+      },
+      "readers": {
+        "scene": "OARE_StandingHolding",
+        "fallback": "OStim2PStandingCloseFF",
+        "next": "pulse",
+        "say": [
+          {
+            "who": "player",
+            "text": "Who reads it? The ledger."
+          },
+          {
+            "who": "mirabelle",
+            "text": "The Arch-Mage, in theory. In practice Urag, who reads everything aloud, and anyone who can bribe a candle out of him. Your marks will be public property by breakfast."
+          },
+          {
+            "who": "mirabelle",
+            "text": "That's rather the point. Shame is a very efficient tutor. It never sleeps and it works for free."
+          },
+          {
+            "who": "player",
+            "text": "*She says \"shame\" the way other people say \"ink\". Like it's just something you buy in bulk.*"
+          }
+        ]
+      },
+      "blind": {
+        "scene": "OARE_StandingHolding",
+        "fallback": "OStim2PStandingCloseFF",
+        "next": "pulse",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You take the quill before she's finished turning the page and sign at the bottom, where the ink is already pooled."
+          },
+          {
+            "who": "mirabelle",
+            "text": "You didn't read it."
+          },
+          {
+            "who": "player",
+            "text": "I'd rather find out the hard way."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Everyone does, eventually. You're simply the first to say so to my face. I'll note \"eager\". It sounds better than the alternative."
+          },
+          {
+            "who": "player",
+            "text": "*I have no idea what I just agreed to. My heart is going like I've stolen something.*"
+          }
+        ]
+      },
+      "pulse": {
+        "scene": "OARE_StandingHandHolding",
+        "fallback": "OStim2PStandingCloseFF",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Mirabelle takes your wrist without asking and lays two cool fingers over the vein. It's a clerk's grip, perfectly correct. She stands closer than a clerk needs to."
+          },
+          {
+            "who": "mirabelle",
+            "text": "The programme wants a baseline. Resting pulse, before anyone has touched you. Be still. One. Two. Three..."
+          },
+          {
+            "who": "player",
+            "text": "*Her thumb is on the inside of my wrist. I can smell her soap and old paper. I'm the opposite of resting.*"
+          },
+          {
+            "who": "mirabelle",
+            "text": "...Eleven. Twelve. Fourteen. No. I've lost it. You'll have to stop doing that."
+          }
+        ],
+        "prompt": "She hasn't let go of your wrist.",
+        "choices": [
+          {
+            "text": "Ask what it reads when someone has touched you",
+            "next": "pulse-2",
+            "sets": {
+              "osvg.col.enrol.aroused": 1
+            }
+          },
+          {
+            "text": "Take your hand back",
+            "next": "school"
+          }
+        ]
+      },
+      "pulse-2": {
+        "scene": "OARE_StandingTwoHandsHolding",
+        "fallback": "OStim2PStandingCloseFF",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She turns the page with her free hand. The second column is headed in a neat, small script: *Aroused.* Under it, smaller: *by whatever means the examiner finds convenient.*"
+          },
+          {
+            "who": "player",
+            "text": "And when someone has touched me? What does it read then?"
+          },
+          {
+            "who": "mirabelle",
+            "text": "Higher, I'd expect. The memorandum wants that number too. It doesn't say who's to take it. So I'll take it."
+          },
+          {
+            "who": "narrator",
+            "text": "Her fingers leave your wrist and press into the side of your throat, under the jaw, where the pulse is loudest. Her other hand slides under the hem of your shirt and settles against your chest. Her palm is cold."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Faralda's ticket comes first, whatever you choose. She'll lock the door and drop the key somewhere you'd have to go looking for it.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": "!=2"
+              }
+            }
+          },
+          {
+            "who": "mirabelle",
+            "text": "Faralda's ticket comes first, whatever you choose. For you she's written 'door unlocked'. I don't know what it means, and I'd rather not file it.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 2
+              }
+            }
+          },
+          {
+            "who": "mirabelle",
+            "text": "She grades the noise you make, not the spell. One. Two. Three..."
+          },
+          {
+            "who": "player",
+            "text": "*Her voice hasn't changed at all. It's the voice for a library fine. Her thumb has found my nipple and rubs it as if she's checking the ink is dry. I'm wet, an inch from her ledger, and I think she knows.*"
+          },
+          {
+            "who": "mirabelle",
+            "text": "...Nineteen. Twenty. Twenty-one. Twenty— no."
+          },
+          {
+            "who": "narrator",
+            "text": "Her thumb has stopped. Her hand hasn't moved. For a moment the only sound in the room is the two of you breathing out of step."
+          },
+          {
+            "who": "mirabelle",
+            "text": "That's twice tonight. I'll write 'pronounced'. It's the word we use."
+          },
+          {
+            "who": "player",
+            "text": "Yours is going too. I can see it in your throat."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Mine isn't in the memorandum."
+          },
+          {
+            "who": "narrator",
+            "text": "She takes both hands back a fraction too fast and writes with her eyes on your chest the whole time. Ink pools at the end of the word. She shuts the ledger on it."
+          },
+          {
+            "who": "player",
+            "text": "*I wasn't the only one being counted. I'm going to lie awake with that cool hand still on my chest.*"
+          }
+        ],
+        "next": "school"
+      },
+      "school": {
+        "scene": "OARE_Standing",
+        "fallback": "OStim2PStandingCloseFF",
+        "prompt": "Which school goes in the ledger?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She writes a number that isn't any number she counted. Then she turns the ledger toward you and taps the empty column."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Your specialty. Its marks go in bold, and its tutor will see you first and longest. Choose the person as much as the school. You'll be spending your evenings with them."
+          },
+          {
+            "who": "player",
+            "text": "*Faralda on the bridge, with a torch on the stairs. Colette, who apologises to doors. Phinis, whom I've only ever seen through the Arcanaeum door. Every name in this column is a night I haven't had yet.*",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": ">=1"
+              }
+            }
+          },
+          {
+            "who": "player",
+            "text": "*Faralda, who looks at apprentices like she's pricing them. Colette, who apologises to doors. Phinis, whom I've only ever seen through the Arcanaeum door. Every name in this column is a night I haven't had yet.*",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 0
+              }
+            }
+          }
+        ],
+        "choices": [
+          {
+            "text": "Destruction",
+            "next": "destruction",
+            "sets": {
+              "osvg.col.spec": 1
+            }
+          },
+          {
+            "text": "Restoration",
+            "next": "restoration",
+            "sets": {
+              "osvg.col.spec": 2
+            }
+          },
+          {
+            "text": "Conjuration",
+            "next": "conjuration",
+            "sets": {
+              "osvg.col.spec": 3
+            }
+          }
+        ]
+      },
+      "destruction": {
+        "scene": "OARE_Standing",
+        "fallback": "OStim2PStandingCloseFF",
+        "next": "drawer",
+        "say": [
+          {
+            "who": "player",
+            "text": "Destruction."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Faralda keeps her own hours. Take her Destruction ticket first. If she calls a result acceptable, you may put it in ink."
+          },
+          {
+            "who": "mirabelle",
+            "text": "She will try to frighten you. Let her. It's the only way she can tell whether she likes you."
+          }
+        ]
+      },
+      "restoration": {
+        "scene": "OARE_Standing",
+        "fallback": "OStim2PStandingCloseFF",
+        "next": "drawer",
+        "say": [
+          {
+            "who": "player",
+            "text": "Restoration."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Colette has my authority to mark the paper, whatever the students say about her school. Faralda will issue the first ticket. Report to Colette after that."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Be kind about her notes. She writes everything down because nobody else ever remembers she was there."
+          }
+        ]
+      },
+      "conjuration": {
+        "scene": "OARE_Standing",
+        "fallback": "OStim2PStandingCloseFF",
+        "next": "drawer",
+        "say": [
+          {
+            "who": "player",
+            "text": "Conjuration."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Phinis files his own practicals. Contracts. He'll hand you a page and a quill, and he won't have read either. Find him in the evening; he keeps the Arcanaeum until ten and his rooms after."
+          },
+          {
+            "who": "player",
+            "text": "*He won't have read it. So the only one in that room who knows the terms will be me, if I bother.*"
+          },
+          {
+            "who": "mirabelle",
+            "text": "Faralda's ticket still stands, specialty or not. Read whatever Phinis gives you. All of it."
+          }
+        ]
+      },
+      "drawer": {
+        "scene": "OStim2PStandingCloseFF",
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Mirabelle blows sand across your signature and slides the ledger into a drawer without a label. She locks it, then checks the lock twice."
+          },
+          {
+            "who": "mirabelle",
+            "text": "Baseline recorded. Go and have a quiet evening. It will be your last one in the ledger."
+          },
+          {
+            "who": "player",
+            "text": "*She was counting again when I turned to go. I'm almost sure she was counting me.*"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1778 @@
+{
+ "osvg-cmp-caught": {
+  "title": "Caught",
+  "pairing": "MF",
+  "trigger": "quest",
+  "cast": {
+   "aela": {
+    "id": "Skyrim.esm|01A696"
+   }
+  },
+  "setup": {
+   "furniture": false,
+   "auto": false,
+   "positions": [
+    "player",
+    "aela"
+   ]
+  },
+  "requires": {
+   "flags": {
+    "osvg.cmp.prey.route": 1,
+    "osvg.cmp.prey.pending": 1
+   },
+   "where": {
+    "indoors": false
+   }
+  },
+  "start": "creek",
+  "beats": {
+   "creek": {
+    "scene": "OCR_MF_StandingConversationLoop",
+    "fallback": "OStim2PStandingApartMF",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "The creek below the Whiterun watchtower runs fast and grey with meltwater. You've been crouched in the reeds for an hour, knees aching, watching the far bank where she has to come out."
+     },
+     {
+      "who": "narrator",
+      "text": "A hand closes on the back of your neck. Not hard. It doesn't need to be."
+     },
+     {
+      "who": "aela",
+      "text": "Caught."
+     },
+     {
+      "who": "player",
+      "text": "*I never heard a single step. She was behind me the whole time and I was staring at the wrong side of the water like a fool.*"
+     }
+    ],
+    "next": [
+     {
+      "beat": "tell-water",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.trick": 1
+       }
+      }
+     },
+     {
+      "beat": "tell-stones"
+     }
+    ]
+   },
+   "tell-water": {
+    "sets": {
+     "osvg.cmp.trick.water": "+1"
+    },
+    "say": [
+     {
+      "who": "aela",
+      "text": "You went down the water to hide your scent. Clever. Then you climbed out where the bank's soft and left two boot-holes a blind goat could follow."
+     },
+     {
+      "who": "player",
+      "text": "I washed the scent off."
+     },
+     {
+      "who": "aela",
+      "text": "You washed it off your legs. Your hands smell of the willow you grabbed to climb out."
+     }
+    ],
+    "next": "stood"
+   },
+   "tell-stones": {
+    "sets": {
+     "osvg.cmp.trick.stones": "+1"
+    },
+    "say": [
+     {
+      "who": "aela",
+      "text": "Over the stones. Dry feet, no tracks. Clever. Then the third stone rocked and you swore. I heard you from the watchtower."
+     },
+     {
+      "who": "player",
+      "text": "I did not swear."
+     },
+     {
+      "who": "aela",
+      "text": "You said a word Tilma would wash your mouth out for."
+     }
+    ],
+    "next": "stood"
+   },
+   "stood": {
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She turns you round by the neck and points with her chin at a birch twenty paces upstream. The bark is scuffed at shoulder height."
+     },
+     {
+      "who": "aela",
+      "text": "I stood there. You looked right at me twice. You were looking for a woman. You should have been looking for a shape that didn't move."
+     },
+     {
+      "who": "aela",
+      "text": "Skjor caught me at this creek too, the first time. He said the same words. I hated him for a week.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.skjor": 1
+       }
+      }
+     },
+     {
+      "who": "aela",
+      "text": "The rule is simple. Prey that's caught pays. Prey doesn't come unless the hunter says so. On your knees, in the water."
+     },
+     {
+      "who": "player",
+      "text": "*The water's freezing. My cock doesn't care at all.*"
+     }
+    ],
+    "next": "kneel"
+   },
+   "kneel": {
+    "scene": "BillyyStandcunn-1",
+    "fallback": "OStim2PStandingCunnilingusMF",
+    "undress": {
+     "aela": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "aela": 30,
+     "player": 25
+    },
+    "climax": {
+     "player": "hold",
+     "aela": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You kneel at the water's edge, the shallows lapping round your knees. The cold bites straight through your breeches to the bone. Aela unlaces her leggings, pushes them down and turns her back to you, as if you're no threat at all."
+     },
+     {
+      "who": "aela",
+      "text": "Use your mouth. Slowly. If you rush, you start again."
+     },
+     {
+      "who": "narrator",
+      "text": "You grip her thighs and lick her from behind, her cunt already slick and hot against your cold lips, the taste of her sharp as iron."
+     },
+     {
+      "who": "player",
+      "text": "*She's soaked. She's been wet since she started stalking me. That's what the hunt does to her.*"
+     }
+    ],
+    "next": "kneel2"
+   },
+   "kneel2": {
+    "scene": "BillyyStandcunn-3",
+    "fallback": "OStim2PStandingCunnilingusMF",
+    "excitement": {
+     "aela": 50,
+     "player": 35
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She bends forward, braces a hand on her knee and reaches back to grab your hair, holding your face exactly where she wants it."
+     },
+     {
+      "who": "aela",
+      "text": "There. Tongue flat. Don't stop to breathe, you can breathe when you're dead."
+     },
+     {
+      "who": "narrator",
+      "text": "Her hips roll back against your mouth. Her juices run down your chin into the creek."
+     },
+     {
+      "who": "player",
+      "text": "Mm. You taste like you've been waiting for this all day, Huntress."
+     },
+     {
+      "who": "aela",
+      "text": "Talking with your mouth full. Bad prey."
+     }
+    ],
+    "next": "bank"
+   },
+   "bank": {
+    "scene": "BillyyCgfemdom2-1",
+    "fallback": "OStim2PCowgirlMF",
+    "undress": {
+     "player": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "aela": 55,
+     "player": 55
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She shoves you backwards onto the bank. The cloak's half in the water. She tears open your breeches, takes your cock and sinks down on it in one slow push, all the way, and sits."
+     },
+     {
+      "who": "aela",
+      "text": "Don't move your hips. I set the pace. You're the meal, not the wolf."
+     },
+     {
+      "who": "narrator",
+      "text": "She rides you slow and deep, her cunt gripping you hot after the freezing water, and she leans back on her hands and plants both bare feet on your chest, pinning you to the mud with her heels."
+     },
+     {
+      "who": "player",
+      "text": "*Gods, the contrast. Ice in my boots, fire around my cock.*"
+     },
+     {
+      "who": "aela",
+      "text": "Now. What do you say to the hunter who caught you?"
+     }
+    ],
+    "prompt": "She's waiting, still and heavy on top of you.",
+    "choices": [
+     {
+      "text": "Mouth off",
+      "next": "r-mouth",
+      "sets": {
+       "osvg.cmp.prey.rule": 1
+      }
+     },
+     {
+      "text": "Beg",
+      "next": "r-beg",
+      "sets": {
+       "osvg.cmp.prey.rule": 2
+      }
+     },
+     {
+      "text": "Laugh",
+      "next": "r-laugh",
+      "sets": {
+       "osvg.cmp.prey.rule": 3
+      }
+     }
+    ]
+   },
+   "r-mouth": {
+    "scene": "BillyyCgfemdom2-3",
+    "fallback": "OStim2PCowgirlMF",
+    "excitement": {
+     "aela": 70,
+     "player": 70
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "I say you got lucky. Next time I'll be the one sitting on your face."
+     },
+     {
+      "who": "narrator",
+      "text": "Aela laughs low in her throat, lifts one bare foot and plants it on your mouth, still riding you."
+     },
+     {
+      "who": "aela",
+      "text": "Lucky. Kiss it, then. Kiss the luck."
+     },
+     {
+      "who": "narrator",
+      "text": "You kiss her wet instep, her toes, while her cunt squeezes your cock like a fist. She rides harder for that, not softer."
+     },
+     {
+      "who": "player",
+      "text": "*She likes it when I bite back. She's dripping all over my balls.*"
+     }
+    ],
+    "next": "water"
+   },
+   "r-beg": {
+    "scene": "BillyyCg2squatt2-1",
+    "fallback": "OStim2PCowgirlMF",
+    "excitement": {
+     "aela": 70,
+     "player": 70
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "I say please. Please, Aela. Fuck me harder. I want to feel you come on my cock."
+     },
+     {
+      "who": "narrator",
+      "text": "She squats over you and drops down onto you harder, bending to kiss you open-mouthed, her teeth catching your lip."
+     },
+     {
+      "who": "aela",
+      "text": "Good. Say exactly what you want. Prey that mumbles goes hungry."
+     },
+     {
+      "who": "player",
+      "text": "I want you to bounce on me till you can't stand."
+     },
+     {
+      "who": "aela",
+      "text": "Better."
+     }
+    ],
+    "next": "water"
+   },
+   "r-laugh": {
+    "scene": "BillyyCg2squatt-2",
+    "fallback": "OStim2PCowgirlMF",
+    "excitement": {
+     "aela": 70,
+     "player": 65
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You laugh. You can't help it: soaked to the knees, in the mud, a frog croaking beside your ear, and the most dangerous woman in Whiterun is riding you like a horse."
+     },
+     {
+      "who": "aela",
+      "text": "Something funny?"
+     },
+     {
+      "who": "player",
+      "text": "The frog. Sorry. Keep going, Huntress, you're doing wonderfully."
+     },
+     {
+      "who": "narrator",
+      "text": "Her face goes flat. She plants a hand on your chest, squats and slams down on you, hard and fast and businesslike, using your cock like a tool she happens to need."
+     },
+     {
+      "who": "player",
+      "text": "*Oh, that was a mistake. A very good-feeling mistake.*"
+     }
+    ],
+    "next": "water"
+   },
+   "water": {
+    "scene": "BillyyCggrind-3",
+    "fallback": "OStim2PCowgirlMF",
+    "excitement": {
+     "aela": 80,
+     "player": 85
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You've slid down to the waterline. Icy water from the shallows seeps under your back and into your hair while she kneels astride you and grinds in long hard rocks, and every time you flinch from the cold your cock jerks inside her."
+     },
+     {
+      "who": "aela",
+      "text": "Feel that? Cold makes it last. I could keep you like this until moonrise."
+     },
+     {
+      "who": "aela",
+      "text": "Don't you dare spill. That cock's mine first, then the creek's, then yours."
+     },
+     {
+      "who": "player",
+      "text": "*I'm so close. My balls are tight and aching and she knows it, she's watching my face.*"
+     }
+    ],
+    "prompt": "You're on the edge. She hasn't said you can.",
+    "choices": [
+     {
+      "text": "Ask her to let you come",
+      "next": "answer",
+      "sets": {
+       "osvg.cmp.prey.ask": 1
+      }
+     },
+     {
+      "text": "Keep your mouth shut",
+      "next": "answer",
+      "sets": {
+       "osvg.cmp.prey.ask": 2
+      }
+     }
+    ]
+   },
+   "answer": {
+    "scene": "BillyyCg2squatt-3",
+    "fallback": "OStim2PCowgirlMF",
+    "excitement": {
+     "aela": 90,
+     "player": 90
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Aela. Please. Let me come.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.ask": 1
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "You set your jaw and say nothing at all, and stare up at her with the water in your ears.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.ask": 2
+       }
+      }
+     },
+     {
+      "who": "aela",
+      "text": "Hm. Good. You know what you want and you said it. Yes. When I do.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.rule": 2,
+        "osvg.cmp.prey.ask": 1
+       }
+      }
+     },
+     {
+      "who": "aela",
+      "text": "No. Not you. Not yet. Mouthy prey works for it.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.rule": 1,
+        "osvg.cmp.prey.ask": 1
+       }
+      }
+     },
+     {
+      "who": "aela",
+      "text": "You think it's funny. Ask me again when you're not laughing.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.rule": 3,
+        "osvg.cmp.prey.ask": 1
+       }
+      }
+     },
+     {
+      "who": "aela",
+      "text": "Silent. Proud. Fine. Proud prey can stay hard.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.ask": 2
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "She squats lower and rides you faster, her cunt clenching, chasing her own peak now and only hers."
+     }
+    ],
+    "next": [
+     {
+      "beat": "fin-again",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.rule": 1
+       }
+      }
+     },
+     {
+      "beat": "fin-bored",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.rule": 3
+       }
+      }
+     },
+     {
+      "beat": "fin-yes",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.ask": 1
+       }
+      }
+     },
+     {
+      "beat": "fin-held"
+     }
+    ]
+   },
+   "fin-yes": {
+    "scene": "BillyyCg2squatt-4",
+    "fallback": "OStim2PCowgirlMF",
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She rides you faster, hands on your shoulders, dropping her full weight onto your cock on every bounce, the mud sucking under your back."
+     },
+     {
+      "who": "aela",
+      "text": "You asked nicely. Now hold it. Hold it till I've had mine."
+     }
+    ],
+    "next": "fin-yes-c"
+   },
+   "fin-yes-c": {
+    "scene": "BillyyCg2squatt-3",
+    "fallback": "OStim2PCowgirlMF",
+    "noBack": true,
+    "climax": {
+     "aela": "now",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes with her palms flat on your chest and a growl through her teeth, her cunt fluttering and squeezing around you."
+     },
+     {
+      "who": "narrator",
+      "text": "Her thighs shake against your ribs. She doesn't let you see it."
+     },
+     {
+      "who": "aela",
+      "text": "Now. Come in me, prey."
+     }
+    ],
+    "next": "fin-yes-c2"
+   },
+   "fin-yes-c2": {
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You arch up off the mud and spill into her in long throbbing pulses while she holds you down and watches every one of them."
+     },
+     {
+      "who": "narrator",
+      "text": "She stays seated on you until you've stopped twitching, then squeezes once more, just to watch you jerk."
+     },
+     {
+      "who": "player",
+      "text": "*I can't feel my legs and I don't care.*"
+     }
+    ],
+    "next": "dress"
+   },
+   "fin-held": {
+    "scene": "BillyyCg2squatt-4",
+    "fallback": "OStim2PCowgirlMF",
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She rides you hard, hands on your shoulders, right up to your edge and hers, watching your mouth for the word you didn't say."
+     },
+     {
+      "who": "aela",
+      "text": "Don't you dare. Not without asking."
+     }
+    ],
+    "next": "fin-held-c"
+   },
+   "fin-held-c": {
+    "scene": "BillyyCg2squatt-3",
+    "fallback": "OStim2PCowgirlMF",
+    "noBack": true,
+    "climax": {
+     "aela": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes on you hard and long, palms flat on your chest, her cunt pulsing around your cock, head thrown back, a growl in her throat."
+     },
+     {
+      "who": "narrator",
+      "text": "Then she lifts off. Your cock slaps against your belly, wet and purple and twitching, inches from release."
+     },
+     {
+      "who": "aela",
+      "text": "You didn't ask. So you don't come. That's the rule."
+     },
+     {
+      "who": "player",
+      "text": "*Fuck. FUCK. I'll be hard till Whiterun.*"
+     }
+    ],
+    "next": "dress"
+   },
+   "fin-bored": {
+    "scene": "BillyyCg2squatt-4",
+    "fallback": "OStim2PCowgirlMF",
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She rides you short and fast without looking at you, eyes on the treeline, using your cock like a tool she's borrowed."
+     },
+     {
+      "who": "aela",
+      "text": "Lie still. You're not part of this."
+     }
+    ],
+    "next": "fin-bored-c"
+   },
+   "fin-bored-c": {
+    "scene": "BillyyCg2squatt-3",
+    "fallback": "OStim2PCowgirlMF",
+    "noBack": true,
+    "climax": {
+     "aela": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She rides you to her finish with a short, sharp gasp, her cunt clamping on you once, twice. Then she climbs off as if she's got up from a bench."
+     },
+     {
+      "who": "aela",
+      "text": "You laughed. Laughing prey isn't scared, and prey that isn't scared is boring."
+     },
+     {
+      "who": "player",
+      "text": "*She just used me and left me standing to attention in a creek. And the frog's still watching.*"
+     }
+    ],
+    "next": "dress"
+   },
+   "fin-again": {
+    "scene": "BillyyCg2squatt-4",
+    "fallback": "OStim2PCowgirlMF",
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She rides you hard, nails in your shoulders, watching your face for the moment you break."
+     },
+     {
+      "who": "aela",
+      "text": "Go on. Break. I dare you."
+     }
+    ],
+    "next": "fin-again-c"
+   },
+   "fin-again-c": {
+    "scene": "BillyyCg2squatt-3",
+    "fallback": "OStim2PCowgirlMF",
+    "noBack": true,
+    "climax": {
+     "aela": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes first, a growl through clenched teeth, her cunt pulsing around your cock. You're held right at the edge, shaking."
+     },
+     {
+      "who": "aela",
+      "text": "You talk too much. But you didn't break. One more round, then. And you pick how."
+     },
+     {
+      "who": "player",
+      "text": "*She's giving me the leash. Once. Don't waste it.*"
+     }
+    ],
+    "next": "again"
+   },
+   "again": {
+    "scene": "BillyySide2-1",
+    "fallback": "OStim2PSidewaysMF",
+    "excitement": {
+     "aela": 70,
+     "player": 90
+    },
+    "climax": {
+     "aela": "allow",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "On your side, on the cloak. My turn to set the pace. That's the rule next time too: I pick."
+     },
+     {
+      "who": "narrator",
+      "text": "She lies down on her side with a lazy smile. You climb over her, push her thigh up and slide back into her, kissing her hard as you start to fuck her."
+     },
+     {
+      "who": "aela",
+      "text": "Taking liberties."
+     },
+     {
+      "who": "player",
+      "text": "You gave them to me. Feel how hard you made me. All that cold for nothing."
+     }
+    ],
+    "next": [
+     {
+      "beat": "again2",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.ask": 1
+       }
+      }
+     },
+     {
+      "beat": "again2-held"
+     }
+    ]
+   },
+   "again2": {
+    "scene": "BillyySide2-3",
+    "fallback": "OStim2PSidewaysMF",
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You fuck her fast and hard from above, pinning her on her side, her cunt slapping wet against you on every stroke."
+     },
+     {
+      "who": "aela",
+      "text": "Harder. Don't you dare slow down now."
+     }
+    ],
+    "next": "again2-c"
+   },
+   "again2-c": {
+    "noBack": true,
+    "climax": {
+     "aela": "now",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes under you with a surprised little cry she clearly didn't plan on, her cunt clenching round you in quick hard flutters."
+     },
+     {
+      "who": "aela",
+      "text": "Gods... don't... don't stop."
+     },
+     {
+      "who": "narrator",
+      "text": "You don't slow down. She gasps into the cloak, cunt still fluttering, and shoves back for more."
+     }
+    ],
+    "next": "again2-c2"
+   },
+   "again2-c2": {
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You follow her a heartbeat later, buried to the hilt, pumping your cum into her while she grips your arse with both hands."
+     },
+     {
+      "who": "narrator",
+      "text": "Your cock jerks deep in her on every pulse, and she pulls you in harder with each one, nails in your arse."
+     },
+     {
+      "who": "aela",
+      "text": "...Fine. You pick the rule next time. Don't make it a stupid one."
+     }
+    ],
+    "next": "dress"
+   },
+   "again2-held": {
+    "scene": "BillyySide2-3",
+    "fallback": "OStim2PSidewaysMF",
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You fuck her fast and hard from above, pinning her on her side, her cunt slapping wet against you on every stroke."
+     },
+     {
+      "who": "player",
+      "text": "Come for me first. Then I'll fill you."
+     }
+    ],
+    "next": "again2-held-c"
+   },
+   "again2-held-c": {
+    "noBack": true,
+    "climax": {
+     "aela": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes under you with a surprised little cry she clearly didn't plan on, her cunt clenching round you in quick hard flutters."
+     },
+     {
+      "who": "narrator",
+      "text": "You're one stroke from spilling when her thighs clamp shut on you and her hand shoots back between her legs and grips the root of your cock, hard, and stops you dead."
+     },
+     {
+      "who": "aela",
+      "text": "Leash is mine again. You didn't ask."
+     },
+     {
+      "who": "narrator",
+      "text": "She holds you there, throbbing and stopped inside her, until the edge slides away. Then she pulls you out and lets your cock slap wet against your belly."
+     },
+     {
+      "who": "player",
+      "text": "*She gave me the leash and took it back with one hand. Next time I'll ask. Loudly.*"
+     }
+    ],
+    "next": "dress"
+   },
+   "dress": {
+    "scene": "OCR_MF_StandingConversationLoop",
+    "fallback": "OStim2PStandingApartMF",
+    "noBack": true,
+    "dress": "all",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You both dress on the bank, wet and muddy. Aela wrings out her braid and looks at you as if you're a hide she's deciding whether to keep."
+     },
+     {
+      "who": "narrator",
+      "text": "Before she goes, she presses her thumb into the bite she left on your shoulder at the yard. It throbs like a second heartbeat.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.mark": 1
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Before she goes, she grabs your wrist in the shadow of the birch and squeezes it, hard, once. Then lets go.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.mark": "!=1"
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "She rolls her collar down so you can see your own teeth on her, healed to a pale ring. \"Still there. Earn another.\"",
+      "requires": {
+       "flags": {
+        "osvg.cmp.mark": 2
+       }
+      }
+     },
+     {
+      "who": "aela",
+      "text": "Next time, look for the shape that doesn't move."
+     },
+     {
+      "who": "player",
+      "text": "*There's a muddy print of her heel on my chest. I'm not washing it off.*"
+     }
+    ],
+    "end": true
+   }
+  }
+ },
+ "osvg-cmp-caught-ff": {
+  "versionOf": "osvg-cmp-caught",
+  "pairing": "FF",
+  "setup": {
+   "furniture": false,
+   "auto": false,
+   "positions": [
+    "player",
+    "aela"
+   ]
+  },
+  "start": "creek",
+  "beats": {
+   "creek": {
+    "scene": "OCR_FM_StandingConversationLoop",
+    "fallback": "OStim2PStandingCloseFF",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "The creek below the Whiterun watchtower runs fast and grey with meltwater. You've been crouched in the reeds for an hour, mud cold through your breeches, eyes on the far bank where she has to come out."
+     },
+     {
+      "who": "narrator",
+      "text": "Fingers slide into your hair from behind and close. Not hard. They don't need to be."
+     },
+     {
+      "who": "aela",
+      "text": "Caught, sister."
+     },
+     {
+      "who": "player",
+      "text": "*Not one sound. She's been breathing on my neck and I was watching the wrong side of the water.*"
+     }
+    ],
+    "next": [
+     {
+      "beat": "tell-water",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.trick": 1
+       }
+      }
+     },
+     {
+      "beat": "tell-stones"
+     }
+    ]
+   },
+   "tell-water": {
+    "sets": {
+     "osvg.cmp.trick.water": "+1"
+    },
+    "say": [
+     {
+      "who": "aela",
+      "text": "Down the water, to kill your scent. Then out where the bank's soft. Two boot-holes. A blind goat could follow."
+     },
+     {
+      "who": "player",
+      "text": "I washed the scent off."
+     },
+     {
+      "who": "aela",
+      "text": "Off your legs. Your hands stink of the willow you grabbed."
+     }
+    ],
+    "next": "stood"
+   },
+   "tell-stones": {
+    "sets": {
+     "osvg.cmp.trick.stones": "+1"
+    },
+    "say": [
+     {
+      "who": "aela",
+      "text": "Over the stones. Dry feet, no trail. Then the third stone rocked and you cursed. I heard it at the watchtower."
+     },
+     {
+      "who": "player",
+      "text": "I did not curse."
+     },
+     {
+      "who": "aela",
+      "text": "You used a word I haven't heard since the Reach."
+     }
+    ],
+    "next": "stood"
+   },
+   "stood": {
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She turns your head by the hair to a birch upstream. The bark's scuffed at shoulder height."
+     },
+     {
+      "who": "aela",
+      "text": "I stood there. You looked at me twice. You were looking for a woman. Look for a shape that doesn't move."
+     },
+     {
+      "who": "aela",
+      "text": "Skjor caught me at this creek, the first time. Same words. I wanted to gut him.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.skjor": 1
+       }
+      }
+     },
+     {
+      "who": "aela",
+      "text": "Rule's simple. Caught prey pays, and doesn't come unless the hunter allows it. Kneel. In the water."
+     },
+     {
+      "who": "player",
+      "text": "*It's freezing. My cunt doesn't care. It's throbbing already.*"
+     }
+    ],
+    "next": "kneel"
+   },
+   "kneel": {
+    "scene": "BillyyLccunnknl-1",
+    "fallback": "OStim2PKneelingLyingFF",
+    "undress": {
+     "aela": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "aela": 30,
+     "player": 25
+    },
+    "climax": {
+     "player": "hold",
+     "aela": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You kneel at the water's edge, the shallows round your knees, cold biting through to the bone. Aela pushes down her leggings and stands over you, legs apart, hands on her hips."
+     },
+     {
+      "who": "aela",
+      "text": "Mouth. Slow. Rush and you start over."
+     },
+     {
+      "who": "narrator",
+      "text": "You lick her, long and flat, her cunt slick and hot against your cold lips, her taste sharp and salty."
+     },
+     {
+      "who": "player",
+      "text": "*She's already wet. The hunt did that. Hunting me did that.*"
+     }
+    ],
+    "next": "kneel2"
+   },
+   "kneel2": {
+    "scene": "BillyyLccunnknl-3",
+    "fallback": "OStim2PKneelingLyingFF",
+    "excitement": {
+     "aela": 50,
+     "player": 40
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She grips your hair and grinds against your face. Then a sharp, ringing slap lands across your arse, not hard enough to bruise, hard enough to sting."
+     },
+     {
+      "who": "aela",
+      "text": "Tongue inside. I didn't say lick the edges."
+     },
+     {
+      "who": "narrator",
+      "text": "You push your tongue into her and she grunts, her thighs tightening round your head."
+     },
+     {
+      "who": "player",
+      "text": "Mm. Slap me again and I'll bite, Huntress."
+     },
+     {
+      "who": "aela",
+      "text": "Promises."
+     }
+    ],
+    "next": "bank"
+   },
+   "bank": {
+    "scene": "LeitoLesbian1-3",
+    "fallback": "OStim2PKneelingLyingFF",
+    "undress": {
+     "player": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "aela": 55,
+     "player": 55
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She shoves you down on the cloak on the bank, strips your leggings off, pushes your knees apart and settles between them, her wet cunt pressing against yours."
+     },
+     {
+      "who": "aela",
+      "text": "Lie still. I set the pace."
+     },
+     {
+      "who": "narrator",
+      "text": "She grinds against you in slow rolls, clit dragging on clit, slippery and hot after the icy water, her hand clamped on your thigh."
+     },
+     {
+      "who": "player",
+      "text": "*Fire between my legs, ice in my boots. I'm going to lose my mind.*"
+     },
+     {
+      "who": "player",
+      "text": "You're so wet, Huntress. You're slicking my whole cunt."
+     },
+     {
+      "who": "aela",
+      "text": "Now. What do you say to the hunter who caught you?"
+     }
+    ],
+    "prompt": "She's stopped moving, pressed wet against you.",
+    "choices": [
+     {
+      "text": "Mouth off",
+      "next": "r-mouth",
+      "sets": {
+       "osvg.cmp.prey.rule": 1
+      }
+     },
+     {
+      "text": "Beg",
+      "next": "r-beg",
+      "sets": {
+       "osvg.cmp.prey.rule": 2
+      }
+     },
+     {
+      "text": "Laugh",
+      "next": "r-laugh",
+      "sets": {
+       "osvg.cmp.prey.rule": 3
+      }
+     }
+    ]
+   },
+   "r-mouth": {
+    "scene": "BillyyLtrib2-3",
+    "fallback": "OStim2PKneelingLyingFF",
+    "excitement": {
+     "aela": 70,
+     "player": 70
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "I say you got lucky. Next time you'll be the one on her knees in the creek."
+     },
+     {
+      "who": "narrator",
+      "text": "Aela laughs, low, flips you up to sit and comes at you on all fours, grinding her cunt against yours harder, faster, like a dare."
+     },
+     {
+      "who": "aela",
+      "text": "Lucky. Show me lucky. Rub back, if you've got it in you."
+     },
+     {
+      "who": "narrator",
+      "text": "You do. You both grind and slide, wet sounds lost under the rush of the creek."
+     },
+     {
+      "who": "player",
+      "text": "*She likes it when I bite back. She's dripping onto my thighs.*"
+     }
+    ],
+    "next": "water"
+   },
+   "r-beg": {
+    "scene": "LeitoLesbian1-4",
+    "fallback": "OStim2PKneelingLyingFF",
+    "excitement": {
+     "aela": 70,
+     "player": 70
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "I say please. Please, Aela. Rub your cunt on mine till you come on me."
+     },
+     {
+      "who": "narrator",
+      "text": "She sits up between your legs, spreads hers and fits herself against you, rocking, her clit grinding into yours with every roll."
+     },
+     {
+      "who": "aela",
+      "text": "Good. Say exactly what you want. Prey that mumbles goes hungry."
+     },
+     {
+      "who": "player",
+      "text": "I want to feel you come against me. I want your cream on my thighs."
+     },
+     {
+      "who": "aela",
+      "text": "Better."
+     }
+    ],
+    "next": "water"
+   },
+   "r-laugh": {
+    "scene": "BillyyLtrib2-4",
+    "fallback": "OStim2PKneelingLyingFF",
+    "excitement": {
+     "aela": 70,
+     "player": 65
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You laugh. You can't help it: soaked to the knees, a frog croaking by your ear, and the deadliest archer in Whiterun is humping you on a wet cloak."
+     },
+     {
+      "who": "aela",
+      "text": "Something funny?"
+     },
+     {
+      "who": "player",
+      "text": "The frog. Sorry. Carry on, Huntress, lovely form."
+     },
+     {
+      "who": "narrator",
+      "text": "Her face goes flat. She pushes you onto your back and grinds on you fast and hard, all business, using your cunt like a whetstone."
+     },
+     {
+      "who": "player",
+      "text": "*That was a mistake. A delicious, slippery mistake.*"
+     }
+    ],
+    "next": "water"
+   },
+   "water": {
+    "scene": "BillyyLcfingmiss-1",
+    "fallback": "OStim2PKneelingLyingFF",
+    "excitement": {
+     "aela": 80,
+     "player": 85
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You've slid down to the waterline. Icy water from the shallows laps at your back while Aela kneels over you, hooks your leg over her arm and rubs your swollen clit in slow circles with two fingers."
+     },
+     {
+      "who": "aela",
+      "text": "Cold makes it last. I could keep you here till moonrise."
+     },
+     {
+      "who": "player",
+      "text": "*I'm right there. My cunt is clenching on nothing and she knows it, she's watching my face.*"
+     }
+    ],
+    "prompt": "You're on the edge. She hasn't said you can.",
+    "choices": [
+     {
+      "text": "Ask her to let you come",
+      "next": "answer",
+      "sets": {
+       "osvg.cmp.prey.ask": 1
+      }
+     },
+     {
+      "text": "Keep your mouth shut",
+      "next": "answer",
+      "sets": {
+       "osvg.cmp.prey.ask": 2
+      }
+     }
+    ]
+   },
+   "answer": {
+    "scene": "BillyyLcfingmiss-3",
+    "fallback": "OStim2PKneelingLyingFF",
+    "excitement": {
+     "aela": 90,
+     "player": 90
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Aela. Please. Let me come.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.ask": 1
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "You set your jaw and say nothing, and stare up at her with water in your ears.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.ask": 2
+       }
+      }
+     },
+     {
+      "who": "aela",
+      "text": "Hm. You know what you want and you said it. Yes. When I say.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.rule": 2,
+        "osvg.cmp.prey.ask": 1
+       }
+      }
+     },
+     {
+      "who": "aela",
+      "text": "No. Not you. Not yet. Mouthy prey works for it.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.rule": 1,
+        "osvg.cmp.prey.ask": 1
+       }
+      }
+     },
+     {
+      "who": "aela",
+      "text": "You think it's funny. Ask again when you're not laughing.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.rule": 3,
+        "osvg.cmp.prey.ask": 1
+       }
+      }
+     },
+     {
+      "who": "aela",
+      "text": "Silent. Proud. Fine. Proud prey stays wet.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.ask": 2
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Her fingers circle faster. Her other hand is between her own legs now, chasing her own peak."
+     },
+     {
+      "who": "player",
+      "text": "*Every circle drags me closer. I bite my lip till it bleeds to hold on.*"
+     }
+    ],
+    "next": [
+     {
+      "beat": "fin-again",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.rule": 1
+       }
+      }
+     },
+     {
+      "beat": "fin-bored",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.rule": 3
+       }
+      }
+     },
+     {
+      "beat": "fin-yes",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.ask": 1
+       }
+      }
+     },
+     {
+      "beat": "fin-held"
+     }
+    ]
+   },
+   "fin-yes": {
+    "scene": "BillyyLcfingmiss-4",
+    "fallback": "OStim2PKneelingLyingFF",
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She lies down beside you and pushes two fingers deep inside you, curling them, her thumb on your clit, grinding her own wet cunt against your hip."
+     },
+     {
+      "who": "player",
+      "text": "Don't stop. Don't you dare stop. I'm so close, Aela, I'm..."
+     },
+     {
+      "who": "aela",
+      "text": "Now. Come for me, prey. Squeeze my fingers."
+     }
+    ],
+    "next": "fin-yes-c"
+   },
+   "fin-yes-c": {
+    "scene": "BillyyLcfingmiss-3",
+    "fallback": "OStim2PKneelingLyingFF",
+    "noBack": true,
+    "climax": {
+     "player": "now",
+     "aela": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come under her fingers with a cry that scares a heron off the water, clenching in long shuddering waves, soaking her hand to the wrist."
+     },
+     {
+      "who": "player",
+      "text": "Aela... gods, yes, there..."
+     },
+     {
+      "who": "narrator",
+      "text": "She kneels up over you and keeps rubbing your clit, slow now, wringing out every aftershock."
+     }
+    ],
+    "next": "fin-yes-c2"
+   },
+   "fin-yes-c2": {
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "aela": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes a moment later, rubbing herself with her free hand, growling, her fingers still on you, still moving."
+     },
+     {
+      "who": "player",
+      "text": "*She made me ask, she made me wait, and then she made me scream. I'd lie in this creek all winter for that.*"
+     }
+    ],
+    "next": "dress"
+   },
+   "fin-held": {
+    "scene": "BillyyLcfingmiss-4",
+    "fallback": "OStim2PKneelingLyingFF",
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She lies beside you and fucks you with two fingers, right up to the edge, grinding herself against your hip."
+     },
+     {
+      "who": "aela",
+      "text": "Feel that? That's as close as you get."
+     }
+    ],
+    "next": "fin-held-c"
+   },
+   "fin-held-c": {
+    "noBack": true,
+    "climax": {
+     "aela": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes with a long growl into your shoulder, hips jerking against you, and her fingers go still inside you."
+     },
+     {
+      "who": "narrator",
+      "text": "Then she pulls her fingers out and wipes them on your belly."
+     },
+     {
+      "who": "aela",
+      "text": "You didn't ask. So you don't come. That's the rule."
+     },
+     {
+      "who": "player",
+      "text": "*My cunt's throbbing so hard it hurts. I'm going to walk back to Whiterun like this.*"
+     }
+    ],
+    "next": "dress"
+   },
+   "fin-bored": {
+    "scene": "BillyyLtrib2-2",
+    "fallback": "OStim2PKneelingLyingFF",
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She sits back on her heels, out of reach, and starts on herself with her own fingers, quick and efficient, watching the treeline instead of you."
+     },
+     {
+      "who": "aela",
+      "text": "Stay there. Don't help."
+     }
+    ],
+    "next": "fin-bored-c"
+   },
+   "fin-bored-c": {
+    "noBack": true,
+    "climax": {
+     "aela": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes with a short gasp, two fingers deep, her thighs snapping shut on her own hand."
+     },
+     {
+      "who": "aela",
+      "text": "You laughed. Laughing prey isn't scared. Prey that isn't scared is boring."
+     },
+     {
+      "who": "narrator",
+      "text": "Your own hand creeps down between your legs."
+     },
+     {
+      "who": "aela",
+      "text": "Touch. Don't finish."
+     },
+     {
+      "who": "player",
+      "text": "*She just got herself off a foot away from me and left me aching in a creek. The frog saw everything.*"
+     }
+    ],
+    "next": "dress"
+   },
+   "fin-again": {
+    "scene": "LeitoLesbian1-4",
+    "fallback": "OStim2PKneelingLyingFF",
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She grinds against you, cunt to cunt, slow and wet, holding your leg up out of her way."
+     },
+     {
+      "who": "aela",
+      "text": "Don't you dare come. Not yet."
+     }
+    ],
+    "next": "fin-again-c"
+   },
+   "fin-again-c": {
+    "scene": "LeitoLesbian1-3",
+    "fallback": "OStim2PKneelingLyingFF",
+    "noBack": true,
+    "climax": {
+     "aela": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes grinding on you, a growl through clenched teeth, her cunt pulsing against yours. You're held right at the edge, shaking."
+     },
+     {
+      "who": "aela",
+      "text": "You talk too much. But you didn't break. One more round. And you pick how."
+     },
+     {
+      "who": "player",
+      "text": "*She's giving me the leash. Once. Don't waste it.*"
+     }
+    ],
+    "next": "again"
+   },
+   "again": {
+    "scene": "BillyyLcunn3-1",
+    "fallback": "OStim2PKneelingLyingFF",
+    "excitement": {
+     "aela": 70,
+     "player": 90
+    },
+    "climax": {
+     "aela": "allow",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Kneel behind me. Lick me from behind, like I licked you. That's the rule next time too: I pick."
+     },
+     {
+      "who": "narrator",
+      "text": "You stand and bend over the boulder. Aela kneels in the shallows, grips your arse with both hands and buries her tongue in you."
+     },
+     {
+      "who": "aela",
+      "text": "Taking liberties."
+     },
+     {
+      "who": "player",
+      "text": "You gave them to me. Deeper. Make it up to me for all that cold."
+     }
+    ],
+    "next": [
+     {
+      "beat": "again2",
+      "requires": {
+       "flags": {
+        "osvg.cmp.prey.ask": 1
+       }
+      }
+     },
+     {
+      "beat": "again2-held"
+     }
+    ]
+   },
+   "again2": {
+    "scene": "BillyyLcunn3-2",
+    "fallback": "OStim2PKneelingLyingFF",
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You drop to all fours on the cloak. She licks you from behind, deep and greedy, her own fingers working between her legs."
+     },
+     {
+      "who": "aela",
+      "text": "Push back on my mouth. Show me how much you want it."
+     }
+    ],
+    "next": "again2-c"
+   },
+   "again2-c": {
+    "noBack": true,
+    "climax": {
+     "player": "now",
+     "aela": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come on her tongue with your face in the cloak, shaking, your cunt pulsing against her mouth."
+     },
+     {
+      "who": "player",
+      "text": "Don't stop... oh gods, your tongue..."
+     },
+     {
+      "who": "narrator",
+      "text": "She keeps licking, slow and mean, until you're twitching away from her tongue."
+     }
+    ],
+    "next": "again2-c2"
+   },
+   "again2-c2": {
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "aela": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She groans into you and comes again on her own fingers, her breath hot on your thigh."
+     },
+     {
+      "who": "aela",
+      "text": "...Fine. You pick the rule next time. Don't make it a stupid one."
+     }
+    ],
+    "next": "dress"
+   },
+   "again2-held": {
+    "scene": "BillyyLcunn3-2",
+    "fallback": "OStim2PKneelingLyingFF",
+    "noBack": true,
+    "climax": {
+     "aela": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You drop to all fours on the cloak. She licks you from behind, deep and greedy, her own fingers working between her legs."
+     },
+     {
+      "who": "narrator",
+      "text": "You're one lick from the edge when she stops, sinks her teeth into your arse cheek and pins your hips down with one hand at the small of your back so you can't grind back onto her mouth."
+     },
+     {
+      "who": "aela",
+      "text": "Leash is mine again. You didn't ask."
+     }
+    ],
+    "next": "again2-held-c"
+   },
+   "again2-held-c": {
+    "noBack": true,
+    "climax": {
+     "aela": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes on her own fingers an inch from your dripping cunt, groaning against your arse cheek, breathing on you, and doesn't touch you again."
+     },
+     {
+      "who": "narrator",
+      "text": "You feel every shudder of it through the hand pinning your hips."
+     },
+     {
+      "who": "player",
+      "text": "*She handed me the leash and snatched it back with her teeth. Next time I'll ask. Loudly.*"
+     }
+    ],
+    "next": "dress"
+   },
+   "dress": {
+    "scene": "OCR_FM_StandingConversationLoop",
+    "fallback": "OStim2PStandingCloseFF",
+    "noBack": true,
+    "dress": "all",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You dress on the bank, wet and muddy. Aela wrings out her braid and looks you over like a pelt she's deciding whether to keep."
+     },
+     {
+      "who": "narrator",
+      "text": "She tips your collar aside with one finger and looks at the bite on your neck. \"My shield-brother's teeth. Sloppy work.\" She presses her thumb into it until you gasp.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.mark": 3
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Before she goes, she grabs your wrist in the shadow of the birch and squeezes it, hard, once. Then lets go.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.mark": "!=3"
+       }
+      }
+     },
+     {
+      "who": "aela",
+      "text": "Next time, look for the shape that doesn't move."
+     },
+     {
+      "who": "player",
+      "text": "*There's a print of her muddy hand on the rock. I'm not going to wipe it off.*"
+     }
+    ],
+    "end": true
+   }
+  }
+ }
+}

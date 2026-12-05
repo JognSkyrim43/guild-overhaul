@@ -1,0 +1,1770 @@
+{
+  "osvg-col-restoration": {
+    "title": "Restoration I: The Vow",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "colette": {
+        "id": "Skyrim.esm|01C19A"
+      }
+    },
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "player",
+        "colette"
+      ]
+    },
+    "requires": {
+      "hour": [
+        6,
+        20
+      ],
+      "where": {
+        "places": [
+          "Skyrim.esm|01EB79"
+        ],
+        "indoors": true
+      }
+    },
+    "start": "briefing",
+    "beats": {
+      "briefing": {
+        "scene": "OARE_HoldingChin",
+        "fallback": "OStim2PStandingApartMF",
+        "next": "prepare",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Morning in the Arcanaeum. Colette has claimed the far reading table behind the stacks and tilts your chin up with one finger. On the table beside her: a quill, a fresh page, a pot of healing salve. A training mat lies unrolled on the stone between the shelves."
+          },
+          {
+            "who": "colette",
+            "text": "I take you to the edge and keep you there. You don't come until I shut the book. Come early and you fail."
+          },
+          {
+            "who": "colette",
+            "text": "You told me you came for me. I'm going to be very unfair about that.",
+            "emotion": "shy",
+            "requires": {
+              "flags": {
+                "osvg.col.colette.told": "==1"
+              }
+            }
+          },
+          {
+            "who": "player",
+            "text": "And if I hold?"
+          },
+          {
+            "who": "colette",
+            "text": "Then you come however you like. Inside me, if you want it."
+          },
+          {
+            "who": "player",
+            "text": "*She says it like she's prescribing tea. My cock is already stirring.*"
+          }
+        ]
+      },
+      "prepare": {
+        "scene": "OARE_HoldingWaistKiss",
+        "fallback": "OStim2PStandingKissMF",
+        "next": "prepare-touch",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She kisses you with her hand flat on your belly, sliding lower an inch at a time."
+          },
+          {
+            "who": "player",
+            "text": "*Every time I push into the kiss she pulls back and makes me follow. She's training me already.*"
+          },
+          {
+            "who": "colette",
+            "text": "Mm. Pulse up. And this... oh, this is very up."
+          },
+          {
+            "who": "player",
+            "text": "*I'm blushing like a first-year. She's noticed, and she likes it.*"
+          }
+        ]
+      },
+      "prepare-touch": {
+        "scene": "OStim2PStandingHandjobRKissMF",
+        "undress": {
+          "player": [
+            "bottom"
+          ]
+        },
+        "next": "warmup",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She opens your trousers and strokes your cock slow and tight from root to tip, her thumb smearing the first wet bead over the head."
+          },
+          {
+            "who": "colette",
+            "text": "Leaking already. Such an eager boy."
+          },
+          {
+            "who": "player",
+            "text": "Stop teasing and touch me properly."
+          },
+          {
+            "who": "colette",
+            "text": "Properly is how people fail. On the mat. On your back."
+          },
+          {
+            "who": "player",
+            "text": "*She lets go and my cock bobs in the air, red and wet and begging. I'm ashamed of how badly I want her hand back.*"
+          }
+        ]
+      },
+      "warmup": {
+        "scene": "OStim2PMaleSittingProneBlowJobMF",
+        "speed": 1,
+        "undress": {
+          "colette": [
+            "top"
+          ]
+        },
+        "excitement": {
+          "player": 35,
+          "colette": 15
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "prompt": "Before the scored round",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She stretches across your lap on her belly, bare breasts dragging on your thigh, and slides her lips down your cock to the root. Then up again, slow, sucking."
+          },
+          {
+            "who": "player",
+            "text": "*Hot, lazy mouth. She pops off whenever I twitch, kisses the slit, and swallows me again.*"
+          },
+          {
+            "who": "colette",
+            "text": "Mmh. That's the edge. I can heal a little of it away, or you take my test with all of it."
+          },
+          {
+            "who": "player",
+            "text": "Then stop sucking my cock like that, or I'll fail your test in your mouth."
+          },
+          {
+            "who": "player",
+            "text": "*Healing means admitting I can't take her. No healing means I might come in her with her quill watching.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "I'm fine",
+            "next": "unassisted-ready"
+          },
+          {
+            "text": "Heal me",
+            "next": "assisted-ready"
+          }
+        ]
+      },
+      "unassisted-ready": {
+        "scene": "OStim2PCowgirlHoldingBodyMF",
+        "speed": 2,
+        "undress": {
+          "colette": "all"
+        },
+        "prompt": "How do you endure her?",
+        "say": [
+          {
+            "who": "colette",
+            "text": "All of it? You brave, stupid, lovely thing."
+          },
+          {
+            "who": "narrator",
+            "text": "She straddles you and sinks onto your cock in one long slide, soaked and clinging, then squeezes, hard, on purpose."
+          },
+          {
+            "who": "player",
+            "text": "*She's so wet I can hear it every time she moves. Gods. I'm not going to last.*"
+          },
+          {
+            "who": "colette",
+            "text": "Now. How are you going to hold it?"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Count her strokes aloud",
+            "next": "u-count"
+          },
+          {
+            "text": "Hold her eyes",
+            "next": "u-eyes"
+          }
+        ]
+      },
+      "u-count": {
+        "scene": "OStim2PCowgirlMF",
+        "next": "test",
+        "say": [
+          {
+            "who": "player",
+            "text": "One. Two. Three..."
+          },
+          {
+            "who": "narrator",
+            "text": "You count every slide of her cunt down your cock out loud, your voice cracking higher with each number."
+          },
+          {
+            "who": "colette",
+            "text": "Louder. I want to hear exactly when you're about to lose it."
+          },
+          {
+            "who": "player",
+            "text": "*Saying the numbers is humiliating. It's also the only thing keeping me from filling her.*"
+          }
+        ]
+      },
+      "u-eyes": {
+        "scene": "OStim2PCowgirlHoldingBreastMF",
+        "next": "test-eyes",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You lock your eyes on hers and don't let go. She leans down until her tits fill your hands and rides you slower, watching your face come apart."
+          },
+          {
+            "who": "player",
+            "text": "Don't look away. If I break, you watch it."
+          },
+          {
+            "who": "colette",
+            "text": "Oh. Bossy. Bossy isn't in the syllabus. Keep doing it.",
+            "emotion": "shy"
+          },
+          {
+            "who": "player",
+            "text": "*Her pupils are huge. She's nearly as close as I am, and that makes it so much worse.*"
+          }
+        ]
+      },
+      "test": {
+        "sets": {
+          "osvg.col.grade.restoration": 2
+        },
+        "excitement": {
+          "player": 56
+        },
+        "climax": {
+          "player": "allow"
+        },
+        "onClimax": {
+          "player": "broke"
+        },
+        "sequence": "OSVG_Col_Vow_MF",
+        "next": "count",
+        "say": [
+          {
+            "who": "colette",
+            "text": "Good boy. Deeper. No, don't you come, not yet...",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "*Her cunt flutters on every stroke. My balls are drawn up tight and aching. Frost. Urag. Not her tits. Not her tits.*"
+          },
+          {
+            "who": "colette",
+            "text": "I can feel your cock jumping inside me. Hold it for me."
+          },
+          {
+            "who": "player",
+            "text": "Keep squeezing my cock like that and I'll fill you before you finish the sentence."
+          },
+          {
+            "who": "player",
+            "text": "*Hold. Hold. Hold.*"
+          }
+        ]
+      },
+      "test-eyes": {
+        "sets": {
+          "osvg.col.grade.restoration": 2
+        },
+        "excitement": {
+          "player": 74
+        },
+        "climax": {
+          "player": "allow"
+        },
+        "onClimax": {
+          "player": "broke"
+        },
+        "sequence": "OSVG_Col_Vow_MF",
+        "next": "count",
+        "say": [
+          {
+            "who": "colette",
+            "text": "Good boy. Deeper. No, don't you come, not yet...",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "*Her cunt flutters on every stroke. My balls are drawn up tight and aching. Frost. Urag. Not her tits. Not her tits.*"
+          },
+          {
+            "who": "colette",
+            "text": "I can feel your cock jumping inside me. Hold it for me."
+          },
+          {
+            "who": "player",
+            "text": "Keep squeezing my cock like that and I'll fill you before you finish the sentence."
+          },
+          {
+            "who": "player",
+            "text": "*Hold. Hold. Hold.*"
+          }
+        ]
+      },
+      "assisted-ready": {
+        "scene": "OStim2PCowgirlHoldingBreastMF",
+        "speed": 2,
+        "undress": {
+          "colette": "all"
+        },
+        "prompt": "How do you endure her?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She draws a thin red line along your hip with rune-light and seals it with her palm. The heat drops a few degrees, no more."
+          },
+          {
+            "who": "narrator",
+            "text": "Then she sinks onto you slowly, carefully, as if you might bruise, and puts your hands on her breasts."
+          },
+          {
+            "who": "player",
+            "text": "*Her tits fill my hands. The healing lasts about four strokes. I hate how relieved I was to ask.*"
+          },
+          {
+            "who": "colette",
+            "text": "Now. How are you going to hold it?"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Count her strokes aloud",
+            "next": "a-count"
+          },
+          {
+            "text": "Hold her eyes",
+            "next": "a-eyes"
+          }
+        ]
+      },
+      "a-count": {
+        "scene": "OStim2PCowgirlMF",
+        "next": "assisted-test",
+        "say": [
+          {
+            "who": "player",
+            "text": "One. Two. Three..."
+          },
+          {
+            "who": "narrator",
+            "text": "You count every slow slide of her cunt down your cock out loud, and she rides you in time with your numbers."
+          },
+          {
+            "who": "colette",
+            "text": "Good. You keep the count and I'll keep the pace. Together."
+          },
+          {
+            "who": "player",
+            "text": "*She matches me so I can't lose my place. She's helping. That's the worst part.*"
+          }
+        ]
+      },
+      "a-eyes": {
+        "scene": "OStim2PCowgirlHoldingBodyMF",
+        "next": "assisted-test",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You lock your eyes on hers. She spreads both hands on your chest and rides you gently, never looking away."
+          },
+          {
+            "who": "player",
+            "text": "Watch me, Colette. Don't you dare look at the page."
+          },
+          {
+            "who": "colette",
+            "text": "I wasn't going to. Oh, give me that. I'll put it face down.",
+            "emotion": "shy"
+          },
+          {
+            "who": "player",
+            "text": "*She's blushing harder than I am. Her cunt keeps clenching every time I say her name.*"
+          }
+        ]
+      },
+      "assisted-test": {
+        "sets": {
+          "osvg.col.grade.restoration": 1
+        },
+        "excitement": {
+          "player": 40
+        },
+        "climax": {
+          "player": "allow"
+        },
+        "onClimax": {
+          "player": "broke"
+        },
+        "sequence": "OSVG_Col_Vow_MF",
+        "next": "a-release",
+        "say": [
+          {
+            "who": "colette",
+            "text": "Good boy. Gently. No, I'm not done with you.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "*She rides me so carefully, as if I'm made of glass. It's cruel. It's so much worse than rough.*"
+          },
+          {
+            "who": "colette",
+            "text": "Almost. Almost. Good, good boy."
+          },
+          {
+            "who": "player",
+            "text": "Ride my cock harder. Please. Gentle is worse."
+          },
+          {
+            "who": "player",
+            "text": "*If I come now, the healing was for nothing. If I hold, I'm still the one who asked.*"
+          }
+        ]
+      },
+      "count": {
+        "scene": "OStim2PReverseCowgirlMF",
+        "noBack": true,
+        "sets": {
+          "osvg.me.hold": "+1"
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "next": "release",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Colette slaps the book shut and flings it across the mat. Then she turns round on your cock without letting it slip out and grinds her ass back onto you."
+          },
+          {
+            "who": "colette",
+            "text": "You held. Clever, clever boy. Now fill me up. I want it noted. I want to feel it."
+          },
+          {
+            "who": "player",
+            "text": "*Her ass bouncing, her cunt stretched round me. I've held so long my thighs are shaking.*"
+          }
+        ]
+      },
+      "release": {
+        "scene": "OStim2PReverseCowgirlArchBackMF",
+        "climax": {
+          "player": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She plants both hands on your knees and arches back, grinding you deep, faster, until your thighs shake under her."
+          },
+          {
+            "who": "colette",
+            "text": "Book's shut. Now. Give it to me."
+          }
+        ],
+        "next": "release-c"
+      },
+      "release-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She slams down to the root. Your hips jerk off the mat and you pump into her, spurt after spurt, a quarter of an hour of holding tearing loose at once."
+          },
+          {
+            "who": "narrator",
+            "text": "She keeps grinding through all of it, milking you, your cum leaking out round your cock and down your balls."
+          },
+          {
+            "who": "player",
+            "text": "*I can't stop shaking. She draws slow little circles on my thigh until it stops.*"
+          }
+        ],
+        "next": "afterglow"
+      },
+      "afterglow": {
+        "scene": "OARE_SpooningCuddleKiss",
+        "fallback": "OStim2PBothLyingMF",
+        "noBack": true,
+        "prompt": "She's grinding on your thigh.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She curls against your side, still dripping, thighs clenched together, rocking against your leg without noticing."
+          },
+          {
+            "who": "player",
+            "text": "*She never came. She held me together the whole time and forgot herself. I can smell how badly she needs it.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Roll her onto her back",
+            "next": "coda-mouth",
+            "sets": {
+              "osvg.me.lead": "+1"
+            }
+          },
+          {
+            "text": "Let her keep her page",
+            "next": "notes"
+          }
+        ]
+      },
+      "a-release": {
+        "scene": "OStim2PReverseCowgirlMF",
+        "climax": {
+          "player": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "colette",
+            "text": "Book's shut. Slower now. Slower. Let it come on its own."
+          },
+          {
+            "who": "narrator",
+            "text": "She turns round on you and rides so slowly you can feel every ridge of her cunt, and the climax creeps up instead of breaking."
+          }
+        ],
+        "next": "a-release-c"
+      },
+      "a-release-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You spill into her in long, aching pulses."
+          },
+          {
+            "who": "narrator",
+            "text": "She doesn't speed up once. She rocks you through it until you're soft and she's dripping."
+          },
+          {
+            "who": "player",
+            "text": "*The gentlest orgasm of my life, and it lasts forever. I feel tucked in.*"
+          }
+        ],
+        "next": "a-afterglow"
+      },
+      "a-afterglow": {
+        "scene": "OARE_SpooningCuddling1",
+        "fallback": "OStim2PBothLyingMF",
+        "noBack": true,
+        "prompt": "She's still wet against you.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She lies down behind you and strokes your hair, humming, and doesn't write anything at all."
+          },
+          {
+            "who": "player",
+            "text": "*She hasn't come. Her cunt is wet against the back of my thigh and she's pretending it isn't.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Roll her onto her back",
+            "next": "coda-mouth",
+            "sets": {
+              "osvg.me.lead": "+1"
+            }
+          },
+          {
+            "text": "Let her hold you",
+            "next": "settle"
+          }
+        ]
+      },
+      "coda-mouth": {
+        "scene": "OStim2PLyingCunnilingusHoldingHeadMF",
+        "noBack": true,
+        "excitement": {
+          "colette": 50
+        },
+        "climax": {
+          "colette": "hold"
+        },
+        "next": "coda-fuck",
+        "say": [
+          {
+            "who": "player",
+            "text": "Book's shut, Colette. My turn."
+          },
+          {
+            "who": "narrator",
+            "text": "You shove her flat and push her knees apart. Her cunt is red and swollen and dripping your cum, and you put your mouth on it and lick it out of her."
+          },
+          {
+            "who": "colette",
+            "text": "Oh! You filthy... don't stop. Tongue inside, yes...",
+            "emotion": "surprised"
+          },
+          {
+            "who": "player",
+            "text": "*She tastes of me and her. Both her hands are in my hair, dragging my face in, and every word she starts comes out as a moan.*"
+          }
+        ]
+      },
+      "coda-fuck": {
+        "scene": "OStim2PMissionaryLegsUpMF",
+        "climax": {
+          "player": "allow",
+          "colette": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You climb up her body, shove her knees to her shoulders and push your cock back into her, slick and hard again from the taste of her."
+          },
+          {
+            "who": "player",
+            "text": "You praised me all night. Now beg for it."
+          },
+          {
+            "who": "colette",
+            "text": "Please. I'm... the clinical term... fuck the clinical term, fuck me, harder, please, please..."
+          }
+        ],
+        "next": "coda-fuck-c"
+      },
+      "coda-fuck-c": {
+        "climax": {
+          "colette": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She comes with her ankles by her ears and her nails raking your back, her cunt pulsing round your cock in long, hard clenches."
+          },
+          {
+            "who": "colette",
+            "text": "Yes... yes... oh, that's the word..."
+          },
+          {
+            "who": "narrator",
+            "text": "She squirts on your belly, babbling your name and half a healing spell, and lies there shaking and laughing."
+          }
+        ],
+        "next": "coda-end"
+      },
+      "coda-end": {
+        "scene": "OARE_SpooningIdle",
+        "fallback": "OStim2PBothLyingMF",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "colette",
+            "text": "I'll have to add a section to the syllabus. \"Examiner, recovery of.\"",
+            "emotion": "shy"
+          },
+          {
+            "who": "player",
+            "text": "*She's curled against me on the mat, pink to her collarbone. She won't meet my eyes, and she won't let go of my sleeve.*"
+          },
+          {
+            "who": "colette",
+            "text": "Come back. Not for a mark. Come back and do that again."
+          }
+        ]
+      },
+      "notes": {
+        "scene": "OARE_StandingEmbraceCute",
+        "fallback": "OStim2PStandingApartMF",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She writes for a long time with your cum drying on her thighs, then folds the page and tucks it into her bodice, between her breasts."
+          },
+          {
+            "who": "colette",
+            "text": "Nobody's held for me in two years. I'm keeping this one."
+          },
+          {
+            "who": "player",
+            "text": "*She'll stand up there lecturing tomorrow with that page against her skin. How am I supposed to take notes?*"
+          }
+        ]
+      },
+      "settle": {
+        "scene": "OARE_LapPillowHeadStroke",
+        "fallback": "OARE_SpooningIdle",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She sits up, pulls your head into her lap and strokes your hair until your breathing slows."
+          },
+          {
+            "who": "colette",
+            "text": "Shh. You asked for help and you took it. That's what my school is for."
+          },
+          {
+            "who": "player",
+            "text": "*I don't feel like I passed. I feel looked after. I'm not sure which is worse.*"
+          },
+          {
+            "who": "narrator",
+            "text": "When you can sit up she helps you dress, misses a button and sends you out with salve for a hip that doesn't need it."
+          }
+        ]
+      },
+      "broke": {
+        "noBack": true,
+        "sets": {
+          "osvg.col.grade.restoration": 0,
+          "osvg.me.hold": "-1",
+          "osvg.col.retake.pending": 1,
+          "osvg.col.retake.dawns": 0,
+          "osvg.col.retake.colette": 1
+        },
+        "climax": {
+          "player": "allow"
+        },
+        "next": "broke-face",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come too early. It rips out of you, spurt after spurt into her, and Colette goes very still while you twitch inside her."
+          },
+          {
+            "who": "colette",
+            "text": "Oh. Oh, sweetheart. No. That's all right. That's perfectly all right.",
+            "emotion": "sad"
+          },
+          {
+            "who": "player",
+            "text": "*Her quill's still in her hand. She hasn't written it down yet. I watch her decide to.*"
+          }
+        ]
+      },
+      "broke-face": {
+        "scene": "OStim2PFaceSittingMF",
+        "fallback": "OStim2PStandingApartMF",
+        "climax": {
+          "colette": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She climbs off, turns and lowers her dripping cunt onto your mouth, your own cum smearing over your lips."
+          },
+          {
+            "who": "colette",
+            "text": "Tongue out. Flat. No, flatter. You've made a mess in my patient, you can tidy my... oh. Oh, there. Stay exactly there, that's the... don't you dare move...",
+            "emotion": "aroused"
+          }
+        ],
+        "next": "broke-face-c"
+      },
+      "broke-face-c": {
+        "climax": {
+          "colette": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She comes grinding down on your face, thighs clamped over your ears, her cunt pulsing on your tongue in slow, heavy squeezes."
+          },
+          {
+            "who": "narrator",
+            "text": "She keeps riding it out in little twitches, one hand flat on your chest as if she's taking your pulse."
+          },
+          {
+            "who": "player",
+            "text": "*I failed and she's using my tongue like a towel. I'm hard again. I hate that I'm hard again.*"
+          }
+        ],
+        "next": "broke-penalty"
+      },
+      "broke-penalty": {
+        "scene": "OStim2PMaleSittingHandJobMF",
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She stretches out on top of you, takes your spent, oversensitive cock in an oiled fist and strokes it, fast, while you buck and gasp under her."
+          },
+          {
+            "who": "colette",
+            "text": "Too sensitive? Good. Patients should feel their treatment. Again. Come again for me."
+          },
+          {
+            "who": "player",
+            "text": "Colette... it's too much... gods, don't stop."
+          },
+          {
+            "who": "player",
+            "text": "*It burns. It's too much. She just keeps pumping and humming, kind as a nurse.*"
+          }
+        ],
+        "next": "broke-penalty-c"
+      },
+      "broke-penalty-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The second one is wrung out of you, thin and painful, spattering your own belly. Only then does she let go and wipe her hand on your thigh."
+          },
+          {
+            "who": "colette",
+            "text": "There. Treatment complete. You may thank your healer."
+          }
+        ],
+        "next": "broke-end"
+      },
+      "broke-end": {
+        "scene": "OStim2PStandingApartMF",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "colette",
+            "text": "There. You were so good at keeping still, afterwards. I'll write \"diligent\". Everyone gets diligent."
+          },
+          {
+            "who": "colette",
+            "text": "Faralda runs the makeup exams. I'll send her your name. She does love a project."
+          },
+          {
+            "who": "player",
+            "text": "*She smiles at me like I'm a sick puppy. I'd rather she'd slapped me.*"
+          }
+        ]
+      }
+    }
+  },
+  "osvg-col-restoration-ff": {
+    "versionOf": "osvg-col-restoration",
+    "pairing": "FF",
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "colette",
+        "player"
+      ]
+    },
+    "start": "briefing",
+    "beats": {
+      "briefing": {
+        "scene": "OARE_HoldingChin",
+        "fallback": "OStim2PStandingCloseFF",
+        "next": "prepare",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Morning in the Arcanaeum. Colette has claimed the far reading table behind the stacks and tilts your chin up with one finger. On the table beside her: a quill, a fresh page, a pot of healing salve. A training mat lies unrolled on the stone between the shelves."
+          },
+          {
+            "who": "colette",
+            "text": "I take you to the edge and keep you there. You don't come until I shut the book. Come early and you fail."
+          },
+          {
+            "who": "colette",
+            "text": "You told me you came for me. I'm going to be very unfair about that.",
+            "emotion": "shy",
+            "requires": {
+              "flags": {
+                "osvg.col.colette.told": "==1"
+              }
+            }
+          },
+          {
+            "who": "player",
+            "text": "And if I hold?"
+          },
+          {
+            "who": "colette",
+            "text": "Then you come however you like. All over me, if you want it."
+          },
+          {
+            "who": "player",
+            "text": "*She says it like she's prescribing tea. I'm already wet.*"
+          }
+        ]
+      },
+      "prepare": {
+        "scene": "OARE_HoldingWaistKiss",
+        "fallback": "OStim2PStandingCloseFF",
+        "next": "prepare-touch",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She kisses you with her hand flat on your belly, sliding lower an inch at a time."
+          },
+          {
+            "who": "player",
+            "text": "*Every time I push into the kiss she pulls back and makes me follow. She's training me already.*"
+          },
+          {
+            "who": "colette",
+            "text": "Mm. Pulse up. And down here... oh, you're warm."
+          },
+          {
+            "who": "player",
+            "text": "*I'm blushing like a first-year. She's noticed, and she likes it.*"
+          }
+        ]
+      },
+      "prepare-touch": {
+        "scene": "MNBVHoldingHandsFingering",
+        "fallback": "OStim2PStandingCloseFF",
+        "undress": {
+          "player": [
+            "bottom"
+          ]
+        },
+        "next": "warmup",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Her hand slides into your clothes and two fingers part your lips. She circles your clit, slow and wet, then holds up her glistening fingers for you to see."
+          },
+          {
+            "who": "colette",
+            "text": "Dripping already. Such an eager girl."
+          },
+          {
+            "who": "player",
+            "text": "Stop teasing and touch me properly."
+          },
+          {
+            "who": "colette",
+            "text": "Properly is how people fail. On the mat. On your back."
+          },
+          {
+            "who": "player",
+            "text": "*She licks her fingers clean and I throb so hard it hurts. I'm ashamed of how badly I want her hand back.*"
+          }
+        ]
+      },
+      "warmup": {
+        "scene": "MNBVSittingLyingRubKiss",
+        "fallback": "OStim2PKneelingLyingFF",
+        "speed": 1,
+        "undress": {
+          "colette": [
+            "top"
+          ]
+        },
+        "excitement": {
+          "player": 35,
+          "colette": 15
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "prompt": "Before the scored round",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She sits beside you, bare breasts brushing your arm, and kisses you while her fingers rub your clit in small, maddening circles."
+          },
+          {
+            "who": "player",
+            "text": "*Every time I lift my hips she lightens her touch. Every time I settle she presses again.*"
+          },
+          {
+            "who": "colette",
+            "text": "Mmh. That's the edge. I can heal a little of it away, or you take my test with all of it."
+          },
+          {
+            "who": "player",
+            "text": "Then stop rubbing my clit like that, or I'll fail your test all over your fingers."
+          },
+          {
+            "who": "player",
+            "text": "*Healing means admitting I can't take her. No healing means I might come on her hand with her quill watching.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "I'm fine",
+            "next": "unassisted-ready"
+          },
+          {
+            "text": "Heal me",
+            "next": "assisted-ready"
+          }
+        ]
+      },
+      "unassisted-ready": {
+        "scene": "MNBVKneelingLyingLeanGrind2",
+        "fallback": "OStim2PKneelingLyingFF",
+        "speed": 2,
+        "undress": {
+          "colette": "all"
+        },
+        "prompt": "How do you endure her?",
+        "say": [
+          {
+            "who": "colette",
+            "text": "All of it? You brave, stupid, lovely thing."
+          },
+          {
+            "who": "narrator",
+            "text": "She kneels over you, slides two fingers deep into your cunt and pushes her thumb into your mouth, crooking her fingers, on purpose."
+          },
+          {
+            "who": "player",
+            "text": "*I'm so wet I can hear her fingers moving. Gods. I'm not going to last.*"
+          },
+          {
+            "who": "colette",
+            "text": "Now. How are you going to hold it?"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Count her strokes aloud",
+            "next": "u-count"
+          },
+          {
+            "text": "Hold her eyes",
+            "next": "u-eyes"
+          }
+        ]
+      },
+      "u-count": {
+        "scene": "MNBVSittingLyingRub",
+        "fallback": "OStim2PKneelingLyingFF",
+        "next": "test",
+        "say": [
+          {
+            "who": "player",
+            "text": "One. Two. Three..."
+          },
+          {
+            "who": "narrator",
+            "text": "You count every circle of her fingers on your clit out loud, your voice cracking higher with each number."
+          },
+          {
+            "who": "colette",
+            "text": "Louder. I want to hear exactly when you're about to lose it."
+          },
+          {
+            "who": "player",
+            "text": "*Saying the numbers is humiliating. It's also the only thing keeping me from gushing on her hand.*"
+          }
+        ]
+      },
+      "u-eyes": {
+        "scene": "MNBVKneelingLyingKissFingering",
+        "fallback": "OStim2PKneelingLyingFF",
+        "next": "test-eyes",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You lock your eyes on hers and don't let go. She leans down and kisses you between strokes, rubbing slower, watching your face come apart."
+          },
+          {
+            "who": "player",
+            "text": "Don't look away. If I break, you watch it."
+          },
+          {
+            "who": "colette",
+            "text": "Oh. Bossy. Bossy isn't in the syllabus. Keep doing it.",
+            "emotion": "shy"
+          },
+          {
+            "who": "player",
+            "text": "*Her pupils are huge. She's nearly as close as I am, and that makes it so much worse.*"
+          }
+        ]
+      },
+      "test": {
+        "sets": {
+          "osvg.col.grade.restoration": 2
+        },
+        "excitement": {
+          "player": 56
+        },
+        "climax": {
+          "player": "allow"
+        },
+        "onClimax": {
+          "player": "broke"
+        },
+        "sequence": "OSVG_Col_Vow_FF",
+        "next": "count",
+        "say": [
+          {
+            "who": "colette",
+            "text": "Good girl. Grind on me. No, don't you come, not yet...",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "*She's slick on slick against me, rocking. My clit is so swollen every stroke is a spark. Frost. Urag. Not her nipples.*"
+          },
+          {
+            "who": "colette",
+            "text": "I can feel you pulsing against me. Hold it for me."
+          },
+          {
+            "who": "player",
+            "text": "Keep grinding your cunt on me like that and I'll come all over you before you finish the sentence."
+          },
+          {
+            "who": "player",
+            "text": "*Hold. Hold. Hold.*"
+          }
+        ]
+      },
+      "test-eyes": {
+        "sets": {
+          "osvg.col.grade.restoration": 2
+        },
+        "excitement": {
+          "player": 74
+        },
+        "climax": {
+          "player": "allow"
+        },
+        "onClimax": {
+          "player": "broke"
+        },
+        "sequence": "OSVG_Col_Vow_FF",
+        "next": "count",
+        "say": [
+          {
+            "who": "colette",
+            "text": "Good girl. Grind on me. No, don't you come, not yet...",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "*She's slick on slick against me, rocking. My clit is so swollen every stroke is a spark. Frost. Urag. Not her nipples.*"
+          },
+          {
+            "who": "colette",
+            "text": "I can feel you pulsing against me. Hold it for me."
+          },
+          {
+            "who": "player",
+            "text": "Keep grinding your cunt on me like that and I'll come all over you before you finish the sentence."
+          },
+          {
+            "who": "player",
+            "text": "*Hold. Hold. Hold.*"
+          }
+        ]
+      },
+      "assisted-ready": {
+        "scene": "MNBVLyingKneelingCunnilingus",
+        "fallback": "OStim2PKneelingLyingFF",
+        "speed": 2,
+        "undress": {
+          "colette": "all"
+        },
+        "prompt": "How do you endure her?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She draws a thin red line along your hip with rune-light and seals it with her palm. The heat drops a few degrees, no more."
+          },
+          {
+            "who": "narrator",
+            "text": "Then she lies between your legs, spreads you with her thumbs and licks you in long, slow strokes."
+          },
+          {
+            "who": "player",
+            "text": "*Her tongue is flat and patient. The healing lasts about four licks. I hate how relieved I was to ask.*"
+          },
+          {
+            "who": "colette",
+            "text": "Now. How are you going to hold it?"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Count her strokes aloud",
+            "next": "a-count"
+          },
+          {
+            "text": "Hold her eyes",
+            "next": "a-eyes"
+          }
+        ]
+      },
+      "a-count": {
+        "scene": "MNBVLyingKneelingCunnilingus2",
+        "fallback": "OStim2PKneelingLyingFF",
+        "next": "assisted-test",
+        "say": [
+          {
+            "who": "player",
+            "text": "One. Two. Three..."
+          },
+          {
+            "who": "narrator",
+            "text": "You count every lick out loud, and she licks you in time with your numbers."
+          },
+          {
+            "who": "colette",
+            "text": "Good. You keep the count and I'll keep the pace. Together."
+          },
+          {
+            "who": "player",
+            "text": "*She matches me so I can't lose my place. She's helping. That's the worst part.*"
+          }
+        ]
+      },
+      "a-eyes": {
+        "scene": "MNBVKneelingLyingKissFingering",
+        "fallback": "OStim2PKneelingLyingFF",
+        "next": "assisted-test",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You lock your eyes on hers. She comes up to kiss you and rubs you gently, never looking away."
+          },
+          {
+            "who": "player",
+            "text": "Watch me, Colette. Don't you dare look at the page."
+          },
+          {
+            "who": "colette",
+            "text": "I wasn't going to. Oh, give me that. I'll put it face down.",
+            "emotion": "shy"
+          },
+          {
+            "who": "player",
+            "text": "*She's blushing harder than I am. She moans every time I say her name.*"
+          }
+        ]
+      },
+      "assisted-test": {
+        "sets": {
+          "osvg.col.grade.restoration": 1
+        },
+        "excitement": {
+          "player": 40
+        },
+        "climax": {
+          "player": "allow"
+        },
+        "onClimax": {
+          "player": "broke"
+        },
+        "sequence": "OSVG_Col_Vow_FF",
+        "next": "a-release",
+        "say": [
+          {
+            "who": "colette",
+            "text": "Good girl. Gently. No, I'm not done with you.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "*She grinds on me so carefully, as if I'm made of glass. It's cruel. It's so much worse than rough.*"
+          },
+          {
+            "who": "colette",
+            "text": "Almost. Almost. Good, good girl."
+          },
+          {
+            "who": "player",
+            "text": "Grind your cunt on me harder. Please. Gentle is worse."
+          },
+          {
+            "who": "player",
+            "text": "*If I come now, the healing was for nothing. If I hold, I'm still the one who asked.*"
+          }
+        ]
+      },
+      "count": {
+        "scene": "MNBVKneelingLyingLeanScissoring",
+        "fallback": "OStim2PKneelingLyingFF",
+        "noBack": true,
+        "sets": {
+          "osvg.me.hold": "+1"
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "next": "release",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Colette slaps the book shut and flings it across the mat. Then she hooks your leg over her hip and presses her soaked cunt hard against yours."
+          },
+          {
+            "who": "colette",
+            "text": "You held. Clever, clever girl. Now come all over me. I want it noted. I want to feel it."
+          },
+          {
+            "who": "player",
+            "text": "*We slide together, so wet it's obscene. I've held so long my thighs are shaking.*"
+          }
+        ]
+      },
+      "release": {
+        "scene": "MNBVKneelingLyingLeanScissoring3",
+        "fallback": "OStim2PKneelingLyingFF",
+        "climax": {
+          "player": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She plants both hands on your knees and arches back, grinding her cunt down on yours, faster, until your thighs shake under her."
+          },
+          {
+            "who": "colette",
+            "text": "Book's shut. Now. Give it to me."
+          }
+        ],
+        "next": "release-c"
+      },
+      "release-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She grinds down hard, and a quarter of an hour of holding tears loose at once. Your back arches off the mat and you come in long, clenching waves against her."
+          },
+          {
+            "who": "narrator",
+            "text": "She keeps rocking through every spasm, both of you slick to the thighs."
+          },
+          {
+            "who": "player",
+            "text": "*I can't stop shaking. She draws slow little circles on my thigh until it stops.*"
+          }
+        ],
+        "next": "afterglow"
+      },
+      "afterglow": {
+        "scene": "OARE_SpooningCuddleKiss",
+        "fallback": "OStim2PKneelingLyingFF",
+        "noBack": true,
+        "prompt": "She's grinding on your thigh.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She curls against your side, thighs clenched together, rocking against your leg without noticing."
+          },
+          {
+            "who": "player",
+            "text": "*She never came. She held me together the whole time and forgot herself. I can smell how badly she needs it.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Roll her onto her back",
+            "next": "coda-mouth",
+            "sets": {
+              "osvg.me.lead": "+1"
+            }
+          },
+          {
+            "text": "Let her keep her page",
+            "next": "notes"
+          }
+        ]
+      },
+      "a-release": {
+        "scene": "MNBVKneelingLyingLeanScissoring2",
+        "fallback": "OStim2PKneelingLyingFF",
+        "climax": {
+          "player": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "colette",
+            "text": "Book's shut. Slower now. Slower. Let it come on its own."
+          },
+          {
+            "who": "narrator",
+            "text": "She grinds against you so slowly you feel every fold of her, and the climax creeps up instead of breaking."
+          }
+        ],
+        "next": "a-release-c"
+      },
+      "a-release-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come in long, aching pulses."
+          },
+          {
+            "who": "narrator",
+            "text": "She doesn't speed up once. She rocks you through it until you're limp and she's dripping."
+          },
+          {
+            "who": "player",
+            "text": "*The gentlest orgasm of my life, and it lasts forever. I feel tucked in.*"
+          }
+        ],
+        "next": "a-afterglow"
+      },
+      "a-afterglow": {
+        "scene": "OARE_SpooningCuddling1",
+        "fallback": "OStim2PKneelingLyingFF",
+        "noBack": true,
+        "prompt": "She's still wet against you.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She lies down behind you and strokes your hair, humming, and doesn't write anything at all."
+          },
+          {
+            "who": "player",
+            "text": "*She hasn't come. Her cunt is wet against the back of my thigh and she's pretending it isn't.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Roll her onto her back",
+            "next": "coda-mouth",
+            "sets": {
+              "osvg.me.lead": "+1"
+            }
+          },
+          {
+            "text": "Let her hold you",
+            "next": "settle"
+          }
+        ]
+      },
+      "coda-mouth": {
+        "scene": "BillyyLcunn5-2",
+        "fallback": "OStim2PKneelingLyingFF",
+        "noBack": true,
+        "excitement": {
+          "colette": 50
+        },
+        "climax": {
+          "colette": "hold"
+        },
+        "next": "coda-fuck",
+        "say": [
+          {
+            "who": "player",
+            "text": "Book's shut, Colette. My turn."
+          },
+          {
+            "who": "narrator",
+            "text": "You shove her flat and push her knees apart. Her cunt is red and swollen and dripping, and you suck her clit between your lips."
+          },
+          {
+            "who": "colette",
+            "text": "Oh! You filthy... don't stop. Tongue inside, yes...",
+            "emotion": "surprised"
+          },
+          {
+            "who": "player",
+            "text": "*She tastes of both of us. Her hand is in my hair, dragging my face in, and every word she starts comes out as a moan.*"
+          }
+        ]
+      },
+      "coda-fuck": {
+        "scene": "BillyyLtrib1-2",
+        "fallback": "OStim2PKneelingLyingFF",
+        "climax": {
+          "player": "allow",
+          "colette": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You kneel up, haul her leg against your shoulder and grind your cunt down on hers, hard and fast, at your pace this time."
+          },
+          {
+            "who": "player",
+            "text": "You praised me all night. Now beg for it."
+          },
+          {
+            "who": "colette",
+            "text": "Please... clever girl... harder, grind it, I'm going to lose the word, please..."
+          }
+        ],
+        "next": "coda-fuck-c"
+      },
+      "coda-fuck-c": {
+        "climax": {
+          "colette": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She comes clawing at the mat, her cunt pulsing against yours, hips jerking up into you over and over."
+          },
+          {
+            "who": "colette",
+            "text": "Yes... yes... oh, that's the word..."
+          },
+          {
+            "who": "narrator",
+            "text": "She babbles your name and half a healing spell and lies there shaking and laughing, soaked."
+          }
+        ],
+        "next": "coda-end"
+      },
+      "coda-end": {
+        "scene": "OARE_SpooningIdle",
+        "fallback": "OStim2PKneelingLyingFF",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "colette",
+            "text": "I'll have to add a section to the syllabus. \"Examiner, recovery of.\"",
+            "emotion": "shy"
+          },
+          {
+            "who": "player",
+            "text": "*She's curled against me on the mat, pink to her collarbone. She won't meet my eyes, and she won't let go of my sleeve.*"
+          },
+          {
+            "who": "colette",
+            "text": "Come back. Not for a mark. Come back and do that again."
+          }
+        ]
+      },
+      "notes": {
+        "scene": "OARE_StandingEmbraceCute",
+        "fallback": "OStim2PStandingCloseFF",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She writes for a long time with her thighs still slick, then folds the page and tucks it into her bodice, between her breasts."
+          },
+          {
+            "who": "colette",
+            "text": "Nobody's held for me in two years. I'm keeping this one."
+          },
+          {
+            "who": "player",
+            "text": "*She'll stand up there lecturing tomorrow with that page against her skin. How am I supposed to take notes?*"
+          }
+        ]
+      },
+      "settle": {
+        "scene": "OARE_LapPillowHeadStroke",
+        "fallback": "OARE_SpooningIdle",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She sits up, pulls your head into her lap and strokes your hair until your breathing slows."
+          },
+          {
+            "who": "colette",
+            "text": "Shh. You asked for help and you took it. That's what my school is for."
+          },
+          {
+            "who": "player",
+            "text": "*I don't feel like I passed. I feel looked after. I'm not sure which is worse.*"
+          },
+          {
+            "who": "narrator",
+            "text": "When you can sit up she helps you dress, misses an eyelet and sends you out with salve for a hip that doesn't need it."
+          }
+        ]
+      },
+      "broke": {
+        "noBack": true,
+        "sets": {
+          "osvg.col.grade.restoration": 0,
+          "osvg.me.hold": "-1",
+          "osvg.col.retake.pending": 1,
+          "osvg.col.retake.dawns": 0,
+          "osvg.col.retake.colette": 1
+        },
+        "climax": {
+          "player": "allow"
+        },
+        "next": "broke-face",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come too early. It rips through you, clenching and gushing against her, and Colette goes very still while you twitch."
+          },
+          {
+            "who": "colette",
+            "text": "Oh. Oh, sweetheart. No. That's all right. That's perfectly all right.",
+            "emotion": "sad"
+          },
+          {
+            "who": "player",
+            "text": "*Her quill's still in her hand. She hasn't written it down yet. I watch her decide to.*"
+          }
+        ]
+      },
+      "broke-face": {
+        "scene": "AnubsLesbian-4",
+        "fallback": "OStim2PKneelingLyingFF",
+        "climax": {
+          "colette": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She climbs up your body and lowers her dripping cunt onto your mouth, your own slick still on her thighs."
+          },
+          {
+            "who": "colette",
+            "text": "Tongue out. Flat. No, flatter. You came on my test, you can tidy my... oh. Oh, there. Stay exactly there, that's the... don't you dare move...",
+            "emotion": "aroused"
+          }
+        ],
+        "next": "broke-face-c"
+      },
+      "broke-face-c": {
+        "climax": {
+          "colette": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She comes grinding down on your face, thighs clamped over your ears, her cunt pulsing on your tongue in slow, heavy squeezes."
+          },
+          {
+            "who": "narrator",
+            "text": "She keeps riding it out in little twitches, one hand flat on your chest as if she's taking your pulse."
+          },
+          {
+            "who": "player",
+            "text": "*I failed and she's using my tongue like a towel. I'm throbbing again. I hate that I'm throbbing again.*"
+          }
+        ],
+        "next": "broke-penalty"
+      },
+      "broke-penalty": {
+        "scene": "MNBVKneelingLyingKissFingering2",
+        "fallback": "OStim2PKneelingLyingFF",
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She kneels over you, kisses your neck and rubs your spent, oversensitive clit, fast, while you buck and gasp under her."
+          },
+          {
+            "who": "colette",
+            "text": "Too sensitive? Good. Patients should feel their treatment. Again. Come again for me."
+          },
+          {
+            "who": "player",
+            "text": "Colette... it's too much... gods, don't stop."
+          },
+          {
+            "who": "player",
+            "text": "*It burns. It's too much. She just keeps rubbing and humming, kind as a nurse.*"
+          }
+        ],
+        "next": "broke-penalty-c"
+      },
+      "broke-penalty-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The second one is wrung out of you, sharp and painful, your hips jerking off the mat. Only then does she take her hand away and wipe it on your thigh."
+          },
+          {
+            "who": "colette",
+            "text": "There. Treatment complete. You may thank your healer."
+          }
+        ],
+        "next": "broke-end"
+      },
+      "broke-end": {
+        "scene": "OStim2PStandingCloseFF",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "colette",
+            "text": "There. You were so good at keeping still, afterwards. I'll write \"diligent\". Everyone gets diligent."
+          },
+          {
+            "who": "colette",
+            "text": "Faralda runs the makeup exams. I'll send her your name. She does love a project."
+          },
+          {
+            "who": "player",
+            "text": "*She smiles at me like I'm a sick puppy. I'd rather she'd slapped me.*"
+          }
+        ]
+      }
+    }
+  }
+}

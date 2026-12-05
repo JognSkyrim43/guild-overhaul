@@ -1,0 +1,942 @@
+{
+  "osvg-col-after-class": {
+    "title": "Office Hours",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "colette": {
+        "id": "Skyrim.esm|01C19A"
+      }
+    },
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "player",
+        "colette"
+      ]
+    },
+    "requires": {
+      "where": {
+        "places": [
+          "Skyrim.esm|01EB74"
+        ],
+        "indoors": true
+      }
+    },
+    "start": "sit",
+    "beats": {
+      "sit": {
+        "scene": "OARE_Sitting",
+        "fallback": "OStim2PStandingApartMF",
+        "next": "margin",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "There's one chair in Colette's room, and it's buried under journals. She sits on the rug by the brazier instead and pats the rug across from her."
+          },
+          {
+            "who": "colette",
+            "text": "People come here to laugh. They ask where I keep the leeches. I have never once prescribed a leech."
+          },
+          {
+            "who": "player",
+            "text": "I came to sit with you, Colette."
+          },
+          {
+            "who": "colette",
+            "text": "Oh. Well. Put the journals on the floor. I'll look for them tomorrow. Or never."
+          }
+        ]
+      },
+      "margin": {
+        "scene": "OARE_SittingMaleApproach",
+        "fallback": "OStim2PStandingApartMF",
+        "prompt": "The coffin",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She hands you a student's essay. Someone has drawn a little coffin beside her correction."
+          },
+          {
+            "who": "player",
+            "text": "They read far enough to draw it in the right margin."
+          },
+          {
+            "who": "colette",
+            "text": "A remarkable afternoon for literacy. Do you want to see what I wrote back?",
+            "emotion": "happy"
+          },
+          {
+            "who": "player",
+            "text": "*Her knee is against my hand. She hasn't noticed. Or she has, and she's pretending very badly.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Read her reply aloud",
+            "next": "read",
+            "sets": {
+              "osvg.col.colette.note": 1
+            }
+          },
+          {
+            "text": "Tell her it was earned",
+            "next": "tease",
+            "sets": {
+              "osvg.col.colette.note": 2
+            }
+          }
+        ]
+      },
+      "read": {
+        "scene": "OARE_SittingFemaleApproach",
+        "fallback": "OStim2PStandingApartMF",
+        "next": "lap",
+        "say": [
+          {
+            "who": "player",
+            "text": "\"Dear artist. The patient you have drawn would have lived with a basic Healing spell, covered on page four. See me.\""
+          },
+          {
+            "who": "colette",
+            "text": "You did the voice. Nobody does the voice. I do it in my head and I always thought it was only me.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "She crawls over to read it again across your knees, mouthing the words, pleased, her hair brushing your thigh."
+          }
+        ]
+      },
+      "tease": {
+        "scene": "OARE_SittingFemaleApproach",
+        "fallback": "OStim2PStandingApartMF",
+        "next": "lap",
+        "say": [
+          {
+            "who": "player",
+            "text": "Honestly? Your Tuesday lecture on poultices is a bit of a coffin."
+          },
+          {
+            "who": "narrator",
+            "text": "Colette stares, then laughs so hard she topples forward onto your knees and shoves you in the chest, not gently."
+          },
+          {
+            "who": "colette",
+            "text": "You're awful. Nobody's rude to my face. They save it for the margins. That's lovely, actually. Do it again some time.",
+            "emotion": "happy"
+          },
+          {
+            "who": "player",
+            "text": "*She's still got both hands on me. I don't think she knows how to take them back.*"
+          }
+        ]
+      },
+      "lap": {
+        "scene": "OARE_LapPillow",
+        "fallback": "OStim2PStandingApartMF",
+        "next": "stroke",
+        "say": [
+          {
+            "who": "colette",
+            "text": "You look like a third-year the night before finals. Lie down. Here. My lap's the only clean surface in the room."
+          },
+          {
+            "who": "narrator",
+            "text": "Her thighs are warm through the robe. She smells of lavender and lamp oil, and her stomach makes a small, embarrassed noise against your ear."
+          },
+          {
+            "who": "player",
+            "text": "*I can feel her pulse through the cloth. It's going faster than mine.*"
+          }
+        ]
+      },
+      "stroke": {
+        "scene": "OARE_LapPillowHeadStroke",
+        "fallback": "OStim2PStandingApartMF",
+        "prompt": "What do you do?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Her fingers start in your hair as if they've been waiting there all along."
+          },
+          {
+            "who": "colette",
+            "text": "You're the first in years who just... sat."
+          },
+          {
+            "who": "colette",
+            "text": "Sorry. I'm talking. I always talk. You could stop me.",
+            "emotion": "shy"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Tell her you came for her",
+            "next": "came-for-her",
+            "sets": {
+              "osvg.col.colette.told": 1
+            }
+          },
+          {
+            "text": "Pull her down beside you",
+            "next": "beside"
+          }
+        ]
+      },
+      "came-for-her": {
+        "scene": "OARE_SpooningIdle",
+        "fallback": "OStim2PStandingApartMF",
+        "next": "chair",
+        "say": [
+          {
+            "who": "player",
+            "text": "I didn't come for the lessons. I came for you. I like the way you talk when you forget to be careful."
+          },
+          {
+            "who": "narrator",
+            "text": "Her fingers stop. Then she slides down onto the rug, lies along your back and puts her arm around you as though she's checking you're real."
+          },
+          {
+            "who": "colette",
+            "text": "Oh. That's... I'm going to write that down later. Not your name. Just the sentence.",
+            "emotion": "shy"
+          }
+        ]
+      },
+      "beside": {
+        "scene": "OARE_SpooningCuddling1",
+        "fallback": "OStim2PStandingApartMF",
+        "next": "chair",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You take her wrist and pull. She comes down onto the rug with a squeak and lands against your shoulder, her arm thrown over you."
+          },
+          {
+            "who": "colette",
+            "text": "That was very... no. Stay. Don't move."
+          },
+          {
+            "who": "player",
+            "text": "*She fits. That's the stupid thing. She fits exactly.*"
+          }
+        ]
+      },
+      "chair": {
+        "scene": "OARE_SpooningKiss",
+        "fallback": "OStim2PStandingApartMF",
+        "prompt": "She's still close.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The candle burns low. She kisses you once, quick and clumsy, then pulls back as if she's made a spelling mistake."
+          },
+          {
+            "who": "colette",
+            "text": "I'll clear the chair tomorrow. You can leave it over here. Nobody's ever in it. It might as well be yours."
+          },
+          {
+            "who": "player",
+            "text": "*Her mouth tastes of honey and nerves. She's looking at me like she's waiting for a mark.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Stay a while longer",
+            "next": "stay"
+          },
+          {
+            "text": "Say goodnight",
+            "next": "goodnight"
+          }
+        ]
+      },
+      "goodnight": {
+        "scene": "OARE_Standing",
+        "fallback": "OStim2PStandingApartMF",
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You get up and help her to her feet. She keeps your hand a moment too long, then remembers she's a lecturer and lets go."
+          },
+          {
+            "who": "colette",
+            "text": "Goodnight. If anyone asks, we spent the evening correcting an essay together. Which we did. A little.",
+            "requires": {
+              "flags": {
+                "osvg.col.colette.note": "==1"
+              }
+            }
+          },
+          {
+            "who": "colette",
+            "text": "Goodnight. Tuesday, poultices, second bench. Sit where I can see you, and if it's a coffin, tell me to my face. I'll be listening for it.",
+            "requires": {
+              "flags": {
+                "osvg.col.colette.note": "==2"
+              }
+            }
+          },
+          {
+            "who": "player",
+            "text": "*I can still feel where her fingers were in my hair all the way down the stairs.*"
+          }
+        ]
+      },
+      "stay": {
+        "scene": "OARE_SittingFemaleApproachKiss",
+        "fallback": "OStim2PStandingApartMF",
+        "excitement": {
+          "player": 30,
+          "colette": 30
+        },
+        "next": "breast",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You sit up and pull her into your lap. She climbs on, knees either side of your hips, and kisses you properly this time, wet and greedy, grinding down on the hard line of your cock."
+          },
+          {
+            "who": "colette",
+            "text": "Oh. Oh, that's you. Under there. That's... a very considerable... I'm going to stop describing things.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "Don't. Tell me what you want."
+          },
+          {
+            "who": "colette",
+            "text": "Your mouth. On me. I've thought about it in lectures. That's dreadful. Do it anyway."
+          }
+        ]
+      },
+      "breast": {
+        "scene": "OARE_SittingBreastSucking",
+        "fallback": "OStim2PStandingApartMF",
+        "undress": {
+          "colette": [
+            "top"
+          ]
+        },
+        "excitement": {
+          "colette": 55
+        },
+        "next": "lick",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She tugs her robe open herself. Her tits are small and pale and flushed pink across the top, nipples already stiff. You kneel up and suck one into your mouth."
+          },
+          {
+            "who": "colette",
+            "text": "Yes. Harder. Use your teeth a little, I can heal anything you... oh gods, that's going straight down to my cunt."
+          },
+          {
+            "who": "player",
+            "text": "You've thought about this in lectures? Which lecture? I want to picture you sitting there wet."
+          },
+          {
+            "who": "player",
+            "text": "*She's holding my head against her like she's afraid I'll stop. I can smell how wet she is from here.*"
+          }
+        ]
+      },
+      "lick": {
+        "scene": "OARE_SittingCunnilingusLegsLocked",
+        "fallback": "OStim2PStandingApartMF",
+        "undress": {
+          "colette": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "colette": 75
+        },
+        "climax": {
+          "colette": "hold"
+        },
+        "next": "lotus",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She leans back on her hands and spreads her knees. You lie down between them and lick her from her hole to her clit, slow, and she makes a noise like a dropped tray."
+          },
+          {
+            "who": "colette",
+            "text": "That's... the flat of the tongue, yes, the clinical term is... don't stop, I'll remember it, don't stop...",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "I'm not stopping till you're dripping down my chin. Then I'm fucking you."
+          },
+          {
+            "who": "narrator",
+            "text": "You suck her clit between your lips and push your tongue into her, and her heels drum on your back."
+          },
+          {
+            "who": "player",
+            "text": "*She tastes of lavender soap and herself. Her thighs keep closing on my ears and she keeps apologising and doing it again.*"
+          }
+        ]
+      },
+      "lotus": {
+        "scene": "OARE_SittingSexEmbrace",
+        "fallback": "OStim2PStandingApartMF",
+        "undress": {
+          "player": [
+            "bottom"
+          ]
+        },
+        "climax": {
+          "colette": "hold",
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She shoves your trousers down and sinks onto your cock in one long, shaking slide, her legs locking around your back. She's soaked. She's tight. She's babbling."
+          },
+          {
+            "who": "colette",
+            "text": "You're so deep. You're... I had a word. I've lost the word. Keep going till I find it.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "Look at me. I want to watch you come on my cock."
+          }
+        ],
+        "next": "lotus-c"
+      },
+      "lotus-c": {
+        "climax": {
+          "colette": "now",
+          "player": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She comes with her forehead against yours. You feel her clench hard around you, and again, as she tries to get your name out."
+          },
+          {
+            "who": "colette",
+            "text": "There. That was the word."
+          }
+        ],
+        "next": "lotus-c2"
+      },
+      "lotus-c2": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The squeeze of her drags you over after her. You come deep inside her, both hands full of her ass, and she rocks on you through every throb until you're spent."
+          },
+          {
+            "who": "player",
+            "text": "*I'm still inside her, still twitching, and she won't let me go.*"
+          }
+        ],
+        "next": "late"
+      },
+      "late": {
+        "scene": "OARE_SpooningCuddleKiss",
+        "fallback": "OStim2PStandingApartMF",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Afterwards you lie on the rug facing each other, her leg still hooked over your hip, cum sticky between her thighs. She keeps kissing you in small, surprised bursts."
+          },
+          {
+            "who": "colette",
+            "text": "I didn't take a single note. Not one. That's never happened.",
+            "emotion": "shy"
+          },
+          {
+            "who": "player",
+            "text": "Good."
+          },
+          {
+            "who": "player",
+            "text": "*I'm going to sit in that chair every day this week and think about her rug.*"
+          },
+          {
+            "who": "colette",
+            "text": "The chair's yours. Obviously. Possibly the rug as well."
+          }
+        ]
+      }
+    }
+  },
+  "osvg-col-after-class-ff": {
+    "versionOf": "osvg-col-after-class",
+    "pairing": "FF",
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "player",
+        "colette"
+      ]
+    },
+    "start": "sit",
+    "beats": {
+      "sit": {
+        "scene": "OARE_Sitting",
+        "fallback": "OStim2PSittingFF",
+        "next": "margin",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "There's one chair in Colette's room, and it's buried under journals. She sits on the rug by the brazier instead and pats the rug across from her."
+          },
+          {
+            "who": "colette",
+            "text": "People come here to laugh. They ask where I keep the leeches. I have never once prescribed a leech."
+          },
+          {
+            "who": "player",
+            "text": "I came to sit with you, Colette."
+          },
+          {
+            "who": "colette",
+            "text": "Oh. Well. Put the journals on the floor. I'll look for them tomorrow. Or never."
+          }
+        ]
+      },
+      "margin": {
+        "scene": "OARE_SittingMaleApproach",
+        "fallback": "OStim2PSittingFF",
+        "prompt": "The coffin",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She hands you a student's essay. Someone has drawn a little coffin beside her correction."
+          },
+          {
+            "who": "player",
+            "text": "They read far enough to draw it in the right margin."
+          },
+          {
+            "who": "colette",
+            "text": "A remarkable afternoon for literacy. Do you want to see what I wrote back?",
+            "emotion": "happy"
+          },
+          {
+            "who": "player",
+            "text": "*Her knee is against my hand. She hasn't noticed. Or she has, and she's pretending very badly.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Read her reply aloud",
+            "next": "read",
+            "sets": {
+              "osvg.col.colette.note": 1
+            }
+          },
+          {
+            "text": "Tell her it was earned",
+            "next": "tease",
+            "sets": {
+              "osvg.col.colette.note": 2
+            }
+          }
+        ]
+      },
+      "read": {
+        "scene": "OARE_SittingFemaleApproach",
+        "fallback": "OStim2PSittingFF",
+        "next": "lap",
+        "say": [
+          {
+            "who": "player",
+            "text": "\"Dear artist. The patient you have drawn would have lived with a basic Healing spell, covered on page four. See me.\""
+          },
+          {
+            "who": "colette",
+            "text": "You did the voice. Nobody does the voice. I do it in my head and I always thought it was only me.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "She crawls over to read it again across your knees, mouthing the words, pleased, her hair brushing your thigh."
+          }
+        ]
+      },
+      "tease": {
+        "scene": "OARE_SittingFemaleApproach",
+        "fallback": "OStim2PSittingFF",
+        "next": "lap",
+        "say": [
+          {
+            "who": "player",
+            "text": "Honestly? Your Tuesday lecture on poultices is a bit of a coffin."
+          },
+          {
+            "who": "narrator",
+            "text": "Colette stares, then laughs so hard she topples forward onto your knees and shoves you in the chest, not gently."
+          },
+          {
+            "who": "colette",
+            "text": "You're awful. Nobody's rude to my face. They save it for the margins. That's lovely, actually. Do it again some time.",
+            "emotion": "happy"
+          },
+          {
+            "who": "player",
+            "text": "*She's still got both hands on me. I don't think she knows how to take them back.*"
+          }
+        ]
+      },
+      "lap": {
+        "scene": "OARE_LapPillow",
+        "fallback": "OStim2PSittingFF",
+        "next": "stroke",
+        "say": [
+          {
+            "who": "colette",
+            "text": "You look like a third-year the night before finals. Lie down. Here. My lap's the only clean surface in the room."
+          },
+          {
+            "who": "narrator",
+            "text": "Her thighs are warm through the robe. She smells of lavender and lamp oil, and her stomach makes a small, embarrassed noise against your ear."
+          },
+          {
+            "who": "player",
+            "text": "*I can feel her pulse through the cloth. It's going faster than mine.*"
+          }
+        ]
+      },
+      "stroke": {
+        "scene": "OARE_LapPillowHeadStroke",
+        "fallback": "OStim2PSittingFF",
+        "prompt": "What do you do?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Her fingers start in your hair as if they've been waiting there all along."
+          },
+          {
+            "who": "colette",
+            "text": "You're the first in years who just... sat."
+          },
+          {
+            "who": "colette",
+            "text": "Sorry. I'm talking. I always talk. You could stop me.",
+            "emotion": "shy"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Tell her you came for her",
+            "next": "came-for-her",
+            "sets": {
+              "osvg.col.colette.told": 1
+            }
+          },
+          {
+            "text": "Pull her down beside you",
+            "next": "beside"
+          }
+        ]
+      },
+      "came-for-her": {
+        "scene": "OARE_SpooningIdle",
+        "fallback": "OStim2PSittingFF",
+        "next": "chair",
+        "say": [
+          {
+            "who": "player",
+            "text": "I didn't come for the lessons. I came for you. I like the way you talk when you forget to be careful."
+          },
+          {
+            "who": "narrator",
+            "text": "Her fingers stop. Then she slides down onto the rug, lies along your back and puts her arm around you as though she's checking you're real."
+          },
+          {
+            "who": "colette",
+            "text": "Oh. That's... I'm going to write that down later. Not your name. Just the sentence.",
+            "emotion": "shy"
+          }
+        ]
+      },
+      "beside": {
+        "scene": "OARE_SpooningCuddling1",
+        "fallback": "OStim2PSittingFF",
+        "next": "chair",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You take her wrist and pull. She comes down onto the rug with a squeak and lands against your shoulder, her arm thrown over you."
+          },
+          {
+            "who": "colette",
+            "text": "That was very... no. Stay. Don't move."
+          },
+          {
+            "who": "player",
+            "text": "*She fits. That's the stupid thing. She fits exactly.*"
+          }
+        ]
+      },
+      "chair": {
+        "scene": "OARE_SpooningKiss",
+        "fallback": "OStim2PSittingFF",
+        "prompt": "She's still close.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The candle burns low. She kisses you once, quick and clumsy, then pulls back as if she's made a spelling mistake."
+          },
+          {
+            "who": "colette",
+            "text": "I'll clear the chair tomorrow. You can leave it over here. Nobody's ever in it. It might as well be yours."
+          },
+          {
+            "who": "player",
+            "text": "*Her mouth tastes of honey and nerves. She's looking at me like she's waiting for a mark.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Stay a while longer",
+            "next": "stay"
+          },
+          {
+            "text": "Say goodnight",
+            "next": "goodnight"
+          }
+        ]
+      },
+      "goodnight": {
+        "scene": "OARE_Standing",
+        "fallback": "OStim2PStandingCloseFF",
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You get up and help her to her feet. She keeps your hand a moment too long, then remembers she's a lecturer and lets go."
+          },
+          {
+            "who": "colette",
+            "text": "Goodnight. If anyone asks, we spent the evening correcting an essay together. Which we did. A little.",
+            "requires": {
+              "flags": {
+                "osvg.col.colette.note": "==1"
+              }
+            }
+          },
+          {
+            "who": "colette",
+            "text": "Goodnight. Tuesday, poultices, second bench. Sit where I can see you, and if it's a coffin, tell me to my face. I'll be listening for it.",
+            "requires": {
+              "flags": {
+                "osvg.col.colette.note": "==2"
+              }
+            }
+          },
+          {
+            "who": "player",
+            "text": "*I can still feel where her fingers were in my hair all the way down the stairs.*"
+          }
+        ]
+      },
+      "stay": {
+        "scene": "OARE_SittingFemaleApproachKiss",
+        "fallback": "OStim2PSittingFF",
+        "excitement": {
+          "player": 30,
+          "colette": 30
+        },
+        "next": "breast",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You sit up and pull her into your lap. She climbs on, knees either side of your hips, and kisses you properly this time, wet and greedy, grinding her mound down against your thigh."
+          },
+          {
+            "who": "colette",
+            "text": "Oh. Two layers of wool and I can still feel how hot you are. Imagine if I... I could just take this off.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "Tell me what you want first."
+          },
+          {
+            "who": "colette",
+            "text": "Your mouth. On me. I've thought about it in lectures. That's dreadful. Do it anyway."
+          }
+        ]
+      },
+      "breast": {
+        "scene": "OARE_SittingBreastSucking",
+        "fallback": "OStim2PSittingFF",
+        "undress": {
+          "colette": [
+            "top"
+          ]
+        },
+        "excitement": {
+          "colette": 55
+        },
+        "next": "lick",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She tugs her robe open herself. Her tits are small and pale and flushed pink across the top, nipples already stiff. You kneel up and suck one into your mouth."
+          },
+          {
+            "who": "colette",
+            "text": "Yes. Harder. Use your teeth a little, I can heal anything you... oh gods, that's going straight down to my cunt."
+          },
+          {
+            "who": "player",
+            "text": "You've thought about this in lectures? Which lecture? I want to picture you sitting there wet."
+          },
+          {
+            "who": "player",
+            "text": "*She's holding my head against her like she's afraid I'll stop. I can smell how wet she is from here.*"
+          }
+        ]
+      },
+      "lick": {
+        "scene": "OARE_SittingCunnilingusLegsLocked",
+        "fallback": "OStim2PSittingFF",
+        "undress": {
+          "colette": [
+            "bottom"
+          ]
+        },
+        "climax": {
+          "colette": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She leans back on her hands and spreads her knees. Her cunt is swollen and shining. You lie down between her thighs and lick her from her hole to her clit in one slow stroke."
+          },
+          {
+            "who": "colette",
+            "text": "You're... the tongue, the flat of it, yes, the clinical term is... I don't care what the clinical term is. Don't stop.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "player",
+            "text": "I'm not stopping till you're dripping down my chin."
+          }
+        ],
+        "next": "lick-c"
+      },
+      "lick-c": {
+        "climax": {
+          "colette": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Her thighs lock around your head. She comes grinding on your mouth, hips jerking, her slick running down your chin while she gasps half-words at the ceiling."
+          },
+          {
+            "who": "player",
+            "text": "*She's still pulsing against my tongue. I could stay here all night.*"
+          }
+        ],
+        "next": "her-hand"
+      },
+      "her-hand": {
+        "scene": "BillyyLfing5-1",
+        "fallback": "OStim2PSittingFF",
+        "undress": {
+          "player": [
+            "bottom"
+          ]
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "colette",
+            "text": "Up. Sit. My turn. I'm a healer, I know exactly where everything is."
+          },
+          {
+            "who": "player",
+            "text": "Right there. Rub my clit. I want to come on your hand, Colette."
+          },
+          {
+            "who": "narrator",
+            "text": "She kneels between your legs and rubs your clit in quick, precise circles, watching your face like an examination she's determined to pass."
+          },
+          {
+            "who": "colette",
+            "text": "There. And there. You're dripping on my rug. Good. Come for me. Come on my hand."
+          }
+        ],
+        "next": "her-hand-c"
+      },
+      "her-hand-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come hard, bucking against her fingers, and she keeps rubbing through the aftershocks, delighted, murmuring \"good, good, good\" until you push her hand away."
+          },
+          {
+            "who": "colette",
+            "text": "There. Textbook. I'm writing that one down."
+          }
+        ],
+        "next": "late"
+      },
+      "late": {
+        "scene": "OARE_SpooningCuddleKiss",
+        "fallback": "OStim2PSittingFF",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Afterwards you lie on the rug facing each other, her leg hooked over your hip, both of you sticky and smelling of each other. She keeps kissing you in small, surprised bursts."
+          },
+          {
+            "who": "colette",
+            "text": "I didn't take a single note. Not one. That's never happened.",
+            "emotion": "shy"
+          },
+          {
+            "who": "player",
+            "text": "Good."
+          },
+          {
+            "who": "player",
+            "text": "*I'm going to sit in that chair every day this week and think about her rug.*"
+          },
+          {
+            "who": "colette",
+            "text": "The chair's yours. Obviously. Possibly the rug as well."
+          }
+        ]
+      }
+    }
+  }
+}

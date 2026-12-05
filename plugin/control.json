@@ -1,0 +1,816 @@
+[
+ {
+  "record_type": "Quest",
+  "editorid": "GO_Control",
+  "ops": [
+   {
+    "field_path": "Flags",
+    "value": "StartGameEnabled"
+   },
+   {
+    "field_path": "Flags",
+    "op": "Add",
+    "value": "AllowRepeatedStages"
+   },
+   {
+    "field_path": "Priority",
+    "value": "50"
+   },
+   {
+    "field_path": "Type",
+    "value": "None"
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "0",
+      "Flags": "StartUpStage"
+     }
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "100"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "110"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "120"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "130"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "140"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "200"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "210"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "300"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "310"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "320"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "330"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "340"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "350"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "360"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "400"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "500"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "510"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "600"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "610"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "Stages",
+    "op": "Add",
+    "compose": {
+     "type": "QuestStage",
+     "fields": {
+      "Index": "900"
+     },
+     "sets": [
+      {
+       "path": "LogEntries",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestLogEntry",
+        "fields": {
+         "Flags": "0"
+        }
+       }
+      }
+     ]
+    }
+   },
+   {
+    "field_path": "VirtualMachineAdapter",
+    "compose": {
+     "type": "QuestAdapter",
+     "fields": {
+      "Version": "5",
+      "ObjectFormat": "2",
+      "ExtraBindDataVersion": "2",
+      "FileName": "GO_ControlScript"
+     },
+     "sets": [
+      {
+       "path": "Scripts",
+       "verb": "Add",
+       "compose": {
+        "type": "ScriptEntry",
+        "fields": {
+         "Name": "GO_ControlScript",
+         "Flags": "Local"
+        },
+        "sets": [
+         {
+          "path": "Properties",
+          "verb": "Add",
+          "compose": {
+           "type": "ScriptObjectProperty",
+           "fields": {
+            "Name": "Helper",
+            "Object": "000828:GuildOverhaul.esp",
+            "Alias": "-1",
+            "Flags": "Edited"
+           }
+          }
+         }
+        ]
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "100",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_100"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "110",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_110"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "120",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_120"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "130",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_130"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "140",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_140"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "200",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_200"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "210",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_210"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "300",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_300"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "310",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_310"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "320",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_320"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "330",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_330"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "340",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_340"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "350",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_350"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "360",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_360"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "400",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_400"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "500",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_500"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "510",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_510"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "600",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_600"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "610",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_610"
+        }
+       }
+      },
+      {
+       "path": "Fragments",
+       "verb": "Add",
+       "compose": {
+        "type": "QuestScriptFragment",
+        "fields": {
+         "Stage": "900",
+         "StageIndex": "0",
+         "Unknown": "0",
+         "Unknown2": "1",
+         "ScriptName": "GO_ControlScript",
+         "FragmentName": "Fragment_900"
+        }
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+]

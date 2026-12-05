@@ -1,0 +1,1625 @@
+{
+ "osvg-cmp-dice": {
+  "title": "Torvar's Dice",
+  "pairing": "MFF",
+  "trigger": "quest",
+  "cast": {
+   "ria": {
+    "id": "Skyrim.esm|01A6D7"
+   },
+   "njada": {
+    "id": "Skyrim.esm|01A6D9"
+   }
+  },
+  "setup": {
+   "furniture": false,
+   "auto": false,
+   "positions": [
+    "player",
+    "ria",
+    "njada"
+   ],
+   "dominant": [
+    "player"
+   ]
+  },
+  "requires": {
+   "nearby": {
+    "ria": 2000
+   },
+   "hour": [
+    20,
+    6
+   ],
+   "where": {
+    "places": [
+     "Skyrim.esm|01F877"
+    ]
+   }
+  },
+  "start": "table",
+  "sets": {
+   "osvg.cmp.dice.ready": 0,
+   "osvg.cmp.torvar.debt": 2
+  },
+  "beats": {
+   "table": {
+    "scene": "tt_ffm_regular",
+    "fallback": "OStim3PStandingMFF",
+    "sets": {
+     "osvg.cmp.dice.coda": 0
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "In the mead hall, by the last lamp on the long table, the dice have been rattling for an hour. Torvar is winning. Torvar is never winning."
+     },
+     {
+      "who": "narrator",
+      "text": "Tilma has banked the fire and gone down to bed. The hall's empty but for the four of you and the smell of spilled mead."
+     },
+     {
+      "who": "narrator",
+      "text": "Torvar throws: two sixes. \"Ha!\" Throws again: two sixes. \"The gods love a Nord!\" Ria groans and pushes her last coins across. Njada doesn't move. She's watching his hand."
+     },
+     {
+      "who": "ria",
+      "text": "That's everything. I bet my boots last round. Do I give you my boots, Torvar?"
+     },
+     {
+      "who": "njada",
+      "text": "The stake was the night, puppy. Loser serves the winner till dawn. You said it with your own mouth."
+     },
+     {
+      "who": "player",
+      "text": "*The night. Both of them owe Torvar the night. And Torvar's dice land a little too sweetly.*"
+     }
+    ],
+    "next": "weight"
+   },
+   "weight": {
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Torvar scoops the dice for another throw. You catch his hand, take one of the dice and roll it under your thumb. Heavy on one face. You press it flat to the board, six up, and look at him."
+     },
+     {
+      "who": "narrator",
+      "text": "Torvar's face goes through four expressions in a heartbeat and settles on \"please\"."
+     },
+     {
+      "who": "player",
+      "text": "*Show the table and he's finished. Whisper, and he owes me something better than coin.*"
+     }
+    ],
+    "prompt": "The die is under your thumb.",
+    "choices": [
+     {
+      "text": "Show the table",
+      "next": "show",
+      "sets": {
+       "osvg.cmp.dice": 1,
+       "osvg.me.lead": "+1"
+      }
+     },
+     {
+      "text": "Whisper to Torvar",
+      "next": "whisper",
+      "sets": {
+       "osvg.cmp.dice": 2,
+       "osvg.me.lead": "+1"
+      }
+     }
+    ]
+   },
+   "show": {
+    "noBack": true,
+    "say": [
+     {
+      "who": "player",
+      "text": "Torvar's dice are loaded."
+     },
+     {
+      "who": "narrator",
+      "text": "Silence. Njada picks the die up, weighs it, and turns very slowly to Torvar. Ria's mouth falls open."
+     },
+     {
+      "who": "narrator",
+      "text": "Torvar, with enormous dignity: \"I confess. They're Ysgramor's own dice. An heirloom. I can't help what they roll.\" Njada throws the die at his head."
+     },
+     {
+      "who": "njada",
+      "text": "Pot goes to whoever caught the cheat. That's the rule. The night too. That's us. Both of us. Yours."
+     },
+     {
+      "who": "ria",
+      "text": "Oh. Oh, I... yes. Tell me what to do. I mean it. I'll do it right."
+     }
+    ],
+    "next": "bench"
+   },
+   "whisper": {
+    "noBack": true,
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You lean to Torvar's ear: \"Loaded. And I'm the only one who knows.\" He whispers back, sweating: \"Take the pot. Take the night. All of it, friend, and you never saw a thing.\""
+     },
+     {
+      "who": "narrator",
+      "text": "Torvar stands up loudly: \"I'm out! Lost my nerve! The whelp's won it all!\""
+     },
+     {
+      "who": "njada",
+      "text": "He's never once quit while he was winning. Whatever you did to him, fine. The night's yours. Both of us."
+     },
+     {
+      "who": "ria",
+      "text": "Tell me what to do. I'll do it right. I swear on my shield."
+     },
+     {
+      "who": "player",
+      "text": "*Njada's eyes keep going to Torvar, then to me. She knows there's a secret. She just can't smell it.*"
+     }
+    ],
+    "next": "bench"
+   },
+   "bench": {
+    "scene": "Billyy3pffmkdb-1",
+    "fallback": "OStim3PLyingMFF",
+    "undress": {
+     "player": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "player": 20
+    },
+    "climax": {
+     "player": "hold",
+     "ria": "hold",
+     "njada": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Torvar collects the mugs and makes himself scarce with a wink. The two of them follow you to the far bench past the last lamp, where the floor's covered in old furs.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.dice": 1
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Torvar doesn't go far. He sits down on the top step of the stairs to the quarters, in the dark, with a mug in both hands, pretending very hard not to listen. The secret's his. The show, he seems to think, is his too.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.dice": 2
+       }
+      }
+     },
+     {
+      "who": "player",
+      "text": "Ria. On your knees. Njada, next to her."
+     },
+     {
+      "who": "narrator",
+      "text": "Ria drops so fast her knees thump. Njada takes her time. Then two hands are on your cock at once, Ria's eager and clumsy, Njada's rough, and Ria leans over and kisses Njada on the mouth while they stroke you."
+     },
+     {
+      "who": "njada",
+      "text": "Don't kiss me, you puppy. Kiss his cock."
+     },
+     {
+      "who": "ria",
+      "text": "I was practising!"
+     },
+     {
+      "who": "player",
+      "text": "*Two Companions on their knees, pulling my cock between them and arguing technique. I won a better night than Torvar ever would have.*"
+     }
+    ],
+    "next": "ria-mouth"
+   },
+   "ria-mouth": {
+    "scene": "Billyy3pffmkdb-5",
+    "fallback": "OStim3PLyingMFF",
+    "excitement": {
+     "player": 40,
+     "ria": 30
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Ria. Your mouth. Show me what you practised."
+     },
+     {
+      "who": "narrator",
+      "text": "Ria takes your cock in her mouth like she's swearing an oath on it, eyes up, lips wet, sucking with her whole head. Njada squeezes your balls in her fist and watches."
+     },
+     {
+      "who": "ria",
+      "text": "Am I doing it right? Tell me. Tell me exactly."
+     },
+     {
+      "who": "player",
+      "text": "Deeper. Tongue on the underside. ...Yes. Good girl."
+     },
+     {
+      "who": "narrator",
+      "text": "Ria makes a noise round your cock at that, as if she's just been knighted."
+     }
+    ],
+    "next": "njada-steal"
+   },
+   "njada-steal": {
+    "scene": "Billyy3pffmkdb-6",
+    "fallback": "OStim3PLyingMFF",
+    "excitement": {
+     "player": 55,
+     "njada": 35
+    },
+    "say": [
+     {
+      "who": "njada",
+      "text": "My turn. She's had enough praise to last her a year."
+     },
+     {
+      "who": "narrator",
+      "text": "Njada shoves Ria's head aside and swallows you, sloppy and hard, while Ria licks your shaft from the side so their tongues meet on you."
+     },
+     {
+      "who": "njada",
+      "text": "You made a fool of Torvar in front of the whole table. Fine. Now watch me make a fool of her.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.dice": 1
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "She takes you to the root and holds there, eyes up, throat working, till Ria's mouth falls open at the sight. Then she comes off with a gasp and a rope of spit and doesn't wipe it.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.dice": 1
+       }
+      }
+     },
+     {
+      "who": "njada",
+      "text": "She sucks like she's apologising. I suck like I want something.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.dice": 2
+       }
+      }
+     },
+     {
+      "who": "player",
+      "text": "*Njada stealing the rhythm, Ria refusing to be left out. Their spit's running down my balls.*"
+     }
+    ],
+    "prompt": "Two mouths, one cock.",
+    "choices": [
+     {
+      "text": "Both together",
+      "next": "together",
+      "sets": {
+       "osvg.cmp.dice.how": 1
+      }
+     },
+     {
+      "text": "One at a time",
+      "next": "turns",
+      "sets": {
+       "osvg.cmp.dice.how": 2
+      }
+     }
+    ]
+   },
+   "together": {
+    "scene": "Billyy3pffmdogside-2",
+    "fallback": "OStim3PLyingMFF",
+    "undress": {
+     "ria": "all",
+     "njada": "all"
+    },
+    "excitement": {
+     "ria": 45,
+     "njada": 40,
+     "player": 60
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Both of you. Hands and knees, side by side on the furs."
+     },
+     {
+      "who": "narrator",
+      "text": "They crawl onto the furs shoulder to shoulder, arses up, Ria's cunt glistening pink, Njada's dark and swollen. You kneel behind Ria and push into her; she cries out and Njada snorts."
+     },
+     {
+      "who": "ria",
+      "text": "Oh... gods, it's so big... is this right? Am I tight enough for you?"
+     },
+     {
+      "who": "player",
+      "text": "Perfect. Squeeze me. Like that."
+     },
+     {
+      "who": "ria",
+      "text": "Fuck me harder than her. Make her watch."
+     },
+     {
+      "who": "narrator",
+      "text": "You hook an arm round Njada's waist and pull her against your side. She reaches under, wraps her fist round the root of your cock and strokes what isn't in Ria, slow, as if she's weighing coin."
+     }
+    ],
+    "next": "together2"
+   },
+   "together2": {
+    "scene": "Billyy3pffmdogside-4",
+    "fallback": "OStim3PLyingMFF",
+    "excitement": {
+     "njada": 75,
+     "ria": 70
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You pull out of Ria, slick, and shove into Njada beside her. She groans through her teeth. Ria watches with her mouth open, rubbing her own clit."
+     },
+     {
+      "who": "njada",
+      "text": "Finally. Harder. She had you sweet, I want you rough."
+     },
+     {
+      "who": "narrator",
+      "text": "You fuck Njada hard enough to rock her forward on the furs, then switch back to Ria for three slow strokes, then back, leaving them both dripping and jealous of each other."
+     },
+     {
+      "who": "ria",
+      "text": "Me again. Please. Tell me to beg and I'll beg."
+     },
+     {
+      "who": "narrator",
+      "text": "From the stairwell comes a small strangled noise, then the clink of a mug set down very carefully. Torvar.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.dice": 2
+       }
+      }
+     },
+     {
+      "who": "player",
+      "text": "*Both of them asking for it in turn. I could keep this going till the cocks crow.*"
+     }
+    ],
+    "next": "together3"
+   },
+   "together3": {
+    "scene": "Billyy3pffmdogside-5",
+    "fallback": "OStim3PLyingMFF",
+    "noBack": true,
+    "climax": {
+     "ria": "hold",
+     "njada": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You end it inside Ria with two fingers buried in Njada. They twist round and kiss across the gap, messy, moaning into each other's mouths."
+     },
+     {
+      "who": "player",
+      "text": "Ria first. Then you, Njada. Then me."
+     }
+    ],
+    "next": "together3-c"
+   },
+   "together3-c": {
+    "noBack": true,
+    "climax": {
+     "ria": "now",
+     "njada": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Ria goes first with a wail, her cunt fluttering round your cock, clutching at Njada's shoulder."
+     },
+     {
+      "who": "ria",
+      "text": "Oh gods, oh gods, it's so much, don't stop..."
+     }
+    ],
+    "next": "together3-c2"
+   },
+   "together3-c2": {
+    "noBack": true,
+    "climax": {
+     "ria": "hold",
+     "njada": "now",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Then Njada, grinding on your fingers and swearing into Ria's mouth, clamping down to the knuckle."
+     },
+     {
+      "who": "njada",
+      "text": "Don't you stop. Don't you dare... fuck."
+     }
+    ],
+    "next": "together3-c3"
+   },
+   "together3-c3": {
+    "noBack": true,
+    "climax": {
+     "ria": "hold",
+     "njada": "hold",
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You pull out and come over both their arses in thick ropes, painting them together."
+     },
+     {
+      "who": "njada",
+      "text": "On me too. Fair. Torvar never shared anything."
+     },
+     {
+      "who": "ria",
+      "text": "...Was I good? Was I good at it?"
+     }
+    ],
+    "next": "debt"
+   },
+   "turns": {
+    "scene": "Billyy3pffmmisf-2",
+    "fallback": "OStim3PLyingMFF",
+    "undress": {
+     "ria": "all",
+     "njada": "all"
+    },
+    "excitement": {
+     "ria": 45,
+     "player": 60
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "One at a time. Ria first. On your back."
+     },
+     {
+      "who": "narrator",
+      "text": "Ria lies back on the furs with her legs wide and Njada holds one of her knees open for you like she's showing off a prize. You sink into Ria's cunt slowly, and she stares at you as if you've just made her a shield-sister."
+     },
+     {
+      "who": "ria",
+      "text": "Tell me what to do with my hands. My hips. Anything."
+     },
+     {
+      "who": "player",
+      "text": "Squeeze. Again. ...Gods, Ria."
+     },
+     {
+      "who": "njada",
+      "text": "She's soaking. Look at her. Stupid with it."
+     }
+    ],
+    "next": "turns2"
+   },
+   "turns2": {
+    "scene": "Billyy3pffmmisf-3",
+    "fallback": "OStim3PLyingMFF",
+    "climax": {
+     "ria": "hold"
+    },
+    "excitement": {
+     "njada": 65
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Njada loses patience, swings a leg over Ria's face and sits. Ria licks her obediently while you fuck her, your hands pinning her arms to the furs, and Njada grins at you over Ria's heaving body."
+     },
+     {
+      "who": "njada",
+      "text": "Your puppy's got a good tongue. Hurry up with her. I want mine."
+     },
+     {
+      "who": "player",
+      "text": "You'll wait your turn."
+     }
+    ],
+    "next": "turns2-c"
+   },
+   "turns2-c": {
+    "noBack": true,
+    "climax": {
+     "ria": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Ria comes first, a muffled wail into Njada's cunt, clenching round your cock in hard little spasms."
+     },
+     {
+      "who": "narrator",
+      "text": "Ria's pinned arms strain under your hands, and Njada rides her twitching mouth, grinning down at you."
+     },
+     {
+      "who": "narrator",
+      "text": "From the dark at the head of the stairs: a mug knocked over, a muffled curse. Njada laughs down at Ria's face.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.dice": 2
+       }
+      }
+     },
+     {
+      "who": "njada",
+      "text": "...Bastard. Now."
+     }
+    ],
+    "next": "turns3"
+   },
+   "turns3": {
+    "scene": "Billyy3pffmdogmiss-2",
+    "fallback": "OStim3PLyingMFF",
+    "noBack": true,
+    "climax": {
+     "njada": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You pull out of Ria and take Njada instead. She's on all fours over Ria, and you drive into her from behind, one hand gripping her arm, the other wound in her hair, pulling her head back, while Ria kisses her breasts underneath."
+     },
+     {
+      "who": "njada",
+      "text": "Fuck me hard. Like you hate me. Ah... yes..."
+     }
+    ],
+    "next": "turns3-c"
+   },
+   "turns3-c": {
+    "noBack": true,
+    "climax": {
+     "njada": "now",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Njada comes with her head yanked back, swearing at the rafters, cunt clamping on you."
+     },
+     {
+      "who": "njada",
+      "text": "Fuck... yes... don't you let go of my hair."
+     },
+     {
+      "who": "narrator",
+      "text": "You hold her there by the hair, three more hard strokes, until her knees give and she sags onto Ria."
+     }
+    ],
+    "next": "turns3-c2"
+   },
+   "turns3-c2": {
+    "noBack": true,
+    "climax": {
+     "njada": "hold",
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You pull out and come across Ria's belly and Njada's arse, a mess shared between them."
+     },
+     {
+      "who": "narrator",
+      "text": "It lands in hot stripes across both of them, and you keep stroking till the last of it drips onto Ria's thigh."
+     },
+     {
+      "who": "player",
+      "text": "*Njada's still shaking. Ria's licking come off her own fingers and looking at me for approval.*"
+     }
+    ],
+    "next": "debt"
+   },
+   "debt": {
+    "scene": "Billyy3pffmkdb-2",
+    "fallback": "OStim3PLyingMFF",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Down in the quarters someone drops a tray. A hand feels along the edge of the table for the dice. That split thumbnail could only be Torvar's."
+     },
+     {
+      "who": "njada",
+      "text": "Touch those and I'll make you eat them."
+     },
+     {
+      "who": "player",
+      "text": "*The night's not over unless I say so.*"
+     }
+    ],
+    "prompt": "Torvar's hand is creeping toward the dice.",
+    "choices": [
+     {
+      "text": "Another throw",
+      "next": "another",
+      "sets": {
+       "osvg.cmp.dice.coda": 1
+      }
+     },
+     {
+      "text": "The debt's paid",
+      "next": "paid"
+     }
+    ]
+   },
+   "another": {
+    "scene": "Billyy3pffmkdb-3",
+    "fallback": "OStim3PLyingMFF",
+    "climax": {
+     "player": "allow"
+    },
+    "excitement": {
+     "player": 50
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "One more throw. With Torvar's honest die. Highest roll gets the last of me."
+     },
+     {
+      "who": "narrator",
+      "text": "Njada rolls a one and swears. Ria rolls a six and claps. Then they're both on their knees again, licking you clean side by side until you're stiff."
+     },
+     {
+      "who": "ria",
+      "text": "I won. I actually won something."
+     },
+     {
+      "who": "njada",
+      "text": "You won a mouthful. Don't get proud."
+     }
+    ],
+    "next": "another2"
+   },
+   "another2": {
+    "scene": "Billyy3pffmfacefuck-2",
+    "fallback": "OStim3PLyingMFF",
+    "climax": {
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Njada, sulking, takes Ria by the back of the head and pushes her down onto your cock, deeper than Ria would ever dare herself."
+     },
+     {
+      "who": "njada",
+      "text": "If I can't have it, I'll make sure she chokes on it. Swallow, puppy. All of it."
+     },
+     {
+      "who": "narrator",
+      "text": "Torvar reaches for the die on the table. Without looking, Njada empties a full mug of mead over his head."
+     }
+    ],
+    "next": "another2-c"
+   },
+   "another2-c": {
+    "noBack": true,
+    "climax": {
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Your balls draw up tight. You come in long hard pulses down Ria's throat, Njada's hand holding her there till her eyes stream."
+     },
+     {
+      "who": "narrator",
+      "text": "Ria swallows every one and comes up gasping and beaming, chin wet, a string of come and spit still hanging from her lip to your cock."
+     },
+     {
+      "who": "player",
+      "text": "*Njada made her take all of it, and Ria's thanking me for it. I'm keeping both of them.*"
+     },
+     {
+      "who": "ria",
+      "text": "Tell Aela. No, don't. Yes. Tell her."
+     }
+    ],
+    "next": "morning"
+   },
+   "paid": {
+    "say": [
+     {
+      "who": "player",
+      "text": "Debt's paid. All of it."
+     },
+     {
+      "who": "narrator",
+      "text": "Ria sags against your leg, happy and sticky. Njada flicks Torvar's die across the floor to him. He catches it and kisses it."
+     },
+     {
+      "who": "njada",
+      "text": "Keep the pot, whelp. And the night. Torvar, mugs."
+     }
+    ],
+    "next": "morning"
+   },
+   "morning": {
+    "scene": "tt_ffm_regular",
+    "fallback": "OStim3PStandingMFF",
+    "noBack": true,
+    "dress": "all",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "In the morning Torvar slides onto the bench beside you and pushes something across the table under his palm: the loaded die."
+     },
+     {
+      "who": "narrator",
+      "text": "\"Yours,\" he whispers. \"Payment. Debt's done. Never again.\" A pause. \"Unless you'd like to split the profits.\""
+     },
+     {
+      "who": "ria",
+      "text": "You told everyone. You didn't let him wriggle. That's what someone in the Circle would do.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.dice": 1
+       }
+      }
+     },
+     {
+      "who": "ria",
+      "text": "Njada says you and Torvar have a secret. I don't care. Just... if there's another game, tell me where to sit.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.dice": 2
+       }
+      }
+     },
+     {
+      "who": "njada",
+      "text": "She won't shut up about you. I liked it better when she followed Aela around."
+     },
+     {
+      "who": "player",
+      "text": "*I've got a cheat's die in my pocket and two Companions who'll sit wherever I point. Torvar's the only one who lost anything, and he's grinning.*"
+     }
+    ],
+    "end": true
+   }
+  }
+ },
+ "osvg-cmp-dice-mmf": {
+  "title": "Torvar's Dice (Athis)",
+  "trigger": "quest",
+  "pairing": "MMF",
+  "cast": {
+   "athis": {
+    "id": "Skyrim.esm|01A6D5"
+   },
+   "torvar": {
+    "id": "Skyrim.esm|01A6DB"
+   }
+  },
+  "setup": {
+   "furniture": false,
+   "auto": false,
+   "positions": [
+    "athis",
+    "torvar",
+    "player"
+   ]
+  },
+  "requires": {
+   "nearby": {
+    "athis": 2000
+   },
+   "hour": [
+    20,
+    6
+   ],
+   "where": {
+    "places": [
+     "Skyrim.esm|01F877"
+    ]
+   }
+  },
+  "start": "table",
+  "sets": {
+   "osvg.cmp.dice.ready": 0,
+   "osvg.cmp.torvar.debt": 2
+  },
+  "beats": {
+   "table": {
+    "scene": "tt_fmm_regular",
+    "fallback": "OStim3PStandingMMF",
+    "sets": {
+     "osvg.cmp.dice.coda": 0
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "In the mead hall, the dice. Torvar is rolling sixes. Torvar has been rolling sixes for an hour, and Athis has lost a dagger, a belt and his patience."
+     },
+     {
+      "who": "narrator",
+      "text": "Tilma has banked the fire and gone down to bed. The hall's empty but for the four of you and the smell of spilled mead."
+     },
+     {
+      "who": "athis",
+      "text": "That's the last of my coin. And the stake was the night, you said. Loser serves."
+     },
+     {
+      "who": "torvar",
+      "text": "And I'm a generous winner! Nothing degrading. Mostly back rubs. Some singing."
+     },
+     {
+      "who": "player",
+      "text": "*Torvar's grin is too wide. His dice are too lucky. And I'm the only one at this table sober enough to notice.*"
+     }
+    ],
+    "next": "weight"
+   },
+   "weight": {
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Torvar scoops the dice to throw again. You catch his hand, take one, and roll it under your thumb. Heavy on one face. You press it flat to the board, six up, and look at him."
+     },
+     {
+      "who": "torvar",
+      "text": "Ah. Hm. That's a very ordinary die, that."
+     },
+     {
+      "who": "player",
+      "text": "*Show the table and Athis skins him. Whisper, and Torvar owes me whatever I like.*"
+     }
+    ],
+    "prompt": "The die is under your thumb.",
+    "choices": [
+     {
+      "text": "Show the table",
+      "next": "show",
+      "sets": {
+       "osvg.cmp.dice": 1,
+       "osvg.me.lead": "+1"
+      }
+     },
+     {
+      "text": "Whisper to Torvar",
+      "next": "whisper",
+      "sets": {
+       "osvg.cmp.dice": 2,
+       "osvg.me.lead": "+1"
+      }
+     }
+    ]
+   },
+   "show": {
+    "noBack": true,
+    "say": [
+     {
+      "who": "player",
+      "text": "Torvar. Your dice are loaded."
+     },
+     {
+      "who": "narrator",
+      "text": "Athis takes the die, weighs it, and smiles in a way that's worse than shouting."
+     },
+     {
+      "who": "athis",
+      "text": "So the night isn't his. It belongs to whoever caught him. I'll serve you instead. Gladly."
+     },
+     {
+      "who": "torvar",
+      "text": "Torvar also serves. Torvar is very sorry. Torvar is very good with his tongue, ask anyone in Whiterun."
+     },
+     {
+      "who": "athis",
+      "text": "Nobody has ever said that."
+     }
+    ],
+    "next": "bench"
+   },
+   "whisper": {
+    "noBack": true,
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You lean to Torvar's ear: \"Loaded.\" He goes grey. \"Anything,\" he whispers. \"Anything you want and nobody ever hears.\""
+     },
+     {
+      "who": "player",
+      "text": "You. And Athis. Tonight. Tell him I beat you fair."
+     },
+     {
+      "who": "narrator",
+      "text": "Torvar announces to the table that he's been beaten by superior skill. Athis looks between the two of you, eyes narrowing, and says nothing. He waits to see what price you'll name."
+     },
+     {
+      "who": "athis",
+      "text": "Well? What does the winner want?"
+     }
+    ],
+    "next": "bench"
+   },
+   "bench": {
+    "scene": "LeitoMmf2-1",
+    "fallback": "OStim3PLyingMMF",
+    "undress": {
+     "player": [
+      "bottom"
+     ],
+     "athis": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "player": 35,
+     "athis": 30
+    },
+    "climax": {
+     "player": "hold",
+     "athis": "hold",
+     "torvar": "hold"
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Torvar. On your back on the furs. You said you're good with your tongue. Prove it."
+     },
+     {
+      "who": "narrator",
+      "text": "Torvar lies down like a man going to his execution, delighted. You straddle his face and lower yourself onto it. His tongue is in your cunt at once, eager and sloppy and surprisingly good."
+     },
+     {
+      "who": "player",
+      "text": "Athis. Here. Your cock, my mouth."
+     },
+     {
+      "who": "narrator",
+      "text": "Athis opens his breeches and you take his long grey cock between your lips while Torvar licks you, sucking him slow as Torvar's beard scrapes your thighs."
+     },
+     {
+      "who": "athis",
+      "text": "Well. This beats losing my belt."
+     },
+     {
+      "who": "player",
+      "text": "*Mouth full of one, cunt full of the other one's tongue. Torvar's moaning into me like it's his name day.*"
+     }
+    ],
+    "next": "hands"
+   },
+   "hands": {
+    "scene": "Billyy3pdoublebj-3",
+    "fallback": "OStim3PLyingMMF",
+    "undress": {
+     "torvar": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "athis": 50,
+     "torvar": 50,
+     "player": 40
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You climb off Torvar's face and crouch between them with a cock in each hand. Torvar's is thick and short and leaking; Athis's is long and hard as a spear shaft."
+     },
+     {
+      "who": "player",
+      "text": "One in my mouth, one in my hand. You'll swap when I say."
+     },
+     {
+      "who": "narrator",
+      "text": "You suck Athis while you pump Torvar slow, then swap, swallowing Torvar until he squeaks and stroking Athis wet with your own spit."
+     },
+     {
+      "who": "torvar",
+      "text": "Gods bless loaded dice. Best thing I ever did."
+     },
+     {
+      "who": "athis",
+      "text": "Torvar, speak again and I'll put my cock in your mouth to stop it."
+     },
+     {
+      "who": "torvar",
+      "text": "...Is that a threat or an offer?"
+     }
+    ],
+    "prompt": "They're both looking at you.",
+    "choices": [
+     {
+      "text": "Both at once",
+      "next": "dp",
+      "sets": {
+       "osvg.cmp.dice.how": 1
+      }
+     },
+     {
+      "text": "One after the other",
+      "next": "turns",
+      "sets": {
+       "osvg.cmp.dice.how": 2
+      }
+     }
+    ]
+   },
+   "dp": {
+    "scene": "Billyy3pdp3-2",
+    "fallback": "OStim3PLyingMMF",
+    "undress": {
+     "player": "all"
+    },
+    "excitement": {
+     "player": 60,
+     "athis": 60,
+     "torvar": 60
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Both. At once. Torvar, on your back. Athis, you get my arse. Slowly, or I take the die back."
+     },
+     {
+      "who": "narrator",
+      "text": "Torvar flops onto the furs like a man who's just won a war. You straddle him and sink onto his thick cock, and he grabs your hand as if you might change your mind."
+     },
+     {
+      "who": "narrator",
+      "text": "Athis kneels behind you, spits in his palm and works two grey fingers into your arse, then the head of his cock. An inch. Another. You groan into the stretch."
+     },
+     {
+      "who": "torvar",
+      "text": "Is it... am I... tell me if I'm..."
+     },
+     {
+      "who": "player",
+      "text": "Shut up and hold still. Athis. Deeper."
+     },
+     {
+      "who": "athis",
+      "text": "Feel him through you? That's Torvar. I'm the one you'll remember."
+     },
+     {
+      "who": "player",
+      "text": "*Two cocks and one thin wall between them. I'm so full I can feel my pulse in my cunt.*"
+     }
+    ],
+    "next": "dp2"
+   },
+   "dp2": {
+    "scene": "Billyy3pdp3-3",
+    "fallback": "OStim3PLyingMMF",
+    "climax": {
+     "player": "hold"
+    },
+    "excitement": {
+     "athis": 80,
+     "torvar": 85
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You fold forward onto Torvar's chest and reach back for Athis."
+     },
+     {
+      "who": "player",
+      "text": "Take my arm. Pull me back onto you. Torvar, fuck up into me. Both of you. Now."
+     },
+     {
+      "who": "narrator",
+      "text": "Athis grips your forearm and hauls you back onto his cock while Torvar thrusts up from below, and they find a rhythm between them: one sliding in as the other draws out, never empty."
+     },
+     {
+      "who": "athis",
+      "text": "Gods, you're tight. I can feel his cock rubbing mine through you."
+     },
+     {
+      "who": "torvar",
+      "text": "Best debt I ever paid. Best. Debt."
+     }
+    ],
+    "next": "dp2-c"
+   },
+   "dp2-c": {
+    "noBack": true,
+    "climax": {
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come with both of them buried in you, your cunt squeezing Torvar and your arse gripping Athis so hard he swears in Dunmeris, your wet running down Torvar's balls."
+     },
+     {
+      "who": "narrator",
+      "text": "They don't stop: one in, one out, never empty, until you're sobbing into Torvar's neck."
+     },
+     {
+      "who": "player",
+      "text": "*I can't tell where one ends and the other starts. I don't want to.*"
+     }
+    ],
+    "next": "dp3"
+   },
+   "dp3": {
+    "scene": "Billyy3pdp3-4",
+    "fallback": "OStim3PLyingMMF",
+    "noBack": true,
+    "climax": {
+     "athis": "hold",
+     "torvar": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Pin me down. Now fuck me till you're empty. Inside."
+     },
+     {
+      "who": "narrator",
+      "text": "Athis drags your wrists back till your spine bows, and they pound into you fast, the furs sliding under Torvar's back."
+     }
+    ],
+    "next": "dp3-c"
+   },
+   "dp3-c": {
+    "scene": "Billyy3pdp3-3",
+    "fallback": "OStim3PLyingMMF",
+    "noBack": true,
+    "climax": {
+     "torvar": "now",
+     "athis": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Torvar goes first with a yelp, his cock jerking in your cunt, pumping you full in thick hot spurts."
+     },
+     {
+      "who": "torvar",
+      "text": "Oh gods. Oh gods, sorry, no, not sorry..."
+     }
+    ],
+    "next": "dp3-c2"
+   },
+   "dp3-c2": {
+    "noBack": true,
+    "climax": {
+     "torvar": "hold",
+     "athis": "now",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Athis holds out three more strokes, then buries himself to the root and comes in your arse with a long hiss through his teeth, his grip on your arms going tight."
+     },
+     {
+      "who": "athis",
+      "text": "Debt paid. In full. With interest."
+     },
+     {
+      "who": "torvar",
+      "text": "I love this guild."
+     },
+     {
+      "who": "player",
+      "text": "*Two loads dripping out of me onto Torvar's belly. I told them what to do and they did every bit of it.*"
+     }
+    ],
+    "next": "debt"
+   },
+   "turns": {
+    "scene": "Billyy3pspit1-3",
+    "fallback": "OStim3PLyingMMF",
+    "undress": {
+     "player": "all"
+    },
+    "excitement": {
+     "player": 55,
+     "torvar": 60,
+     "athis": 55
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Torvar first. From behind. Athis, kneel. In my mouth."
+     },
+     {
+      "who": "narrator",
+      "text": "On hands and knees on the furs, Torvar fucks your cunt in quick happy strokes from behind, gripping your arse, while Athis kneels in front and feeds his long grey cock between your lips."
+     },
+     {
+      "who": "torvar",
+      "text": "Fast enough? Too fast? I can do slower, I can do anything..."
+     },
+     {
+      "who": "player",
+      "text": "Shut up and fuck me, Torvar."
+     },
+     {
+      "who": "athis",
+      "text": "Look at me while he fucks you. My cock stays in your mouth till you come."
+     },
+     {
+      "who": "player",
+      "text": "*Rocked between them, shoved back onto one cock and forward onto the other. Spit on my chin, Torvar's balls slapping my clit.*"
+     }
+    ],
+    "next": "turns2"
+   },
+   "turns2": {
+    "scene": "LeitoMmf1-2",
+    "fallback": "OStim3PLyingMMF",
+    "climax": {
+     "player": "hold"
+    },
+    "excitement": {
+     "torvar": 80,
+     "athis": 80
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You shove Torvar onto his back, spread your knees over his hips and take his cock to the root, one hand flat on his heart. Athis stands over you and you pull his cock back into your mouth. You set the pace for both of them."
+     },
+     {
+      "who": "athis",
+      "text": "She has us on a leash, Torvar."
+     },
+     {
+      "who": "torvar",
+      "text": "Best leash I ever wore. Gods, your cunt's milking me."
+     }
+    ],
+    "next": "turns2-c"
+   },
+   "turns2-c": {
+    "noBack": true,
+    "climax": {
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You grind down on Torvar until you come, clenching on him in hard pulses, moaning round Athis's cock so the sound buzzes up his shaft."
+     },
+     {
+      "who": "narrator",
+      "text": "Torvar groans under you and grips your thighs to keep you there, and Athis holds your head still and lets you ride it out."
+     },
+     {
+      "who": "player",
+      "text": "*Torvar's face when I come on him. Like I've handed him a medal.*"
+     }
+    ],
+    "next": "turns3"
+   },
+   "turns3": {
+    "scene": "Billyy3prcgspit-4",
+    "fallback": "OStim3PLyingMMF",
+    "noBack": true,
+    "climax": {
+     "athis": "hold",
+     "torvar": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Turn me round, Torvar. Athis, don't you dare pull out of my mouth."
+     },
+     {
+      "who": "narrator",
+      "text": "You swing round on Torvar's cock to face away from him, hands braced on his knees, and bounce on him fast, Athis sliding in and out of your lips to the same beat."
+     }
+    ],
+    "next": "turns3-c"
+   },
+   "turns3-c": {
+    "scene": "Billyy3prcgspit-3",
+    "fallback": "OStim3PLyingMMF",
+    "noBack": true,
+    "climax": {
+     "athis": "now",
+     "torvar": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Athis goes first. His hand tightens in your hair and he spills on your tongue, thick and salty, his hips stuttering against your face."
+     },
+     {
+      "who": "athis",
+      "text": "Swallow. ...Gods. Every drop."
+     }
+    ],
+    "next": "turns3-c2"
+   },
+   "turns3-c2": {
+    "noBack": true,
+    "climax": {
+     "athis": "hold",
+     "torvar": "now",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Torvar bucks up under you a breath later and empties into your cunt with a noise like a kicked goat."
+     },
+     {
+      "who": "athis",
+      "text": "...I'd lose to you again. On purpose."
+     },
+     {
+      "who": "player",
+      "text": "*A mouthful of Athis, a cuntful of Torvar, and I'm the one who said when.*"
+     }
+    ],
+    "next": "debt"
+   },
+   "debt": {
+    "scene": "tt_fmm_regular",
+    "fallback": "OStim3PStandingMMF",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Down in the quarters someone drops a tray. Torvar's hand creeps toward his dice cup on the table."
+     },
+     {
+      "who": "athis",
+      "text": "Touch them and I'll break your fingers."
+     },
+     {
+      "who": "player",
+      "text": "*The night's not over unless I say so.*"
+     }
+    ],
+    "prompt": "Torvar's fingers are an inch from the dice.",
+    "choices": [
+     {
+      "text": "Another throw",
+      "next": "another",
+      "sets": {
+       "osvg.cmp.dice.coda": 1
+      }
+     },
+     {
+      "text": "The debt's paid",
+      "next": "paid"
+     }
+    ]
+   },
+   "another": {
+    "scene": "Billyy3p69a-3",
+    "fallback": "OStim3PLyingMMF",
+    "climax": {
+     "player": "allow",
+     "athis": "allow",
+     "torvar": "allow"
+    },
+    "excitement": {
+     "player": 60,
+     "athis": 60,
+     "torvar": 60
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "One more. Torvar, you cheated me. You earn the last of it with your mouth."
+     },
+     {
+      "who": "narrator",
+      "text": "You push Torvar onto his back and kneel over his face again. Athis, without being asked, takes your hips from behind and slides into your arse, slow and dry-humoured and deep."
+     },
+     {
+      "who": "athis",
+      "text": "Your arse is still slick from the last time. Push back on me. Let him watch it go in.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.dice.how": 1
+       }
+      }
+     },
+     {
+      "who": "athis",
+      "text": "Haven't had this hole yet tonight. Spit for me. Then open up, slow, all of it.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.dice.how": 2
+       }
+      }
+     },
+     {
+      "who": "torvar",
+      "text": "Earning! I'm earning!"
+     },
+     {
+      "who": "narrator",
+      "text": "You lean down and take Torvar's cock in your mouth while he licks you, Athis fucking your arse above him. Torvar gets his reward and loses his mind over it."
+     }
+    ],
+    "next": "another2"
+   },
+   "another2": {
+    "scene": "Billyy3p69a-4",
+    "fallback": "OStim3PLyingMMF",
+    "climax": {
+     "player": "hold",
+     "athis": "hold",
+     "torvar": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Athis leans his weight on your shoulders and fucks your arse slow and deep, while Torvar's tongue works your clit and his cock throbs in your mouth."
+     },
+     {
+      "who": "athis",
+      "text": "Not yet. Come when I'm deepest."
+     }
+    ],
+    "next": "another2-c"
+   },
+   "another2-c": {
+    "scene": "Billyy3p69a-3",
+    "fallback": "OStim3PLyingMMF",
+    "noBack": true,
+    "climax": {
+     "player": "now",
+     "athis": "hold",
+     "torvar": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come first, grinding your cunt down on Torvar's tongue, your arse clamping on Athis so hard he stops moving."
+     },
+     {
+      "who": "narrator",
+      "text": "Torvar moans into your cunt, tongue still going, and Athis holds still, buried, letting you clench."
+     },
+     {
+      "who": "player",
+      "text": "*Torvar's beard is soaked. Athis hasn't moved an inch. I can feel him pulse.*"
+     }
+    ],
+    "next": "another2-c2"
+   },
+   "another2-c2": {
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "athis": "now",
+     "torvar": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Athis follows with a hiss, pumping into your arse in slow deep pulses, his hands clamped on your hips."
+     },
+     {
+      "who": "athis",
+      "text": "There. ...Gods, there."
+     }
+    ],
+    "next": "another2-c3"
+   },
+   "another2-c3": {
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "athis": "hold",
+     "torvar": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Torvar spurts in your mouth, and you let it run back down his cock onto his own belly."
+     },
+     {
+      "who": "player",
+      "text": "*Mouth, cunt and arse, and every one of them on my terms. I've never been so smug in my life.*"
+     },
+     {
+      "who": "athis",
+      "text": "Debt's closed, I think."
+     },
+     {
+      "who": "torvar",
+      "text": "Closed. Sealed. Engraved."
+     }
+    ],
+    "next": "morning"
+   },
+   "paid": {
+    "say": [
+     {
+      "who": "player",
+      "text": "Debt's paid."
+     },
+     {
+      "who": "narrator",
+      "text": "Athis flicks the loaded die across the floor to Torvar, who catches it and kisses it."
+     },
+     {
+      "who": "athis",
+      "text": "You keep the pot. I'll keep the memory."
+     },
+     {
+      "who": "torvar",
+      "text": "Can I at least keep my breeches? They're under the bench. Somewhere."
+     },
+     {
+      "who": "player",
+      "text": "*My thighs are sticky, my jaw aches, and I've never won a game of dice so thoroughly in my life.*"
+     }
+    ],
+    "next": "morning"
+   },
+   "morning": {
+    "scene": "tt_fmm_regular",
+    "fallback": "OStim3PStandingMMF",
+    "noBack": true,
+    "dress": "all",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "In the morning Torvar slides onto the bench beside you and pushes the loaded die across under his palm."
+     },
+     {
+      "who": "torvar",
+      "text": "Yours. Payment. Debt's done. I'm a reformed man. ...Mostly."
+     },
+     {
+      "who": "athis",
+      "text": "You told the whole table. He'll never live it down. I'm still deciding whether I'm grateful.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.dice": 1
+       }
+      }
+     },
+     {
+      "who": "athis",
+      "text": "Torvar told everyone you beat him fair. Torvar has never once said anyone beat him fair. I'll find out what you did.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.dice": 2
+       }
+      }
+     },
+     {
+      "who": "player",
+      "text": "*Two men who'd follow me back to that bench if I so much as nodded. I'm keeping the die.*"
+     }
+    ],
+    "end": true
+   }
+  }
+ }
+}

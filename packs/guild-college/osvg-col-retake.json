@@ -1,0 +1,1859 @@
+{
+  "osvg-col-retake": {
+    "title": "Makeup Examination: The Silver Rule",
+    "pairing": "FM",
+    "trigger": "quest",
+    "cast": {
+      "faralda": {
+        "id": "Skyrim.esm|01C197"
+      }
+    },
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "faralda",
+        "player"
+      ],
+      "dominant": [
+        "faralda"
+      ]
+    },
+    "requires": {
+      "hour": [
+        20,
+        6
+      ],
+      "where": {
+        "places": [
+          "Skyrim.esm|01EB74"
+        ],
+        "indoors": true
+      }
+    },
+    "start": "summons",
+    "beats": {
+      "summons": {
+        "scene": "OARE_StandingHoldingFromBehind",
+        "sets": {
+          "osvg.col.retake.wrong": 0,
+          "osvg.col.retake.tone": 0
+        },
+        "next": "present",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Faralda locks the door, pockets the key and steps up behind you. The silvered ruler on her desk has a chip at the six-inch mark."
+          },
+          {
+            "who": "faralda",
+            "text": "Colette tells me you went off like a first-year's firebolt. She wrote 'diligent'. I don't write 'diligent'.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.colette": "==1"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "You didn't fail the spell. You failed your nerve.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.colette": "==0"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Two questions. The ruler marks the answers. The rest of me marks you."
+          },
+          {
+            "who": "player",
+            "text": "*Her breath is on my ear and her hand is flat on my belly. I've been hard since she turned the key.*"
+          }
+        ]
+      },
+      "present": {
+        "scene": "OARE_SquattingGropingButt",
+        "undress": {
+          "player": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "player": 20
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "next": "bend",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She strips you from the waist down, crouches behind you and takes your ass in both hands, spreading you with her thumbs and taking her time, the way she reads an essay she already expects to fail."
+          },
+          {
+            "who": "faralda",
+            "text": "Soft. Unmarked. That changes tonight."
+          },
+          {
+            "who": "player",
+            "text": "*She's looking at my hole. Just looking. My face is burning and my cock is dripping on her floor.*"
+          }
+        ],
+        "sets": {
+          "osvg.col.retake.colette": 0
+        }
+      },
+      "bend": {
+        "scene": "OARE_StandingSpankIdle",
+        "prompt": "Frost steals...",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She bends you over by the scruff and lays the cold ruler across your bare cheeks."
+          },
+          {
+            "who": "faralda",
+            "text": "First. Frost steals what, besides health?"
+          },
+          {
+            "who": "player",
+            "text": "*I knew this yesterday. Now all I know is the ruler.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Stamina",
+            "next": "q1-right"
+          },
+          {
+            "text": "Magicka",
+            "next": "q1-wrong",
+            "sets": {
+              "osvg.col.retake.wrong": "+1"
+            }
+          }
+        ]
+      },
+      "q1-right": {
+        "scene": "OARE_StandingSpank",
+        "expression": {
+          "player": "spank"
+        },
+        "next": "tease",
+        "say": [
+          {
+            "who": "faralda",
+            "text": "Stamina. Acceptable. Correct answers still get one."
+          },
+          {
+            "who": "narrator",
+            "text": "The ruler cracks across both cheeks. A white stripe, then a red one, and the heat spreads straight into your balls."
+          },
+          {
+            "who": "narrator",
+            "text": "The chip at the six-inch mark bites in a hair deeper than the rest of the edge. Tonight you'll find its little notch in the stripe."
+          },
+          {
+            "who": "player",
+            "text": "*One stroke and I'm leaking. She sees it. She taps the wet tip of my cock with the ruler, like a pointer.*"
+          }
+        ]
+      },
+      "q1-wrong": {
+        "scene": "OARE_StandingSpank",
+        "expression": {
+          "player": "spank"
+        },
+        "next": "tease-marked",
+        "say": [
+          {
+            "who": "faralda",
+            "text": "Stamina. Wrong answers get two. Count."
+          },
+          {
+            "who": "narrator",
+            "text": "The first stroke rocks you onto your toes. The second lands right on the welt, and the sound you make isn't a number."
+          },
+          {
+            "who": "narrator",
+            "text": "The chip at the six-inch mark catches the same spot both times. A sharp little notch inside the welt, like a tick in a margin."
+          },
+          {
+            "who": "player",
+            "text": "One. ...Two."
+          },
+          {
+            "who": "player",
+            "text": "*It hurts. My cock is so hard it's slapping my belly. What is wrong with me.*"
+          }
+        ]
+      },
+      "tease": {
+        "scene": "OARE_RubbingAssAgainstCrotch",
+        "prompt": "How do you take it?",
+        "say": [
+          {
+            "who": "faralda",
+            "text": "Back up against me. Rub that striped ass on me like you want what's coming."
+          },
+          {
+            "who": "narrator",
+            "text": "You grind your stinging cheeks against her hips while she watches over your shoulder, one hand wrapped loosely round your cock, not stroking. Something hard is buckled on under her robes, and it presses right between your cheeks."
+          },
+          {
+            "who": "player",
+            "text": "Just put it in me. I'll answer anything you like with it in me."
+          },
+          {
+            "who": "faralda",
+            "text": "No more questions for a while. I want to see how you take it."
+          },
+          {
+            "who": "player",
+            "text": "*She's going to fuck me. The only thing left to decide is what I do while she does it.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Push back onto her",
+            "next": "push",
+            "sets": {
+              "osvg.col.retake.tone": 1
+            }
+          },
+          {
+            "text": "Hold still and take it",
+            "next": "still",
+            "sets": {
+              "osvg.col.retake.tone": 2
+            }
+          },
+          {
+            "text": "Beg for it",
+            "next": "beg",
+            "sets": {
+              "osvg.col.retake.tone": 3
+            }
+          }
+        ]
+      },
+      "tease-marked": {
+        "scene": "OARE_ButtjobFromBehind",
+        "prompt": "How do you take it?",
+        "say": [
+          {
+            "who": "faralda",
+            "text": "Marked already. Back up. Grind. Beg with your hips, since your mouth is no use."
+          },
+          {
+            "who": "narrator",
+            "text": "You rub your welted ass against her, slow and shameless, and she slaps the welt every time you slow down. The strap under her robes rides up and down between your cheeks."
+          },
+          {
+            "who": "player",
+            "text": "I'm begging with my hips. Want me to beg with my mouth too?"
+          },
+          {
+            "who": "faralda",
+            "text": "I want to see what you do when it goes in. Choose. I'll be watching your face."
+          },
+          {
+            "who": "player",
+            "text": "*I'm humping my professor's hips with my ass on fire. I'd let her do anything to me right now.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Push back onto her",
+            "next": "push",
+            "sets": {
+              "osvg.col.retake.tone": 1
+            }
+          },
+          {
+            "text": "Hold still and take it",
+            "next": "still",
+            "sets": {
+              "osvg.col.retake.tone": 2
+            }
+          },
+          {
+            "text": "Beg for it",
+            "next": "beg",
+            "sets": {
+              "osvg.col.retake.tone": 3
+            }
+          }
+        ]
+      },
+      "push": {
+        "scene": "OARE_StandingSexForwardBend",
+        "speed": 1,
+        "equip": {
+          "faralda": "strapon"
+        },
+        "excitement": {
+          "player": 50
+        },
+        "next": "peg-deep",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She oils the strap with two slow strokes and sets the head against your hole. Before she can push, you shove your hips back and take the first inches yourself."
+          },
+          {
+            "who": "faralda",
+            "text": "Impatient. Careful. I mark that too."
+          },
+          {
+            "who": "player",
+            "text": "Then mark it. Fuck me like you mean it, Professor."
+          },
+          {
+            "who": "narrator",
+            "text": "She grips your hips and slams the rest in, and your back arches so hard your cock slaps your belly."
+          },
+          {
+            "who": "player",
+            "text": "*Gods, it's huge in me. I asked for this. I'd ask again.*"
+          }
+        ]
+      },
+      "still": {
+        "scene": "OARE_StandingRearSex",
+        "speed": 1,
+        "equip": {
+          "faralda": "strapon"
+        },
+        "excitement": {
+          "player": 50
+        },
+        "next": "peg-deep",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She oils the strap, sets it against your hole and pushes. You don't move. You let your ass open round it inch by inch while she holds your hips still."
+          },
+          {
+            "who": "faralda",
+            "text": "Breathe out. There. All of it. You're taking your examiner's cock very nicely."
+          },
+          {
+            "who": "player",
+            "text": "Yes, Professor. Keep your cock in me. I won't move."
+          },
+          {
+            "who": "player",
+            "text": "*I'm stuffed so full I can't think. Every word she says, she pushes a little deeper.*"
+          }
+        ]
+      },
+      "beg": {
+        "scene": "OARE_StandingRearSexMasturbation",
+        "speed": 1,
+        "equip": {
+          "faralda": "strapon"
+        },
+        "excitement": {
+          "player": 55
+        },
+        "next": "peg-deep",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She sets the oiled head against your hole and stops there, pressing just enough to make you open, no more. Your hand goes to your cock on its own."
+          },
+          {
+            "who": "faralda",
+            "text": "Hold it. Don't stroke it. And use your mouth for once."
+          },
+          {
+            "who": "player",
+            "text": "Please. Please put it in me. I want your cock in my ass, all of it, please, Faralda..."
+          },
+          {
+            "who": "faralda",
+            "text": "Professor."
+          },
+          {
+            "who": "player",
+            "text": "Professor. Please."
+          },
+          {
+            "who": "narrator",
+            "text": "She gives you an inch for every please, and you say it until your voice cracks and she's buried to the hilt."
+          },
+          {
+            "who": "player",
+            "text": "*I've never said those words out loud. My cock jumps in my fist every time I say them.*"
+          }
+        ]
+      },
+      "peg-deep": {
+        "scene": "OARE_StandingRearSexHoldingArms",
+        "speed": 2,
+        "excitement": {
+          "player": 70
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "next": "control",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She drags your arms back by the wrists and finds her rhythm, slow and long, hips slapping your welts on every stroke, the strap dragging over the spot that makes your cock jerk."
+          },
+          {
+            "who": "faralda",
+            "text": "You wanted it like I meant it. This is me meaning it.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==1"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Good. Now keep those hips still while I move mine.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==2"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Still begging? Good. Don't stop on my account.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==3"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "You're clenching. Don't. A mage who comes when he's fucked hard is a mage who casts when he's frightened."
+          },
+          {
+            "who": "player",
+            "text": "Then stop fucking me like that, Professor. I can't think with your cock in my ass."
+          },
+          {
+            "who": "player",
+            "text": "*She does it harder. Of course she does it harder.*"
+          }
+        ]
+      },
+      "control": {
+        "scene": "OARE_HoldingArmsStandingBack",
+        "speed": 3,
+        "excitement": {
+          "player": 85
+        },
+        "prompt": "What proves control?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She catches the back of your neck and bends you lower, nearly double, and fucks you deep and fast right up to the edge. Your cock bounces untouched, drooling a string onto her floor."
+          },
+          {
+            "who": "player",
+            "text": "Gods, deeper... I can't come like this, Faralda, I can't..."
+          },
+          {
+            "who": "faralda",
+            "text": "You can. You won't. Not until you've answered. How do I know you control a spell once it's started?"
+          },
+          {
+            "who": "player",
+            "text": "*One more good thrust and I'm gone. Answer. Answer her.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "I can stop it myself",
+            "next": "answer"
+          },
+          {
+            "text": "I make my opponent stop",
+            "next": "dismissed",
+            "sets": {
+              "osvg.col.retake.wrong": "+1"
+            },
+            "requires": {
+              "flags": {
+                "osvg.col.retake.wrong": "==0"
+              }
+            }
+          },
+          {
+            "text": "I make my opponent stop",
+            "next": "two-wrong",
+            "sets": {
+              "osvg.col.retake.wrong": "+1"
+            },
+            "requires": {
+              "flags": {
+                "osvg.col.retake.wrong": ">=1"
+              }
+            }
+          }
+        ]
+      },
+      "answer": {
+        "noBack": true,
+        "next": [
+          {
+            "beat": "answered-marked",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==3"
+              }
+            }
+          },
+          {
+            "beat": "answered-marked",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.wrong": ">=1"
+              }
+            }
+          },
+          {
+            "beat": "answered"
+          }
+        ],
+        "say": [
+          {
+            "who": "player",
+            "text": "If I can't stop casting when I choose, I'm the one being controlled."
+          },
+          {
+            "who": "faralda",
+            "text": "Correct. And you fought me for every inch. Interesting.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==1"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Correct. Obedient and awake. That's rarer than you'd think.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==2"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Correct. You begged so prettily. Pity I'm going to make you wait for it.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==3"
+              }
+            }
+          },
+          {
+            "who": "narrator",
+            "text": "She doesn't slow down. Every stroke squeezes another bead of precum out of you."
+          }
+        ]
+      },
+      "answered": {
+        "scene": "OARE_RearCarryingSex",
+        "sets": {
+          "osvg.col.retake.pending": 0,
+          "osvg.col.retake.result": 1,
+          "osvg.col.retake.welts": 0
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "faralda",
+            "text": "Now come. Untouched. On my cock."
+          },
+          {
+            "who": "narrator",
+            "text": "She hooks your knee up, lifts you half off the floor and fucks up into you, deep and fast, hitting the same spot on every stroke until something in you gives."
+          }
+        ],
+        "next": "answered-c"
+      },
+      "answered-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come without a hand on you, thick ropes jerking out onto her floor, your ass clenching on the strap while she keeps thrusting through every pulse."
+          },
+          {
+            "who": "player",
+            "text": "*I've never come like that. I didn't know I could come like that.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Kneel and thank her",
+            "next": "kneel"
+          },
+          {
+            "text": "Wait to be dismissed",
+            "next": "wipe"
+          }
+        ],
+        "prompt": "She pulls out slowly, oil-slick and dripping."
+      },
+      "kneel": {
+        "scene": "OARE_MaleStandingFemaleSquatting",
+        "noBack": true,
+        "unequip": {
+          "faralda": "strapon"
+        },
+        "climax": {
+          "faralda": "allow"
+        },
+        "next": "kneel-2",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She unbuckles the strap and stands over you with her robes hiked, and you go down on your heels at her feet. Her cunt is soaked from fucking you."
+          },
+          {
+            "who": "faralda",
+            "text": "Well? You know how to thank someone. Tongue. Deep."
+          },
+          {
+            "who": "player",
+            "text": "Gladly. I'll lick you till your knees go, Professor."
+          },
+          {
+            "who": "player",
+            "text": "*She's been dripping this whole time. Fucking my ass got her this wet.*"
+          }
+        ]
+      },
+      "kneel-2": {
+        "scene": "OARE_MaleStandingFemaleSquatting",
+        "climax": {
+          "faralda": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She hooks one knee over your shoulder, grips your hair and grinds her cunt on your face. You lick her clit while she rides your mouth standing up."
+          },
+          {
+            "who": "faralda",
+            "text": "There. Harder. Don't you dare stop."
+          }
+        ],
+        "next": "kneel-2-c"
+      },
+      "kneel-2-c": {
+        "climax": {
+          "faralda": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Her heels dig into your back. You feel her cunt pulse against your tongue before you hear her draw breath."
+          },
+          {
+            "who": "narrator",
+            "text": "She starts to say \"Enough.\" Only the first syllable comes out. Two more slow grinds before she can finish the word."
+          },
+          {
+            "who": "narrator",
+            "text": "The College bell starts ringing through the walls before she's let go of your hair."
+          }
+        ],
+        "next": "called"
+      },
+      "called": {
+        "scene": "OARE_Standing",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "faralda",
+            "text": "That's my first-years. Twenty of them, waiting for a demonstration."
+          },
+          {
+            "who": "narrator",
+            "text": "She does up her robes, tucks the ruler under her arm, and steps over you to the door."
+          },
+          {
+            "who": "faralda",
+            "text": "Credit entered. Stay on the floor until I've gone. They don't need to see your face."
+          },
+          {
+            "who": "player",
+            "text": "*She's going to teach twenty first-years with my spit still drying on her thighs. And I'll sit through supper on her welts.*"
+          }
+        ]
+      },
+      "wipe": {
+        "scene": "OARE_HugFromBehind",
+        "noBack": true,
+        "next": "credit",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She wipes one side of the strap on the back of your thigh, turns it over and wipes the other."
+          },
+          {
+            "who": "faralda",
+            "text": "Look at the floor. That's yours."
+          },
+          {
+            "who": "player",
+            "text": "Next time, Professor, ask me harder questions."
+          },
+          {
+            "who": "faralda",
+            "text": "Next time I'll bring a bigger cock."
+          },
+          {
+            "who": "player",
+            "text": "*There's cum on her floor and oil running down my thigh, and I'm already half hard again.*"
+          }
+        ]
+      },
+      "credit": {
+        "scene": "OARE_StandingHandOnHeadCuddle",
+        "noBack": true,
+        "unequip": {
+          "faralda": "strapon"
+        },
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "faralda",
+            "text": "Credit entered."
+          },
+          {
+            "who": "narrator",
+            "text": "She pats your head, once, and goes back to her desk without looking round."
+          },
+          {
+            "who": "player",
+            "text": "*My ass is sore, my legs won't hold still, and she's already marking someone else's paper.*"
+          }
+        ]
+      },
+      "answered-marked": {
+        "scene": "OARE_StandingRearSexNoHands",
+        "sets": {
+          "osvg.col.retake.pending": 0,
+          "osvg.col.retake.result": 1,
+          "osvg.col.retake.welts": 0
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "faralda",
+            "text": "One wrong answer tonight. This is what it costs.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.wrong": ">=1"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "You begged so well for it.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.wrong": "==0"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Come, then. I didn't say I'd make it nice."
+          }
+        ],
+        "next": "answered-marked-c"
+      },
+      "answered-marked-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She lets go of your arms and fucks you hands-free, three hard strokes, and on the third you start to spill."
+          },
+          {
+            "who": "narrator",
+            "text": "She pulls out the instant it begins. You come into empty air, clenching on nothing, cum dripping from your cock in weak, ruined pulses."
+          },
+          {
+            "who": "player",
+            "text": "No, don't... put it back in me, please..."
+          },
+          {
+            "who": "player",
+            "text": "*It's the most frustrating orgasm of my life. She timed it to the breath.*"
+          }
+        ],
+        "next": "marked-end"
+      },
+      "marked-end": {
+        "scene": "OARE_Standing",
+        "noBack": true,
+        "unequip": {
+          "faralda": "strapon"
+        },
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "faralda",
+            "text": "Enough. You've had enough for one night. Credit, with a mark beside it."
+          },
+          {
+            "who": "narrator",
+            "text": "She lays the ruler across your back a last time, gently, and leaves it there while she writes."
+          },
+          {
+            "who": "player",
+            "text": "*The welts will last a week. Every time I sit down, I'll pass this exam again.*"
+          }
+        ]
+      },
+      "two-wrong": {
+        "scene": "OARE_StandingRearSexNoHands",
+        "excitement": {
+          "player": 80
+        },
+        "next": "dismissed",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She doesn't answer. She grips your hips and fucks your ass with long, punishing strokes until your knees shake and your cock is aching."
+          },
+          {
+            "who": "faralda",
+            "text": "Two wrong. I'm not asking a third time. I'll waste this on you instead."
+          },
+          {
+            "who": "player",
+            "text": "Please, Professor... let me come, I'll take anything..."
+          },
+          {
+            "who": "player",
+            "text": "*I'm right at the edge and she knows it. She keeps me there, stroke after stroke, and doesn't let me tip.*"
+          }
+        ]
+      },
+      "dismissed": {
+        "scene": "OARE_Standing",
+        "noBack": true,
+        "sets": {
+          "osvg.col.retake.pending": 1,
+          "osvg.col.retake.dawns": 0,
+          "osvg.col.retake.result": 0,
+          "osvg.col.retake.welts": 1
+        },
+        "unequip": {
+          "faralda": "strapon"
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She pulls out all at once, leaving you gaping and empty and right at the edge."
+          },
+          {
+            "who": "faralda",
+            "text": "Wrong. All that shoving and nothing behind it. I'm bored of you.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==1"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Wrong. And dull. You do exactly what I say and still can't think. I'm bored of you.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==2"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Wrong. Begging isn't an answer. I'm bored of you.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==3"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "No credit. No finish. Dress over that and walk past the Hall of the Elements with it. Four days. We start with the ruler."
+          },
+          {
+            "who": "player",
+            "text": "*I'm so hard it hurts, and she's already turned her back. Four days. I'm going to count every one.*"
+          }
+        ]
+      }
+    }
+  },
+  "osvg-col-retake-ff": {
+    "versionOf": "osvg-col-retake",
+    "pairing": "FF",
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "faralda",
+        "player"
+      ],
+      "dominant": [
+        "faralda"
+      ]
+    },
+    "start": "summons",
+    "beats": {
+      "summons": {
+        "scene": "OARE_StandingHoldingFromBehind",
+        "fallback": "OStim2PStandingCloseFF",
+        "sets": {
+          "osvg.col.retake.wrong": 0,
+          "osvg.col.retake.tone": 0
+        },
+        "next": "present",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Faralda locks the door, pockets the key and steps up behind you. The silvered ruler on her desk has a chip at the six-inch mark."
+          },
+          {
+            "who": "faralda",
+            "text": "Colette tells me you went off like a first-year's firebolt. She wrote 'diligent'. I don't write 'diligent'.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.colette": "==1"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "You didn't fail the spell. You failed your nerve.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.colette": "==0"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Two questions. The ruler marks the answers. The rest of me marks you."
+          },
+          {
+            "who": "player",
+            "text": "*Her breath is on my ear and her hand is flat on my belly. I've been wet since she turned the key.*"
+          }
+        ]
+      },
+      "present": {
+        "scene": "OARE_SquattingGropingButt",
+        "fallback": "OStim2PStandingCloseFF",
+        "undress": {
+          "player": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "player": 20
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "next": "bend",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She strips you from the waist down, crouches behind you and takes your ass in both hands, spreading you with her thumbs and taking her time, the way she reads an essay she already expects to fail."
+          },
+          {
+            "who": "faralda",
+            "text": "Soft. Unmarked. And dripping already. That changes tonight."
+          },
+          {
+            "who": "player",
+            "text": "*She's looking right at my cunt. Just looking. My face is burning and my thighs are wet.*"
+          }
+        ],
+        "sets": {
+          "osvg.col.retake.colette": 0
+        }
+      },
+      "bend": {
+        "scene": "OARE_StandingSpankIdle",
+        "fallback": "OStim2PStandingCloseFF",
+        "prompt": "Frost steals...",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She bends you over by the scruff and lays the cold ruler across your bare cheeks."
+          },
+          {
+            "who": "faralda",
+            "text": "First. Frost steals what, besides health?"
+          },
+          {
+            "who": "player",
+            "text": "*I knew this yesterday. Now all I know is the ruler.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Stamina",
+            "next": "q1-right"
+          },
+          {
+            "text": "Magicka",
+            "next": "q1-wrong",
+            "sets": {
+              "osvg.col.retake.wrong": "+1"
+            }
+          }
+        ]
+      },
+      "q1-right": {
+        "scene": "OARE_StandingSpank",
+        "fallback": "OStim2PStandingCloseFF",
+        "expression": {
+          "player": "spank"
+        },
+        "next": "tease",
+        "say": [
+          {
+            "who": "faralda",
+            "text": "Stamina. Acceptable. Correct answers still get one."
+          },
+          {
+            "who": "narrator",
+            "text": "The ruler cracks across both cheeks. A white stripe, then a red one, and the heat spreads straight into your cunt."
+          },
+          {
+            "who": "narrator",
+            "text": "The chip at the six-inch mark bites in a hair deeper than the rest of the edge. Tonight you'll find its little notch in the stripe."
+          },
+          {
+            "who": "player",
+            "text": "*One stroke and I'm dripping. She sees it. She runs the edge of the ruler up my slit like a pointer.*"
+          }
+        ]
+      },
+      "q1-wrong": {
+        "scene": "OARE_StandingSpank",
+        "fallback": "OStim2PStandingCloseFF",
+        "expression": {
+          "player": "spank"
+        },
+        "next": "tease-marked",
+        "say": [
+          {
+            "who": "faralda",
+            "text": "Stamina. Wrong answers get two. Count."
+          },
+          {
+            "who": "narrator",
+            "text": "The first stroke rocks you onto your toes. The second lands right on the welt, and the sound you make isn't a number."
+          },
+          {
+            "who": "narrator",
+            "text": "The chip at the six-inch mark catches the same spot both times. A sharp little notch inside the welt, like a tick in a margin."
+          },
+          {
+            "who": "player",
+            "text": "One. ...Two."
+          },
+          {
+            "who": "player",
+            "text": "*It hurts. My clit is throbbing like she struck it. What is wrong with me.*"
+          }
+        ]
+      },
+      "tease": {
+        "scene": "OARE_RubbingAssAgainstCrotch",
+        "fallback": "OStim2PStandingCloseFF",
+        "prompt": "How do you take it?",
+        "say": [
+          {
+            "who": "faralda",
+            "text": "Back up against me. Rub that striped ass on me like you want what's coming."
+          },
+          {
+            "who": "narrator",
+            "text": "You grind your stinging cheeks against her hips while she watches over your shoulder, two fingers resting on your clit, not moving. Something hard is buckled on under her robes, and it presses right between your cheeks."
+          },
+          {
+            "who": "player",
+            "text": "Just put it in me. I'll answer anything you like with it in me."
+          },
+          {
+            "who": "faralda",
+            "text": "No more questions for a while. I want to see how you take it."
+          },
+          {
+            "who": "player",
+            "text": "*She's going to fuck me. The only thing left to decide is what I do while she does it.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Push back onto her",
+            "next": "push",
+            "sets": {
+              "osvg.col.retake.tone": 1
+            }
+          },
+          {
+            "text": "Hold still and take it",
+            "next": "still",
+            "sets": {
+              "osvg.col.retake.tone": 2
+            }
+          },
+          {
+            "text": "Beg for it",
+            "next": "beg",
+            "sets": {
+              "osvg.col.retake.tone": 3
+            }
+          }
+        ]
+      },
+      "tease-marked": {
+        "scene": "OARE_ButtjobFromBehind",
+        "fallback": "OStim2PStandingCloseFF",
+        "prompt": "How do you take it?",
+        "say": [
+          {
+            "who": "faralda",
+            "text": "Marked already. Back up. Grind. Beg with your hips, since your mouth is no use."
+          },
+          {
+            "who": "narrator",
+            "text": "You rub your welted ass against her, slow and shameless, and she slaps the welt every time you slow down. The strap under her robes rides up and down between your cheeks."
+          },
+          {
+            "who": "player",
+            "text": "I'm begging with my hips. Want me to beg with my mouth too?"
+          },
+          {
+            "who": "faralda",
+            "text": "I want to see what you do when it goes in. Choose. I'll be watching your face."
+          },
+          {
+            "who": "player",
+            "text": "*I'm humping my professor's hips with my ass on fire. I'd let her do anything to me right now.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Push back onto her",
+            "next": "push",
+            "sets": {
+              "osvg.col.retake.tone": 1
+            }
+          },
+          {
+            "text": "Hold still and take it",
+            "next": "still",
+            "sets": {
+              "osvg.col.retake.tone": 2
+            }
+          },
+          {
+            "text": "Beg for it",
+            "next": "beg",
+            "sets": {
+              "osvg.col.retake.tone": 3
+            }
+          }
+        ]
+      },
+      "push": {
+        "scene": "OARE_StandingSexForwardBend",
+        "fallback": "OStim2PStandingCloseFF",
+        "speed": 1,
+        "equip": {
+          "faralda": "strapon"
+        },
+        "excitement": {
+          "player": 50
+        },
+        "next": "peg-deep",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She drags the head of the strap through your wet lips and sets it at your entrance. Before she can push, you shove your hips back and take the first inches yourself."
+          },
+          {
+            "who": "faralda",
+            "text": "Impatient. Careful. I mark that too."
+          },
+          {
+            "who": "player",
+            "text": "Then mark it. Fuck me like you mean it, Professor."
+          },
+          {
+            "who": "narrator",
+            "text": "She grips your hips and slams the rest in, and your back arches so hard your knees nearly go."
+          },
+          {
+            "who": "player",
+            "text": "*Gods, it's huge in me. I asked for this. I'd ask again.*"
+          }
+        ]
+      },
+      "still": {
+        "scene": "OARE_StandingRearSex",
+        "fallback": "OStim2PStandingCloseFF",
+        "speed": 1,
+        "equip": {
+          "faralda": "strapon"
+        },
+        "excitement": {
+          "player": 50
+        },
+        "next": "peg-deep",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She sets the strap at your entrance and pushes. You don't move. You let your cunt open round it inch by inch while she holds your hips still."
+          },
+          {
+            "who": "faralda",
+            "text": "Breathe out. There. All of it. You're taking your examiner's cock very nicely."
+          },
+          {
+            "who": "player",
+            "text": "Yes, Professor. Keep your cock in me. I won't move."
+          },
+          {
+            "who": "player",
+            "text": "*I'm stuffed so full I can't think. Every word she says, she pushes a little deeper.*"
+          }
+        ]
+      },
+      "beg": {
+        "scene": "OARE_StandingRearSexMasturbation",
+        "fallback": "OStim2PStandingCloseFF",
+        "speed": 1,
+        "equip": {
+          "faralda": "strapon"
+        },
+        "excitement": {
+          "player": 55
+        },
+        "next": "peg-deep",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She sets the head of the strap at your entrance and stops there, pressing just enough to part you, no more. Your hand goes to your clit on its own."
+          },
+          {
+            "who": "faralda",
+            "text": "Touch it. Don't rub it. And use your mouth for once."
+          },
+          {
+            "who": "player",
+            "text": "Please. Please put it in me. I want your cock in my cunt, all of it, please, Faralda..."
+          },
+          {
+            "who": "faralda",
+            "text": "Professor."
+          },
+          {
+            "who": "player",
+            "text": "Professor. Please."
+          },
+          {
+            "who": "narrator",
+            "text": "She gives you an inch for every please, and you say it until your voice cracks and she's buried to the hilt."
+          },
+          {
+            "who": "player",
+            "text": "*I've never said those words out loud. I clench on her every time I say them.*"
+          }
+        ]
+      },
+      "peg-deep": {
+        "scene": "OARE_StandingRearSexHoldingArms",
+        "fallback": "OStim2PStandingCloseFF",
+        "speed": 2,
+        "excitement": {
+          "player": 70
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "next": "control",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She drags your arms back by the wrists and finds her rhythm, slow and long, hips slapping your welts on every stroke, the strap dragging over the spot inside that makes your thighs jump."
+          },
+          {
+            "who": "faralda",
+            "text": "You wanted it like I meant it. This is me meaning it.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==1"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Good. Now keep those hips still while I move mine.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==2"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Still begging? Good. Don't stop on my account.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==3"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "You're clenching. Don't. A mage who comes when she's fucked hard is a mage who casts when she's frightened."
+          },
+          {
+            "who": "player",
+            "text": "Then stop fucking me like that, Professor. I can't think with your cock in my cunt."
+          },
+          {
+            "who": "player",
+            "text": "*She does it harder. Of course she does it harder.*"
+          }
+        ]
+      },
+      "control": {
+        "scene": "OARE_HoldingArmsStandingBack",
+        "fallback": "OStim2PStandingCloseFF",
+        "speed": 3,
+        "excitement": {
+          "player": 85
+        },
+        "prompt": "What proves control?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She catches the back of your neck and bends you lower, nearly double, and fucks you deep and fast right up to the edge. Your cunt clenches on every stroke, slick running down your thighs."
+          },
+          {
+            "who": "player",
+            "text": "Gods, deeper... I can't come like this, Faralda, I can't..."
+          },
+          {
+            "who": "faralda",
+            "text": "You can. You won't. Not until you've answered. How do I know you control a spell once it's started?"
+          },
+          {
+            "who": "player",
+            "text": "*One more good thrust and I'm gone. Answer. Answer her.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "I can stop it myself",
+            "next": "answer"
+          },
+          {
+            "text": "I make my opponent stop",
+            "next": "dismissed",
+            "sets": {
+              "osvg.col.retake.wrong": "+1"
+            },
+            "requires": {
+              "flags": {
+                "osvg.col.retake.wrong": "==0"
+              }
+            }
+          },
+          {
+            "text": "I make my opponent stop",
+            "next": "two-wrong",
+            "sets": {
+              "osvg.col.retake.wrong": "+1"
+            },
+            "requires": {
+              "flags": {
+                "osvg.col.retake.wrong": ">=1"
+              }
+            }
+          }
+        ]
+      },
+      "answer": {
+        "noBack": true,
+        "next": [
+          {
+            "beat": "answered-marked",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==3"
+              }
+            }
+          },
+          {
+            "beat": "answered-marked",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.wrong": ">=1"
+              }
+            }
+          },
+          {
+            "beat": "answered"
+          }
+        ],
+        "say": [
+          {
+            "who": "player",
+            "text": "If I can't stop casting when I choose, I'm the one being controlled."
+          },
+          {
+            "who": "faralda",
+            "text": "Correct. And you fought me for every inch. Interesting.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==1"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Correct. Obedient and awake. That's rarer than you'd think.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==2"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Correct. You begged so prettily. Pity I'm going to make you wait for it.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==3"
+              }
+            }
+          },
+          {
+            "who": "narrator",
+            "text": "She doesn't slow down. Every stroke squeezes a wet, helpless sound out of you."
+          }
+        ]
+      },
+      "answered": {
+        "scene": "OARE_RearCarryingSex",
+        "fallback": "OStim2PStandingCloseFF",
+        "sets": {
+          "osvg.col.retake.pending": 0,
+          "osvg.col.retake.result": 1,
+          "osvg.col.retake.welts": 0
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "faralda",
+            "text": "Now come. Untouched. On my cock."
+          },
+          {
+            "who": "narrator",
+            "text": "She hooks your knee up, lifts you half off the floor and fucks up into you, deep and fast, hitting the same spot on every stroke until something in you gives."
+          }
+        ],
+        "next": "answered-c"
+      },
+      "answered-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come without a finger on your clit, clamping down on the strap in hard, wet spasms, squirting down your thighs while she keeps thrusting through every one."
+          },
+          {
+            "who": "player",
+            "text": "*I've never come like that. I didn't know I could come like that.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Kneel and thank her",
+            "next": "kneel"
+          },
+          {
+            "text": "Wait to be dismissed",
+            "next": "wipe"
+          }
+        ],
+        "prompt": "She pulls out slowly, the strap glistening."
+      },
+      "kneel": {
+        "scene": "MNBVKneelingLicking2",
+        "fallback": "OStim2PStandingCloseFF",
+        "noBack": true,
+        "unequip": {
+          "faralda": "strapon"
+        },
+        "climax": {
+          "faralda": "allow"
+        },
+        "next": "kneel-2",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She unbuckles the strap and stands over you with her robes hiked, and you kneel. Her cunt is soaked from fucking you."
+          },
+          {
+            "who": "faralda",
+            "text": "Well? You know how to thank someone. Tongue. Deep."
+          },
+          {
+            "who": "player",
+            "text": "Gladly. I'll lick you till your knees go, Professor."
+          },
+          {
+            "who": "player",
+            "text": "*She's been dripping this whole time. Fucking me got her this wet.*"
+          }
+        ]
+      },
+      "kneel-2": {
+        "scene": "BillyyLcunn2-3",
+        "fallback": "OStim2PStandingCloseFF",
+        "climax": {
+          "faralda": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She pushes you down onto your knees and grinds on your face. You grip her hip to hold on, your other hand between your own legs."
+          },
+          {
+            "who": "faralda",
+            "text": "There. Harder. Earn the grade."
+          }
+        ],
+        "next": "kneel-2-c"
+      },
+      "kneel-2-c": {
+        "climax": {
+          "faralda": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Her cunt starts to pulse against your tongue. She sucks a breath through her teeth and bears down harder."
+          },
+          {
+            "who": "faralda",
+            "text": "Ah... there..."
+          },
+          {
+            "who": "narrator",
+            "text": "She starts to say \"Enough.\" Only the first syllable comes out. Two more slow grinds before she can finish the word."
+          },
+          {
+            "who": "narrator",
+            "text": "The College bell starts ringing through the walls before she's done grinding on your tongue."
+          }
+        ],
+        "next": "called"
+      },
+      "called": {
+        "scene": "OStim2PStandingCloseFF",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "faralda",
+            "text": "That's my first-years. Twenty of them, waiting for a demonstration."
+          },
+          {
+            "who": "narrator",
+            "text": "She does up her robes, tucks the ruler under her arm, and steps over you to the door."
+          },
+          {
+            "who": "faralda",
+            "text": "Credit entered. Stay on the floor until I've gone. They don't need to see your face."
+          },
+          {
+            "who": "player",
+            "text": "*She's going to teach twenty first-years with my spit still drying on her thighs. And I'll sit through supper on her welts.*"
+          }
+        ]
+      },
+      "wipe": {
+        "scene": "OARE_HugFromBehind",
+        "fallback": "OStim2PStandingCloseFF",
+        "noBack": true,
+        "next": "credit",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She wipes one side of the strap on the back of your thigh, turns it over and wipes the other."
+          },
+          {
+            "who": "faralda",
+            "text": "Look at the floor. That's yours."
+          },
+          {
+            "who": "player",
+            "text": "Next time, Professor, ask me harder questions."
+          },
+          {
+            "who": "faralda",
+            "text": "Next time I'll bring a bigger cock."
+          },
+          {
+            "who": "player",
+            "text": "*My thighs are soaked and still shaking, and I already want it again.*"
+          }
+        ]
+      },
+      "credit": {
+        "scene": "OARE_StandingHandOnHeadCuddle",
+        "fallback": "OStim2PStandingCloseFF",
+        "noBack": true,
+        "unequip": {
+          "faralda": "strapon"
+        },
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "faralda",
+            "text": "Credit entered."
+          },
+          {
+            "who": "narrator",
+            "text": "She pats your head, once, and goes back to her desk without looking round."
+          },
+          {
+            "who": "player",
+            "text": "*My ass is sore, my legs won't hold still, and she's already marking someone else's paper.*"
+          }
+        ]
+      },
+      "answered-marked": {
+        "scene": "OARE_StandingRearSexNoHands",
+        "fallback": "OStim2PStandingCloseFF",
+        "sets": {
+          "osvg.col.retake.pending": 0,
+          "osvg.col.retake.result": 1,
+          "osvg.col.retake.welts": 0
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "faralda",
+            "text": "One wrong answer tonight. This is what it costs.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.wrong": ">=1"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "You begged so well for it.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.wrong": "==0"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Come, then. I didn't say I'd make it nice."
+          }
+        ],
+        "next": "answered-marked-c"
+      },
+      "answered-marked-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She lets go of your arms and fucks you hands-free, three hard strokes, and on the third you start to come."
+          },
+          {
+            "who": "narrator",
+            "text": "She pulls out the instant it begins. You clench on nothing, gushing on empty air in weak, ruined spasms."
+          },
+          {
+            "who": "player",
+            "text": "No, don't... put it back in me, please..."
+          },
+          {
+            "who": "player",
+            "text": "*It's the most frustrating orgasm of my life. She timed it to the breath.*"
+          }
+        ],
+        "next": "marked-end"
+      },
+      "marked-end": {
+        "scene": "OStim2PStandingCloseFF",
+        "noBack": true,
+        "unequip": {
+          "faralda": "strapon"
+        },
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "faralda",
+            "text": "Enough. You've had enough for one night. Credit, with a mark beside it."
+          },
+          {
+            "who": "narrator",
+            "text": "She lays the ruler across your back a last time, gently, and leaves it there while she writes."
+          },
+          {
+            "who": "player",
+            "text": "*The welts will last a week. Every time I sit down, I'll pass this exam again.*"
+          }
+        ]
+      },
+      "two-wrong": {
+        "scene": "OARE_StandingRearSexNoHands",
+        "fallback": "OStim2PStandingCloseFF",
+        "excitement": {
+          "player": 80
+        },
+        "next": "dismissed",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She doesn't answer. She grips your hips and fucks you with long, punishing strokes until your knees shake and your cunt is aching."
+          },
+          {
+            "who": "faralda",
+            "text": "Two wrong. I'm not asking a third time. I'll waste this on you instead."
+          },
+          {
+            "who": "player",
+            "text": "Please, Professor... let me come, I'll take anything..."
+          },
+          {
+            "who": "player",
+            "text": "*I'm right at the edge and she knows it. She keeps me there, stroke after stroke, and doesn't let me tip.*"
+          }
+        ]
+      },
+      "dismissed": {
+        "scene": "OStim2PStandingCloseFF",
+        "noBack": true,
+        "sets": {
+          "osvg.col.retake.pending": 1,
+          "osvg.col.retake.dawns": 0,
+          "osvg.col.retake.result": 0,
+          "osvg.col.retake.welts": 1
+        },
+        "unequip": {
+          "faralda": "strapon"
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She pulls out all at once, leaving you empty and clenching and right at the edge."
+          },
+          {
+            "who": "faralda",
+            "text": "Wrong. All that shoving and nothing behind it. I'm bored of you.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==1"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Wrong. And dull. You do exactly what I say and still can't think. I'm bored of you.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==2"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Wrong. Begging isn't an answer. I'm bored of you.",
+            "requires": {
+              "flags": {
+                "osvg.col.retake.tone": "==3"
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "No credit. No finish. Dress over that and walk past the Hall of the Elements with it. Four days. We start with the ruler."
+          },
+          {
+            "who": "player",
+            "text": "*I'm so swollen it hurts, and she's already turned her back. Four days. I'm going to count every one.*"
+          }
+        ]
+      }
+    }
+  }
+}

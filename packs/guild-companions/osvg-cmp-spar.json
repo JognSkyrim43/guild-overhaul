@@ -1,0 +1,2719 @@
+{
+ "osvg-cmp-spar": {
+  "title": "Sparring",
+  "pairing": "MF",
+  "trigger": "quest",
+  "cast": {
+   "njada": {
+    "id": "Skyrim.esm|01A6D9"
+   }
+  },
+  "setup": {
+   "furniture": false,
+   "auto": false,
+   "positions": [
+    "player",
+    "njada"
+   ]
+  },
+  "requires": {
+   "where": {
+    "indoors": false
+   }
+  },
+  "start": "yard",
+  "sets": {
+   "osvg.cmp.spar.with": 1
+  },
+  "beats": {
+   "yard": {
+    "scene": "OCR_MF_StandingConversationLoop",
+    "fallback": "OStim2PStandingApartMF",
+    "sets": {
+     "osvg.cmp.spar.rival": 0,
+     "osvg.cmp.njada.spit": 0
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Midday in the training yard. Njada scrapes mud off her sword hilt with a thumbnail and spits in the dirt by your boot."
+     },
+     {
+      "who": "njada",
+      "text": "You fight like a farmer killing a chicken. All flapping."
+     },
+     {
+      "who": "narrator",
+      "text": "From the bench, Athis doesn't look up from his whetstone: \"Second round, then. Loser does whatever the winner says till sundown. I'll hold the coats.\""
+     },
+     {
+      "who": "njada",
+      "text": "Shut up, Athis. Nobody asked you. ...But fine. That."
+     },
+     {
+      "who": "njada",
+      "text": "Aela's teeth are still in you. Let's see if mine fit better.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.mark": 1
+       }
+      }
+     },
+     {
+      "who": "njada",
+      "text": "Heard you bit Aela. Try that on me and you'll be picking your teeth out of the grass.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.mark": 2
+       }
+      }
+     },
+     {
+      "who": "player",
+      "text": "*She's been looking at my arms since the first round. She wanted an excuse and Athis just handed her one.*"
+     }
+    ],
+    "next": "bout"
+   },
+   "bout": {
+    "scene": "OCR_MF_BasicIdle",
+    "fallback": "OStim2PStandingApartMF",
+    "excitement": {
+     "player": 5,
+     "njada": 10
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "First round's over. You stand in the dust facing each other, both blowing hard: a bruise coming up on your ribs where her jab landed, a heel-scrape down your shin. The porch has started to fill up."
+     },
+     {
+      "who": "njada",
+      "text": "Flapping. Told you. Chicken."
+     },
+     {
+      "who": "narrator",
+      "text": "Back there you caught her wrist once and twisted. For a breath you were chest to chest, her sweat on your arm, her breath hot on your jaw, and she didn't pull away as fast as she should have."
+     },
+     {
+      "who": "player",
+      "text": "You smell of iron and cheap mead, Njada."
+     },
+     {
+      "who": "njada",
+      "text": "And you smell of fear. Nice. Again."
+     },
+     {
+      "who": "player",
+      "text": "*She's grinning. She liked that grip. She liked it a lot.*"
+     }
+    ],
+    "next": "rule"
+   },
+   "rule": {
+    "scene": "OCR_MF_BasicIdle",
+    "fallback": "OStim2PStandingApartMF",
+    "climax": {
+     "player": "hold",
+     "njada": "hold"
+    },
+    "excitement": {
+     "player": 10,
+     "njada": 15
+    },
+    "say": [
+     {
+      "who": "njada",
+      "text": "Rules. Blades down. Hands only. First one with both knees in the dirt yields. Yields everything. Got it?"
+     },
+     {
+      "who": "player",
+      "text": "Everything?"
+     },
+     {
+      "who": "njada",
+      "text": "Mouth, cunt, arse, the lot. I don't do halves, whelp."
+     },
+     {
+      "who": "narrator",
+      "text": "She circles low, grinning, weight on the balls of her feet. She's quick and mean and she's done this a hundred times against a dark elf who never lets her win."
+     },
+     {
+      "who": "player",
+      "text": "*She's better than me. Fair, she takes me. Dirty, she never sees it coming.*"
+     }
+    ],
+    "prompt": "She's coming in.",
+    "choices": [
+     {
+      "text": "Fight dirty",
+      "next": "dirty",
+      "sets": {
+       "osvg.cmp.spar.won": 1,
+       "osvg.me.lead": "+1"
+      }
+     },
+     {
+      "text": "Fight fair",
+      "next": "fair",
+      "sets": {
+       "osvg.cmp.spar.won": 2,
+       "osvg.me.lead": "-1"
+      }
+     }
+    ]
+   },
+   "dirty": {
+    "noBack": true,
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes in fast. You kick a spray of sand into her face, she flinches, and you hook her ankle. She goes down hard on her hands and both knees in the dirt."
+     },
+     {
+      "who": "njada",
+      "text": "Sand! You threw sand, you rotten little..."
+     },
+     {
+      "who": "player",
+      "text": "Both knees, Njada. Yield."
+     },
+     {
+      "who": "narrator",
+      "text": "From the bench Athis laughs out loud, once, and claps slowly."
+     },
+     {
+      "who": "njada",
+      "text": "...Fine. I yield. Get on with it."
+     }
+    ],
+    "next": "win-mouth"
+   },
+   "win-mouth": {
+    "scene": "BillyyDogbj-2",
+    "fallback": "OStim2PKneelingBlowjobMF",
+    "undress": {
+     "player": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "player": 30,
+     "njada": 20
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You kneel in front of her and open your breeches. She's still on all fours, hair full of sand, glaring at your cock like it insulted her mother."
+     },
+     {
+      "who": "player",
+      "text": "Open your mouth. And mind the teeth."
+     },
+     {
+      "who": "njada",
+      "text": "Mind your own."
+     },
+     {
+      "who": "narrator",
+      "text": "Then she takes you in, rough, sucking hard and fast like she's trying to win this part too, spit slopping down your shaft into the dirt."
+     },
+     {
+      "who": "player",
+      "text": "*She's furious and she's wet. I can smell her from here.*"
+     }
+    ],
+    "next": "win-mouth2"
+   },
+   "win-mouth2": {
+    "scene": "BillyyDogbj-3",
+    "fallback": "OStim2PKneelingBlowjobMF",
+    "excitement": {
+     "player": 50,
+     "njada": 35
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Slower. You lost. You don't set the pace."
+     },
+     {
+      "who": "narrator",
+      "text": "You take her by the jaw and slide in slow until her lips meet your belly, and hold her there while she gags, then let her off."
+     },
+     {
+      "who": "njada",
+      "text": "Bastard. ...Again. Deeper. Choke me on it."
+     },
+     {
+      "who": "narrator",
+      "text": "You do. She moans round you this time, and her arse sways behind her like she can't help it."
+     },
+     {
+      "who": "player",
+      "text": "*Njada Stonearm, asking for more with her arse in the air. Athis is going to hear about this whether I tell him or not.*"
+     }
+    ],
+    "next": "win-anal"
+   },
+   "win-anal": {
+    "scene": "BillyyDoganal2-1",
+    "fallback": "OStim2PDoggyStyleMF",
+    "undress": {
+     "njada": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "njada": 45,
+     "player": 60
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You get behind her, drag her breeches down to her knees and spit on her arse. She looks back over her shoulder, eyes narrow."
+     },
+     {
+      "who": "njada",
+      "text": "Not there. ...Gods. Yes, there. Go slow or I'll kill you."
+     },
+     {
+      "who": "narrator",
+      "text": "You press the head of your cock to her tight little hole and lean in. It gives all at once and she hisses through her teeth as you slide into her arse."
+     },
+     {
+      "who": "njada",
+      "text": "Fuck, you're thick. Move. Move, damn you."
+     }
+    ],
+    "prompt": "Athis is watching from the bench.",
+    "choices": [
+     {
+      "text": "Bring up Athis",
+      "next": "win-rival",
+      "sets": {
+       "osvg.cmp.spar.rival": 1
+      }
+     },
+     {
+      "text": "Keep his name out of it",
+      "next": "win-private",
+      "sets": {
+       "osvg.cmp.spar.rival": 0
+      }
+     }
+    ]
+   },
+   "win-rival": {
+    "scene": "BillyyDoganal2-2",
+    "fallback": "OStim2PDoggyStyleMF",
+    "excitement": {
+     "njada": 75
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Look at the bench. Athis is watching you take it in the arse."
+     },
+     {
+      "who": "njada",
+      "text": "Let him. Let him see what he never had the balls to try."
+     },
+     {
+      "who": "narrator",
+      "text": "She shoves back onto you, each thrust slapping her arse against your hips, her fingers clawing the dirt."
+     },
+     {
+      "who": "njada",
+      "text": "You hear that, grey-skin? Your turn is never!"
+     },
+     {
+      "who": "player",
+      "text": "*She's using my cock to win their fight. I don't mind. Her arse grips me like a fist.*"
+     }
+    ],
+    "next": "win-come"
+   },
+   "win-private": {
+    "scene": "BillyyDoganal2-3",
+    "fallback": "OStim2PDoggyStyleMF",
+    "excitement": {
+     "njada": 75
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Forget him. It's you, me and your arse."
+     },
+     {
+      "who": "narrator",
+      "text": "You lean over her back, mouth by her ear, and fuck her slow and deep, one hand sliding under her to rub her clit."
+     },
+     {
+      "who": "njada",
+      "text": "Don't. Don't be nice, I hate nice... Fuck my arse like you mean it."
+     },
+     {
+      "who": "player",
+      "text": "I'm not being nice. I'm making you come with my cock in your arse. That's different."
+     },
+     {
+      "who": "narrator",
+      "text": "Her breath breaks into ragged grunts. She stops talking."
+     },
+     {
+      "who": "player",
+      "text": "*No insults, no Athis. Just Njada shaking under me. I like her better like this.*"
+     }
+    ],
+    "next": "win-come"
+   },
+   "win-come": {
+    "scene": "BillyyDoganal2-4",
+    "fallback": "OStim2PDoggyStyleMF",
+    "noBack": true,
+    "climax": {
+     "njada": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You fuck her arse hard and deep, one hand on her hip, the other under her rubbing her clit, until she's shoving back onto every stroke."
+     },
+     {
+      "who": "njada",
+      "text": "Don't stop. Don't you fucking stop."
+     }
+    ],
+    "next": "win-come-c"
+   },
+   "win-come-c": {
+    "scene": "BillyyDoganal2-3",
+    "fallback": "OStim2PDoggyStyleMF",
+    "noBack": true,
+    "climax": {
+     "njada": "now",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes with your fingers on her clit, her arse clamping round your cock in hard spasms, a yell she muffles in her own forearm."
+     },
+     {
+      "who": "njada",
+      "text": "Fuck... fuck, your cock... Don't you dare go soft in me. Not yet."
+     }
+    ],
+    "next": "win-come-c2"
+   },
+   "win-come-c2": {
+    "noBack": true,
+    "climax": {
+     "njada": "hold",
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You hold her hips and empty into her arse in long pulses, until your come leaks out round your shaft."
+     },
+     {
+      "who": "njada",
+      "text": "...Get off. No. Wait. Not yet. Stay in my arse."
+     }
+    ],
+    "choices": [
+     {
+      "text": "Use the trip again",
+      "next": "win-again"
+     },
+     {
+      "text": "Let her go",
+      "next": "win-done"
+     }
+    ],
+    "prompt": "She's still on her knees in the dirt."
+   },
+   "win-again": {
+    "scene": "BillyyLayanal-2",
+    "fallback": "OStim2PProneMF",
+    "climax": {
+     "njada": "allow",
+     "player": "allow"
+    },
+    "excitement": {
+     "njada": 55,
+     "player": 50
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She tries to get up. You hook her ankle again, the same move, and she sprawls face down in the dirt with you on top of her."
+     },
+     {
+      "who": "njada",
+      "text": "Twice! The same trick twice!"
+     },
+     {
+      "who": "player",
+      "text": "It worked twice. Lie still."
+     },
+     {
+      "who": "narrator",
+      "text": "You slide back into her arse, slick with your come, and fuck her flat against the ground, her hips pinned under yours."
+     },
+     {
+      "who": "player",
+      "text": "*She's laughing into the dirt. Furious, and laughing.*"
+     }
+    ],
+    "next": "win-again2"
+   },
+   "win-again2": {
+    "scene": "BillyyLayanal-4",
+    "fallback": "OStim2PProneMF",
+    "climax": {
+     "njada": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "njada",
+      "text": "Harder, you sand-throwing coward. Make it worth losing twice for."
+     },
+     {
+      "who": "narrator",
+      "text": "You hook your forearm under her chin and pull her head back off the dirt. You give it to her hard and short."
+     }
+    ],
+    "next": "win-again2-c"
+   },
+   "win-again2-c": {
+    "scene": "BillyyLayanal-3",
+    "fallback": "OStim2PProneMF",
+    "noBack": true,
+    "climax": {
+     "njada": "now",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You let go of her throat. She drops her face to the dirt and comes again, arse fluttering round you, swearing into the ground."
+     },
+     {
+      "who": "njada",
+      "text": "Bastard... gods... bastard."
+     },
+     {
+      "who": "narrator",
+      "text": "You keep up the long strokes, almost all the way out and back in, until she's limp under you."
+     }
+    ],
+    "next": "win-again2-c2"
+   },
+   "win-again2-c2": {
+    "noBack": true,
+    "climax": {
+     "njada": "hold",
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come in her with her name between your teeth, buried to the root."
+     },
+     {
+      "who": "narrator",
+      "text": "You pump into her in hard jerks, your weight pinning her flat, until there's nothing left and you're both slick with sweat and dirt."
+     },
+     {
+      "who": "njada",
+      "text": "...Fine. Fine! You win. Don't tell Athis I said that."
+     }
+    ],
+    "next": "after"
+   },
+   "win-done": {
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You pull out. She rolls over in the dirt, breeches round her knees, come trickling down the backs of her thighs, and stares at the sky."
+     },
+     {
+      "who": "njada",
+      "text": "Sand. I lost to sand."
+     },
+     {
+      "who": "player",
+      "text": "You lost to me."
+     },
+     {
+      "who": "njada",
+      "text": "...Next time I bring a bucket of it."
+     }
+    ],
+    "next": "after"
+   },
+   "fair": {
+    "noBack": true,
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You fight it straight. Feint, guard, step. She's faster. She lets you think the left is open, ducks under your arm and sweeps both your legs at once. You land on your knees, then on your back."
+     },
+     {
+      "who": "njada",
+      "text": "Both knees. Saw them. Athis saw them. Yield."
+     },
+     {
+      "who": "player",
+      "text": "...I yield."
+     },
+     {
+      "who": "njada",
+      "text": "Good. Now lie there and don't move till I say."
+     }
+    ],
+    "next": "loss-face"
+   },
+   "loss-face": {
+    "scene": "BillyyFacesitcunn2-1",
+    "fallback": "OStim2PLyingCunnilingusMF",
+    "undress": {
+     "njada": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "njada": 30,
+     "player": 30
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She kicks her breeches off, straddles your head facing your feet, and sits down on your face."
+     },
+     {
+      "who": "njada",
+      "text": "Tongue out. Don't make me ask twice."
+     },
+     {
+      "who": "narrator",
+      "text": "Her cunt is hot and wet and she grinds it on your mouth without mercy, smearing herself over your lips and nose."
+     },
+     {
+      "who": "player",
+      "text": "Gods, you're soaked. Grind it on my tongue."
+     },
+     {
+      "who": "player",
+      "text": "*I can barely breathe and all I can see is her arse, and my cock's never been harder in my life.*"
+     }
+    ],
+    "next": "loss-spit"
+   },
+   "loss-spit": {
+    "scene": "BillyyFacesitcunn2-2",
+    "fallback": "OStim2PLyingCunnilingusMF",
+    "undress": {
+     "player": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "njada": 50
+    },
+    "sets": {
+     "osvg.cmp.njada.spit": 1
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She leans forward, pulls your breeches open and looks at your cock standing up for her. Then she spits on it: a long, deliberate gob that runs down the shaft."
+     },
+     {
+      "who": "njada",
+      "text": "That's all you get. Spit. Earn the rest."
+     },
+     {
+      "who": "player",
+      "text": "Then sit on my cock and let me earn it."
+     },
+     {
+      "who": "narrator",
+      "text": "She rides your face harder, fingers on your head to hold it where she wants it, her clit rolling over your tongue."
+     },
+     {
+      "who": "njada",
+      "text": "Talk to me, whelp. Tell me how I taste. Oh, wait. You can't."
+     }
+    ],
+    "prompt": "She lifts off your mouth for one breath.",
+    "choices": [
+     {
+      "text": "Mouth off about Athis",
+      "next": "loss-rival",
+      "sets": {
+       "osvg.cmp.spar.rival": 1
+      }
+     },
+     {
+      "text": "Keep his name out of it",
+      "next": "loss-quiet",
+      "sets": {
+       "osvg.cmp.spar.rival": 0
+      }
+     }
+    ]
+   },
+   "loss-rival": {
+    "scene": "BillyyFacesitcunn2-4",
+    "fallback": "OStim2PLyingCunnilingusMF",
+    "excitement": {
+     "njada": 70
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Athis is watching you sit on me. Bet he's jealous. Bet he'd lick you better."
+     },
+     {
+      "who": "njada",
+      "text": "Oh, you little..."
+     },
+     {
+      "who": "narrator",
+      "text": "She sits back down harder, cutting you off, grinding until your teeth click on her, but she's laughing and her cunt is gushing on your chin."
+     },
+     {
+      "who": "njada",
+      "text": "Say his name again and I'll smother you. ...Say it again."
+     },
+     {
+      "who": "player",
+      "text": "*She asked. She's riding my face harder because I said it.*"
+     }
+    ],
+    "next": "loss-ride"
+   },
+   "loss-quiet": {
+    "scene": "BillyyFacesitcunn2-3",
+    "fallback": "OStim2PLyingCunnilingusMF",
+    "excitement": {
+     "njada": 60
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You say nothing. You lick, obedient, flat and steady, exactly where she put you."
+     },
+     {
+      "who": "njada",
+      "text": "That's it? No smart mouth? ...Fine. Then you don't get one either."
+     },
+     {
+      "who": "narrator",
+      "text": "She grinds down until you can't breathe, holds it, lifts for half a breath, grinds again. Her spit's drying on your cock, and every time it twitches she laughs."
+     },
+     {
+      "who": "njada",
+      "text": "Good dogs don't bark. Good dogs don't come either."
+     },
+     {
+      "who": "player",
+      "text": "*I could say something. I could bite. I lie there and take it, and I hate how hard that makes me.*"
+     }
+    ],
+    "next": "loss-bored"
+   },
+   "loss-ride": {
+    "scene": "BillyyCrabunder-2",
+    "fallback": "OStim2PReverseCowgirlMF",
+    "excitement": {
+     "player": 60,
+     "njada": 80
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She swings round, squats over your hips with her back to you, grabs your spit-wet cock and sits on it."
+     },
+     {
+      "who": "njada",
+      "text": "Watch my arse while I ride you. That's all you're allowed to do."
+     },
+     {
+      "who": "narrator",
+      "text": "She bounces on you hard, her cunt slapping down wet, then grinds in circles, leaning back on your arms while your hands steer her waist."
+     },
+     {
+      "who": "player",
+      "text": "Njada, your cunt's squeezing me like a fist."
+     },
+     {
+      "who": "njada",
+      "text": "Don't you come before me. I'll know."
+     }
+    ],
+    "next": "loss-ride-come"
+   },
+   "loss-ride-come": {
+    "scene": "BillyyCrabunder-4",
+    "fallback": "OStim2PReverseCowgirlMF",
+    "noBack": true,
+    "climax": {
+     "njada": "now",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She comes with a shout that turns heads on the porch, clamping down on you, thighs shaking."
+     },
+     {
+      "who": "njada",
+      "text": "Now. In me. Go on."
+     }
+    ],
+    "next": "loss-ride-come-c"
+   },
+   "loss-ride-come-c": {
+    "noBack": true,
+    "climax": {
+     "njada": "hold",
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come at once, bucking up into her while she grinds out every pulse leaning back on her hands either side of you, head thrown back."
+     },
+     {
+      "who": "narrator",
+      "text": "She stays on you, grinding slower and slower, until you're too sensitive to breathe."
+     },
+     {
+      "who": "njada",
+      "text": "Hah. Not bad. You talk back, and you lick like you mean it. Tomorrow. Same rules."
+     }
+    ],
+    "next": "after"
+   },
+   "loss-bored": {
+    "scene": "OARE_MaleLyingHJ",
+    "fallback": "OStim2PStandingApartHandjobMF",
+    "noBack": true,
+    "climax": {
+     "njada": "hold",
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "She climbs off your face, wipes her cunt on your shirt, kneels beside you and grabs your cock in a rough wet fist."
+     },
+     {
+      "who": "njada",
+      "text": "Quiet whelp. Let's find out how quiet."
+     },
+     {
+      "who": "narrator",
+      "text": "She pumps you fast and mean until your hips leave the dirt and your balls pull up tight, then stops dead and squeezes the root till it hurts. Again. A third time, grinning at the noise you finally make."
+     },
+     {
+      "who": "player",
+      "text": "Fuck... Njada, please, let me come."
+     },
+     {
+      "who": "njada",
+      "text": "Oh, now there's a voice. Too late. Your cock's crying all over my fingers and it still doesn't get to."
+     },
+     {
+      "who": "narrator",
+      "text": "She lets go with you purple and drooling on your own belly, buckles your wrists to the practice dummy's post with your own belt, and stretches, still bare from the waist down."
+     },
+     {
+      "who": "njada",
+      "text": "Athis can untie you. Or not."
+     },
+     {
+      "who": "player",
+      "text": "*Hard as iron, belted to a dummy in the middle of the yard. She never once looked at my face.*"
+     }
+    ],
+    "next": "after"
+   },
+   "after": {
+    "scene": "OCR_MF_StandingConversationLoop",
+    "fallback": "OStim2PStandingApartMF",
+    "noBack": true,
+    "dress": "all",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Athis comes over with the coats. He looks at the dirt ground into Njada's knees, then at the dirt on yours, and his face goes very still."
+     },
+     {
+      "who": "narrator",
+      "text": "\"Grey-skin, was it,\" he says quietly. Njada smirks at him. He drops her coat in the mud on his way past.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.spar.won": 1,
+        "osvg.cmp.spar.rival": 1
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "\"I didn't hear her shout once,\" Athis says. \"Strange. She always shouts.\" He tries to make it a joke and it comes out as something else.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.spar.won": 1,
+        "osvg.cmp.spar.rival": 0
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "\"You told her I'd lick better,\" Athis says. \"Brave. True, but brave.\"",
+      "requires": {
+       "flags": {
+        "osvg.cmp.spar.won": 2,
+        "osvg.cmp.spar.rival": 1
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Athis looks at you belted to the dummy, still hard in the dust, takes a very long time over the buckle, and says nothing at all, which is worse.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.spar.won": 2,
+        "osvg.cmp.spar.rival": 0
+       }
+      }
+     },
+     {
+      "who": "njada",
+      "text": "Sand, Athis. He threw sand. Tell the whole hall.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.spar.won": 1
+       }
+      }
+     },
+     {
+      "who": "njada",
+      "text": "Same time tomorrow, whelp. Bring your tongue.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.spar.won": 2,
+        "osvg.cmp.spar.rival": 1
+       }
+      }
+     },
+     {
+      "who": "njada",
+      "text": "Don't bother tomorrow. Practise talking first.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.spar.won": 2,
+        "osvg.cmp.spar.rival": 0
+       }
+      }
+     },
+     {
+      "who": "player",
+      "text": "*At supper one of them will be jealous and the other one smug, and I have no idea which.*"
+     }
+    ],
+    "end": true
+   }
+  }
+ },
+ "osvg-cmp-spar-athis": {
+  "title": "Sparring with Athis",
+  "pairing": "MF",
+  "trigger": "quest",
+  "cast": {
+   "athis": {
+    "id": "Skyrim.esm|01A6D5"
+   }
+  },
+  "setup": {
+   "furniture": false,
+   "auto": false,
+   "positions": [
+    "athis",
+    "player"
+   ]
+  },
+  "requires": {
+   "where": {
+    "indoors": false
+   }
+  },
+  "start": "yard",
+  "sets": {
+   "osvg.cmp.spar.with": 2
+  },
+  "beats": {
+   "yard": {
+    "scene": "OCR_MF_StandingConversationLoop",
+    "fallback": "OStim2PStandingApartMF",
+    "sets": {
+     "osvg.cmp.spar.rival": 0
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Afternoon. Njada stomps off the training yard sucking a split knuckle. Athis sits on the bench wiping his blade, and watches you the way he watches a bad parry."
+     },
+     {
+      "who": "athis",
+      "text": "You beat her once by accident. Want to find out if you can do it on purpose? Second round. You and me."
+     },
+     {
+      "who": "athis",
+      "text": "Stakes: loser does what the winner says, all of it, until the braziers are lit. I'm feeling generous, so you may say no."
+     },
+     {
+      "who": "athis",
+      "text": "Vilkas's teeth, I see. Lovely work. I'll try not to cover them.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.mark": 3
+       }
+      }
+     },
+     {
+      "who": "player",
+      "text": "*He's been staring at my mouth for three rounds. Generous my arse.*"
+     }
+    ],
+    "next": "bout"
+   },
+   "bout": {
+    "scene": "OCR_MF_BasicIdle",
+    "fallback": "OStim2PStandingApartMF",
+    "excitement": {
+     "player": 10,
+     "athis": 10
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "First round's done. He never attacked once. Every time you came in he was simply somewhere else, tapping your hip, your shoulder, your arse with the flat as you went past."
+     },
+     {
+      "who": "athis",
+      "text": "That's three. In a real fight you'd be bleeding from three places."
+     },
+     {
+      "who": "player",
+      "text": "In a real fight I wouldn't be wearing this little."
+     },
+     {
+      "who": "narrator",
+      "text": "He laughs, and in the second he's laughing you step in and press against him, chest to chest. He's hard under his practice leathers. He doesn't step back."
+     },
+     {
+      "who": "athis",
+      "text": "...Well. Now you know something about me."
+     },
+     {
+      "who": "player",
+      "text": "*Oh, I knew. Now he knows I know.*"
+     }
+    ],
+    "next": "rule"
+   },
+   "rule": {
+    "scene": "OCR_MF_BasicIdle",
+    "fallback": "OStim2PStandingApartMF",
+    "climax": {
+     "player": "hold",
+     "athis": "hold"
+    },
+    "excitement": {
+     "player": 10,
+     "athis": 15
+    },
+    "say": [
+     {
+      "who": "athis",
+      "text": "Rule: both knees on the ground and you've yielded. Practice blades. Elbows allowed. Teeth not."
+     },
+     {
+      "who": "player",
+      "text": "And if I win?"
+     },
+     {
+      "who": "athis",
+      "text": "Then I'm yours till sundown. Do something interesting with me. Njada never does."
+     },
+     {
+      "who": "player",
+      "text": "*He's taller, longer in the arm and twice as patient. Fair, he takes me apart. Dirty, he doesn't expect it from a woman who smiles at him.*"
+     }
+    ],
+    "prompt": "He lifts his practice blade.",
+    "choices": [
+     {
+      "text": "Fight dirty",
+      "next": "dirty",
+      "sets": {
+       "osvg.cmp.spar.won": 1,
+       "osvg.me.lead": "+1"
+      }
+     },
+     {
+      "text": "Fight fair",
+      "next": "fair",
+      "sets": {
+       "osvg.cmp.spar.won": 2,
+       "osvg.me.lead": "-1"
+      }
+     }
+    ]
+   },
+   "dirty": {
+    "noBack": true,
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He's good, all reach and patience. So you don't fence. You drop your blade, step inside his guard and drive a knee somewhere no rule would allow. He folds onto both knees with a wheeze."
+     },
+     {
+      "who": "athis",
+      "text": "That's... not... an elbow."
+     },
+     {
+      "who": "player",
+      "text": "Both knees, Athis."
+     },
+     {
+      "who": "athis",
+      "text": "...Yes. I see them. Well? What does the winner want?"
+     }
+    ],
+    "next": "win-lick"
+   },
+   "win-lick": {
+    "scene": "BillyyStandcunn-2",
+    "fallback": "OStim2PStandingCunnilingusMF",
+    "undress": {
+     "player": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "player": 30,
+     "athis": 25
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "You're already on your knees. Stay there. Behind me."
+     },
+     {
+      "who": "narrator",
+      "text": "You push your breeches down, turn and bend forward with your hands on your thighs. He kneels behind you, parts you with his thumbs and licks you, cunt to clit, slow."
+     },
+     {
+      "who": "athis",
+      "text": "You taste of the fight. Iron and spite."
+     },
+     {
+      "who": "player",
+      "text": "Less wit. More tongue. I won, remember?"
+     },
+     {
+      "who": "player",
+      "text": "*Grey hands on my arse, his tongue pushing into me. If Njada walks back out now she'll kill us both. Good.*"
+     }
+    ],
+    "next": "win-lick2"
+   },
+   "win-lick2": {
+    "scene": "BillyyStandcunn-4",
+    "fallback": "OStim2PStandingCunnilingusMF",
+    "excitement": {
+     "player": 55
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You reach back, take a fistful of his hair and grind back on his face. His tongue fucks into you and his nose is pressed against your arse."
+     },
+     {
+      "who": "athis",
+      "text": "Mmh. Bossy."
+     },
+     {
+      "who": "athis",
+      "text": "You're dripping down my chin. Njada never tasted like this."
+     },
+     {
+      "who": "player",
+      "text": "Suck my clit. Now. ...Yes. Like that, you smug bastard."
+     },
+     {
+      "who": "narrator",
+      "text": "He does, lips sealed round it, sucking in pulses until your knees start to shake."
+     }
+    ],
+    "next": "win-ride"
+   },
+   "win-ride": {
+    "scene": "BillyyCowgirl1-1",
+    "fallback": "OStim2PStandingBehindFuckMF",
+    "undress": {
+     "athis": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "athis": 40,
+     "player": 60
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You push him onto his back in the grass, rip his breeches open and climb on. His cock is long and dark and already wet at the tip. You brace both hands on his ribs and lower yourself onto it with a groan."
+     },
+     {
+      "who": "athis",
+      "text": "Oh. Well. This is a better loss than most. You're soaked. You've been wet since the knee, haven't you?"
+     },
+     {
+      "who": "player",
+      "text": "Shut up and keep still. I'm riding you, not the other way round."
+     },
+     {
+      "who": "player",
+      "text": "*Every slow inch of him drags through me. His grey belly's shining with me already.*"
+     }
+    ],
+    "prompt": "He's smirking up at you.",
+    "choices": [
+     {
+      "text": "Bring up Njada",
+      "next": "win-rival",
+      "sets": {
+       "osvg.cmp.spar.rival": 1
+      }
+     },
+     {
+      "text": "Keep her name out of it",
+      "next": "win-private",
+      "sets": {
+       "osvg.cmp.spar.rival": 0
+      }
+     }
+    ]
+   },
+   "win-rival": {
+    "scene": "BillyyCowgirl1-4",
+    "fallback": "OStim2PStandingBehindFuckMF",
+    "excitement": {
+     "athis": 75,
+     "player": 75
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Does Njada know you get this hard for losing?"
+     },
+     {
+      "who": "athis",
+      "text": "Njada knows nothing. Njada has never once won like that."
+     },
+     {
+      "who": "narrator",
+      "text": "You ride him faster, slamming down, and every time you say her name his cock jerks inside you and his hands clamp on your waist."
+     },
+     {
+      "who": "player",
+      "text": "Njada. Njada. You like it when I say it."
+     },
+     {
+      "who": "athis",
+      "text": "Ride it harder. Make me come in that greedy cunt and I'll tell her nothing."
+     },
+     {
+      "who": "player",
+      "text": "*I could make him come just by saying her name. I'm going to make him wait instead.*"
+     }
+    ],
+    "next": "win-come"
+   },
+   "win-private": {
+    "scene": "BillyyCggrind-3",
+    "fallback": "OStim2PStandingBehindFuckMF",
+    "excitement": {
+     "athis": 75,
+     "player": 75
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Forget her. You're under me. Look at me."
+     },
+     {
+      "who": "narrator",
+      "text": "He does. The smirk slips. For a moment he looks like a man who's been lonely a long time in a hall full of people."
+     },
+     {
+      "who": "narrator",
+      "text": "You rock on him in long hard grinds, your clit dragging on him every stroke, and he puts one hand behind his head and just watches you use him."
+     },
+     {
+      "who": "athis",
+      "text": "Gods. Your cunt's sucking at me. Keep doing that and I'll beg."
+     },
+     {
+      "who": "athis",
+      "text": "...That's unfair. That's a dirty move too."
+     },
+     {
+      "who": "player",
+      "text": "*His cock's throbbing in me every time I roll my hips. He hasn't made a joke in a whole minute.*"
+     }
+    ],
+    "next": "win-come"
+   },
+   "win-come": {
+    "scene": "BillyyCg2squatt2-3",
+    "fallback": "OStim2PCowgirlMF",
+    "noBack": true,
+    "climax": {
+     "player": "now",
+     "athis": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come grinding down on him, your cunt clenching in hard waves round his cock, hands braced on your knees, while he lies there with his hands behind his head and lets you."
+     },
+     {
+      "who": "athis",
+      "text": "May I... gods... may I..."
+     },
+     {
+      "who": "player",
+      "text": "Yes. In me."
+     }
+    ],
+    "next": "win-come-c"
+   },
+   "win-come-c": {
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "athis": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He comes with a hiss, pulsing deep inside you, his whole body arching off the grass."
+     },
+     {
+      "who": "athis",
+      "text": "...Oh. Oh, gods. Thank you."
+     },
+     {
+      "who": "narrator",
+      "text": "He lies there under you with his hands still behind his head, cock twitching in you, looking up at you like you've hung both moons."
+     }
+    ],
+    "choices": [
+     {
+      "text": "Use the move again",
+      "next": "win-again"
+     },
+     {
+      "text": "Let him go",
+      "next": "win-done"
+     }
+    ],
+    "prompt": "The braziers aren't lit yet."
+   },
+   "win-again": {
+    "scene": "BillyyRevlotus2-2",
+    "fallback": "OStim2PReverseCowgirlMF",
+    "climax": {
+     "player": "allow",
+     "athis": "allow"
+    },
+    "excitement": {
+     "player": 50,
+     "athis": 45
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He sits up to catch his breath. You turn round, straddle his lap facing away and sink back onto him while he's still half hard."
+     },
+     {
+      "who": "player",
+      "text": "Same rules. You're mine till the braziers."
+     },
+     {
+      "who": "athis",
+      "text": "It's an hour to sundown."
+     },
+     {
+      "who": "player",
+      "text": "Then you'd better be hard in a minute."
+     },
+     {
+      "who": "narrator",
+      "text": "He is. You grip his wrists while he lifts and drops you on his cock, bouncing you in his lap."
+     }
+    ],
+    "next": "win-again2"
+   },
+   "win-again2": {
+    "scene": "BillyyRevlotus2-3",
+    "fallback": "OStim2PReverseCowgirlMF",
+    "climax": {
+     "player": "hold",
+     "athis": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "His hands close on your breasts from behind and he lifts and drops you on his cock, faster, your thighs shaking."
+     },
+     {
+      "who": "athis",
+      "text": "Come on me. Let them hear it across the yard."
+     }
+    ],
+    "next": "win-again2-c"
+   },
+   "win-again2-c": {
+    "noBack": true,
+    "climax": {
+     "player": "now",
+     "athis": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come a second time on his cock, grinding in circles, your cry carrying across the yard."
+     },
+     {
+      "who": "player",
+      "text": "Athis... gods, Athis, don't let go..."
+     },
+     {
+      "who": "narrator",
+      "text": "His fingers pinch your nipples on every pulse, and you sag back against his chest."
+     }
+    ],
+    "next": "win-again2-c2"
+   },
+   "win-again2-c2": {
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "athis": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He follows with his face in your hair and your hand on the back of his head."
+     },
+     {
+      "who": "athis",
+      "text": "I yield. Again. Officially."
+     },
+     {
+      "who": "player",
+      "text": "*Athis, yielding twice in an afternoon. Njada will never believe it.*"
+     }
+    ],
+    "next": "after"
+   },
+   "win-done": {
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You climb off and leave him lying in the grass with his cock wet and his breeches round his knees."
+     },
+     {
+      "who": "athis",
+      "text": "That's it? You won, and that's all?"
+     },
+     {
+      "who": "player",
+      "text": "That's all today. I'll think of something worse for next time."
+     }
+    ],
+    "next": "after"
+   },
+   "fair": {
+    "noBack": true,
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You fight him straight. He gives you nothing: no openings, no mercy, the patience of a man who's been beaten by Njada for years and learned from every bout. He takes your legs with his and you land on both knees."
+     },
+     {
+      "who": "athis",
+      "text": "There. Clean. Not a grain of sand."
+     },
+     {
+      "who": "player",
+      "text": "Fine. I yield."
+     },
+     {
+      "who": "athis",
+      "text": "Then down you stay."
+     },
+     {
+      "who": "player",
+      "text": "*On my knees in the grass in front of a smug Dunmer, and I'm wet. Wonderful.*"
+     }
+    ],
+    "next": "loss-mouth"
+   },
+   "loss-mouth": {
+    "scene": "BillyyCkneelbj-2",
+    "fallback": "OStim2PKneelingBlowjobMF",
+    "undress": {
+     "athis": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "athis": 30,
+     "player": 20
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He stands over you, unbuckles your sword-belt, loops it twice round your wrists behind your back and cinches it. Then he opens his breeches. His cock bobs up an inch from your lips."
+     },
+     {
+      "who": "athis",
+      "text": "Loser's manners. Suck. Slowly. I want to enjoy winning."
+     },
+     {
+      "who": "narrator",
+      "text": "You take him into your mouth with your hands useless behind you and he groans, a hand on your head, rocking into you in slow deep strokes."
+     },
+     {
+      "who": "player",
+      "text": "*He tastes of salt and sweat. He's trembling, just a little. He wanted this badly and he'd rather die than say so.*"
+     }
+    ],
+    "next": "loss-mouth2"
+   },
+   "loss-mouth2": {
+    "scene": "BillyyCkneelbj-3",
+    "fallback": "OStim2PKneelingBlowjobMF",
+    "excitement": {
+     "athis": 50,
+     "player": 30
+    },
+    "say": [
+     {
+      "who": "athis",
+      "text": "Look up. There. That's the face I've been thinking about while Njada was punching me."
+     },
+     {
+      "who": "narrator",
+      "text": "He holds your head and fucks your mouth deeper, until you gag, then pulls out and rubs his wet cock across your lips."
+     },
+     {
+      "who": "player",
+      "text": "Is that all? You talk more than you fuck."
+     },
+     {
+      "who": "athis",
+      "text": "Oh, I'm about to fuck. On your side. In the grass."
+     }
+    ],
+    "next": "loss-anal"
+   },
+   "loss-anal": {
+    "scene": "BillyySpoona-1",
+    "fallback": "OStim2PSidewaysMF",
+    "undress": {
+     "player": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "player": 45,
+     "athis": 60
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He tugs the belt off your wrists and tosses it on the grass. \"You'll want your hands for clawing.\""
+     },
+     {
+      "who": "narrator",
+      "text": "He lays you on your side, lies down behind you and spits into his palm. His wet fingers find your arse and press in, one, then two, working you open."
+     },
+     {
+      "who": "athis",
+      "text": "Breathe out. I'm having your arse. Winner's right."
+     },
+     {
+      "who": "narrator",
+      "text": "Then his cock, slow and relentless, pushing into your arse inch by inch until his hips are flush against you."
+     },
+     {
+      "who": "player",
+      "text": "Fuck... you're so deep."
+     }
+    ],
+    "prompt": "He's buried to the hilt, waiting.",
+    "choices": [
+     {
+      "text": "Bring up Njada",
+      "next": "loss-rival",
+      "sets": {
+       "osvg.cmp.spar.rival": 1
+      }
+     },
+     {
+      "text": "Keep her name out of it",
+      "next": "loss-quiet",
+      "sets": {
+       "osvg.cmp.spar.rival": 0
+      }
+     }
+    ]
+   },
+   "loss-rival": {
+    "scene": "BillyySpoona-2",
+    "fallback": "OStim2PSidewaysMF",
+    "excitement": {
+     "player": 75,
+     "athis": 75
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Bet you wish I were Njada. Bet you think about her arse every night."
+     },
+     {
+      "who": "athis",
+      "text": "I think about her fist. Your arse is far kinder."
+     },
+     {
+      "who": "narrator",
+      "text": "He fucks you harder for it, short brutal strokes, his arm locked round your waist, his fingers spreading your cunt and rubbing your clit."
+     },
+     {
+      "who": "athis",
+      "text": "Say her name again. Go on. I'll make you scream it."
+     },
+     {
+      "who": "player",
+      "text": "*He's punishing me for it and I'm going to say it again the second I have breath.*"
+     }
+    ],
+    "next": "loss-rival-come"
+   },
+   "loss-quiet": {
+    "scene": "BillyySpoona-3",
+    "fallback": "OStim2PSidewaysMF",
+    "excitement": {
+     "player": 55,
+     "athis": 70
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You say nothing. You only push back against him and take it."
+     },
+     {
+      "who": "athis",
+      "text": "Silent. Hm. Interesting. Let's see how long that lasts with my cock in your arse."
+     },
+     {
+      "who": "narrator",
+      "text": "He fucks you slow, almost lazily, and his wet fingers slide down and start circling your clit, slower still."
+     },
+     {
+      "who": "player",
+      "text": "*His cock's stretching my arse and he's playing with me like a lute. I could break with one word. I don't say it.*"
+     }
+    ],
+    "next": "loss-quiet2"
+   },
+   "loss-quiet2": {
+    "scene": "BillyySpoona-2",
+    "fallback": "OStim2PSidewaysMF",
+    "excitement": {
+     "player": 80,
+     "athis": 80
+    },
+    "say": [
+     {
+      "who": "athis",
+      "text": "Still nothing? You're shaking. Your cunt's dripping over my knuckles and your arse is squeezing me like a fist. Say it."
+     },
+     {
+      "who": "narrator",
+      "text": "He grips your waist with one hand and fucks you harder, deep short strokes, two fingers of the other inside your cunt now, his thumb rolling your clit."
+     },
+     {
+      "who": "narrator",
+      "text": "You bite the grass. You bite your own wrist. He feels every clench and laughs, low, into your neck."
+     },
+     {
+      "who": "athis",
+      "text": "Njada screams at me with her fists. I'll make you scream with this. Go on."
+     },
+     {
+      "who": "player",
+      "text": "*Not a word. Not one. He's going to win anyway, and I want him to.*"
+     }
+    ],
+    "next": "loss-bored"
+   },
+   "loss-rival-come": {
+    "scene": "BillyySpoona-4",
+    "fallback": "OStim2PSidewaysMF",
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "athis": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He hikes your top thigh up on his arm and fucks your arse fast and short, his fingers on your clit."
+     },
+     {
+      "who": "athis",
+      "text": "Say her name again. I dare you."
+     }
+    ],
+    "next": "loss-rival-come-c"
+   },
+   "loss-rival-come-c": {
+    "scene": "BillyySpoona-3",
+    "fallback": "OStim2PSidewaysMF",
+    "noBack": true,
+    "climax": {
+     "player": "now",
+     "athis": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come with his cock deep in your arse, clenching so hard on him he swears in Dunmeris, his arms locked round your waist."
+     },
+     {
+      "who": "player",
+      "text": "Njada... no... Athis... fuck..."
+     },
+     {
+      "who": "narrator",
+      "text": "He keeps rocking, slow, his cock twitching in your arse, until the shaking stops."
+     }
+    ],
+    "next": "loss-rival-come-c2"
+   },
+   "loss-rival-come-c2": {
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "athis": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He follows, holding you tight against him, pumping into you in long pulses."
+     },
+     {
+      "who": "narrator",
+      "text": "You feel every throb of it deep in your arse, his hips jerking against you, his breath hot and broken on your neck."
+     },
+     {
+      "who": "athis",
+      "text": "Good bout. Tomorrow I'll let you have the sand."
+     }
+    ],
+    "next": "after"
+   },
+   "loss-bored": {
+    "scene": "BillyySpoona-4",
+    "fallback": "OStim2PSidewaysMF",
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "athis": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He hooks a hand under your top thigh, hauls it up and open, and fucks you fast and short and deep."
+     },
+     {
+      "who": "athis",
+      "text": "Still nothing? Then I'll fuck it out of you."
+     }
+    ],
+    "next": "loss-bored-c"
+   },
+   "loss-bored-c": {
+    "scene": "BillyySpoona-3",
+    "fallback": "OStim2PSidewaysMF",
+    "noBack": true,
+    "climax": {
+     "player": "now",
+     "athis": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "It breaks out of you all at once: his name, loud enough to carry to the porch, while your cunt spasms on his fingers and your arse clamps on his cock in long helpless pulses."
+     },
+     {
+      "who": "athis",
+      "text": "There it is. Gods, there it is."
+     }
+    ],
+    "next": "loss-bored-c2"
+   },
+   "loss-bored-c2": {
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "athis": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He comes on the sound, buried to the hilt, pumping into your arse, his teeth in your shoulder to keep his own noise in."
+     },
+     {
+      "who": "athis",
+      "text": "Silent. You lasted longer than she ever has. Tomorrow I'll find the word faster."
+     },
+     {
+      "who": "player",
+      "text": "*He won the fight and then he won the silence. My arse is full of him and I can still hear my own voice echoing off the hall.*"
+     }
+    ],
+    "next": "after"
+   },
+   "after": {
+    "scene": "OCR_MF_StandingConversationLoop",
+    "fallback": "OStim2PStandingApartMF",
+    "noBack": true,
+    "dress": "all",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Njada comes back out with her knuckle bandaged. She takes one look at the grass stains on Athis's knees, then on yours, and her face goes pale."
+     },
+     {
+      "who": "narrator",
+      "text": "Njada: \"You beat him? With what?\"",
+      "requires": {
+       "flags": {
+        "osvg.cmp.spar.won": 1
+       }
+      }
+     },
+     {
+      "who": "player",
+      "text": "A knee.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.spar.won": 1
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Njada: \"...I hate that I respect that.\"",
+      "requires": {
+       "flags": {
+        "osvg.cmp.spar.won": 1
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Njada: \"He beat you clean? He never beats me clean.\"",
+      "requires": {
+       "flags": {
+        "osvg.cmp.spar.won": 2
+       }
+      }
+     },
+     {
+      "who": "athis",
+      "text": "I never wanted to, with you.",
+      "requires": {
+       "flags": {
+        "osvg.cmp.spar.won": 2,
+        "osvg.cmp.spar.rival": 1
+       }
+      }
+     },
+     {
+      "who": "player",
+      "text": "*She heard her own name in that. They'll be at each other's throats for a week, and I'll be watching from the bench.*"
+     }
+    ],
+    "end": true
+   }
+  }
+ },
+ "osvg-cmp-spar-athis-mm": {
+  "versionOf": "osvg-cmp-spar-athis",
+  "pairing": "MM",
+  "setup": {
+   "furniture": false,
+   "auto": false,
+   "positions": [
+    "player",
+    "athis"
+   ]
+  },
+  "start": "yard",
+  "beats": {
+   "yard": {
+    "scene": "OCR_MF_StandingConversationLoop",
+    "fallback": "OStim2PStandingApartMM",
+    "sets": {
+     "osvg.cmp.spar.rival": 0
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Afternoon. Njada stomps off the training yard sucking a split knuckle. Athis stays on the bench wiping his blade, and watches you the way he watches a bad parry."
+     },
+     {
+      "who": "athis",
+      "text": "You beat her once by accident. Second round, you and me. Loser does what the winner says until the braziers are lit."
+     },
+     {
+      "who": "player",
+      "text": "You want me on my knees, Athis, you could just ask."
+     },
+     {
+      "who": "athis",
+      "text": "Where's the fun in asking? I want to earn it. Or watch you earn it."
+     },
+     {
+      "who": "player",
+      "text": "*He's said four words to me in a month and every one of them was aimed below my belt.*"
+     }
+    ],
+    "next": "bout"
+   },
+   "bout": {
+    "scene": "OCR_MF_BasicIdle",
+    "fallback": "OStim2PStandingApartMM",
+    "excitement": {
+     "player": 10,
+     "athis": 10
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "First round's done. He never attacked once. Every time you came in he was simply somewhere else, tapping your hip, your shoulder, your arse with the flat as you went past."
+     },
+     {
+      "who": "athis",
+      "text": "That's three. In a real fight you'd be bleeding from three places."
+     },
+     {
+      "who": "player",
+      "text": "You keep aiming for my arse, Athis."
+     },
+     {
+      "who": "narrator",
+      "text": "He laughs, and while he's laughing you step in close, chest to chest. You can feel his cock hard through his practice leathers. He doesn't step back. Neither do you."
+     },
+     {
+      "who": "athis",
+      "text": "...Well. Now you know something about me."
+     },
+     {
+      "who": "player",
+      "text": "*And he knows something about me. Mine's pressing right back against his.*"
+     }
+    ],
+    "next": "rule"
+   },
+   "rule": {
+    "scene": "OCR_MF_BasicIdle",
+    "fallback": "OStim2PStandingApartMM",
+    "climax": {
+     "player": "hold",
+     "athis": "hold"
+    },
+    "excitement": {
+     "player": 10,
+     "athis": 15
+    },
+    "say": [
+     {
+      "who": "athis",
+      "text": "Both knees down and you've yielded. Practice blades. Elbows yes, teeth no."
+     },
+     {
+      "who": "player",
+      "text": "And when I win?"
+     },
+     {
+      "who": "athis",
+      "text": "When. Listen to him. Then I'm yours till sundown, whelp."
+     },
+     {
+      "who": "player",
+      "text": "*He's longer in the arm and twice as patient. Fair, he takes me. Dirty, I take him.*"
+     }
+    ],
+    "prompt": "He lifts his practice blade.",
+    "choices": [
+     {
+      "text": "Fight dirty",
+      "next": "dirty",
+      "sets": {
+       "osvg.cmp.spar.won": 1,
+       "osvg.me.lead": "+1"
+      }
+     },
+     {
+      "text": "Fight fair",
+      "next": "fair",
+      "sets": {
+       "osvg.cmp.spar.won": 2,
+       "osvg.me.lead": "-1"
+      }
+     }
+    ]
+   },
+   "dirty": {
+    "noBack": true,
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You let him lunge, catch the blade on your bracer, and slam your shoulder into his chest while your heel takes his ankle. He lands on both knees with an outraged grunt."
+     },
+     {
+      "who": "athis",
+      "text": "Shoulder. That's not in the rules."
+     },
+     {
+      "who": "player",
+      "text": "Neither is crying about it. Knees, Athis."
+     },
+     {
+      "who": "athis",
+      "text": "...Fine. What does the winner want?"
+     }
+    ],
+    "next": "win-mouth"
+   },
+   "win-mouth": {
+    "scene": "OARE_FKneeling_FellatioHoldingLegs",
+    "fallback": "OStim2PKneelingLyingMM",
+    "undress": {
+     "player": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "player": 35,
+     "athis": 25
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "You're down there already. Open my belt. Use your mouth."
+     },
+     {
+      "who": "narrator",
+      "text": "He does it slowly, holding your eyes. Your cock springs free against his grey cheek and he takes it in without a word, lips stretched, hands gripping the backs of your thighs."
+     },
+     {
+      "who": "athis",
+      "text": "Mm. Thicker than you fight."
+     },
+     {
+      "who": "player",
+      "text": "Less talking. Suck."
+     },
+     {
+      "who": "player",
+      "text": "*Athis, sharp-tongued Athis, sucking my cock in the training yard with sand on his knees. His mouth's hot as a hearth.*"
+     }
+    ],
+    "next": "win-mouth2"
+   },
+   "win-mouth2": {
+    "scene": "OARE_KneelingTongueFellatio",
+    "fallback": "OStim2PKneelingLyingMM",
+    "excitement": {
+     "player": 55
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He pulls off and licks you from the root to the tip with the flat of his tongue, slow, then flicks it under the head until your knees lock."
+     },
+     {
+      "who": "athis",
+      "text": "There. Found it. You twitch like a nervous horse."
+     },
+     {
+      "who": "player",
+      "text": "Again. Then all the way down."
+     },
+     {
+      "who": "narrator",
+      "text": "He takes you all the way down, nose in your hair, and swallows round you once, deliberately."
+     }
+    ],
+    "next": "win-thighs"
+   },
+   "win-thighs": {
+    "scene": "OARE_ThighfuckFromBehind",
+    "fallback": "OStim2PStandingApartMM",
+    "undress": {
+     "athis": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "player": 60,
+     "athis": 55
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You haul him up, turn him round and pull his breeches down. His cock's hard and leaking. You spit in your hand, slick your own and push it between his thighs from behind, right under his balls."
+     },
+     {
+      "who": "player",
+      "text": "Squeeze. Tight. You lost, you work."
+     },
+     {
+      "who": "athis",
+      "text": "Oh, gods. That's... I can feel you dragging under my balls every time."
+     },
+     {
+      "who": "narrator",
+      "text": "He clamps his thighs and you fuck between them, your belly slapping his arse, your cock rubbing hard along the underside of his."
+     }
+    ],
+    "prompt": "He's gripping your arm across his chest.",
+    "choices": [
+     {
+      "text": "Bring up Njada",
+      "next": "win-rival",
+      "sets": {
+       "osvg.cmp.spar.rival": 1
+      }
+     },
+     {
+      "text": "Keep her name out of it",
+      "next": "win-private",
+      "sets": {
+       "osvg.cmp.spar.rival": 0
+      }
+     }
+    ]
+   },
+   "win-rival": {
+    "scene": "OARE_ButtjobFromBehind",
+    "fallback": "OStim2PStandingApartMM",
+    "excitement": {
+     "player": 80,
+     "athis": 80
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Does Njada know you squeal like this when you lose?"
+     },
+     {
+      "who": "athis",
+      "text": "If you tell her, I'll... Ah. Don't stop."
+     },
+     {
+      "who": "narrator",
+      "text": "At her name you let go of his chest, grab his hips in both hands and drag your cock up between his arse cheeks instead, slapping hard against him, and he braces and shoves back onto it, his breath coming in short sharp hisses."
+     },
+     {
+      "who": "player",
+      "text": "*Say Njada and he goes hard as a spear. That's a secret worth keeping. Or using.*"
+     }
+    ],
+    "next": "win-come"
+   },
+   "win-private": {
+    "scene": "OARE_ThighfuckFromBehind",
+    "fallback": "OStim2PStandingApartMM",
+    "excitement": {
+     "player": 80,
+     "athis": 80
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Forget her. It's me in your thighs. Say my name."
+     },
+     {
+      "who": "athis",
+      "text": "{player}. You... smug... {player}."
+     },
+     {
+      "who": "narrator",
+      "text": "You slow down and hold him close, your arm across his chest, fucking his thighs in long hot strokes while he leans back into you."
+     },
+     {
+      "who": "player",
+      "text": "*He's stopped joking. He's just breathing, and holding my arm like a rope.*"
+     }
+    ],
+    "next": "win-come"
+   },
+   "win-come": {
+    "scene": "OStim2PStandingButtjobMF",
+    "noBack": true,
+    "climax": {
+     "player": "now",
+     "athis": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You grind your cock up the cleft of his arse and come with a groan into his neck, spurting up his back and down between his cheeks, and keep thrusting till you're spent."
+     },
+     {
+      "who": "athis",
+      "text": "Gods. You're still going. Don't stop, I'm..."
+     }
+    ],
+    "next": "win-come-c"
+   },
+   "win-come-c": {
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "athis": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He comes a breath later in his own fist, cock jerking, splashing the grass, your come slick between his legs."
+     },
+     {
+      "who": "athis",
+      "text": "Your come's running down my arse. I'll be walking past her like this all afternoon."
+     },
+     {
+      "who": "athis",
+      "text": "...Fine. You win. I hate it."
+     }
+    ],
+    "choices": [
+     {
+      "text": "Use the move again",
+      "next": "win-again"
+     },
+     {
+      "text": "Let him go",
+      "next": "win-done"
+     }
+    ],
+    "prompt": "He hasn't moved out of your arms."
+   },
+   "win-again": {
+    "scene": "OARE_SittingFellatio",
+    "fallback": "OStim2PKneelingLyingMM",
+    "climax": {
+     "player": "allow"
+    },
+    "excitement": {
+     "player": 50
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You sit down on the bench and point at the dirt between your boots. He kneels there without being told twice."
+     },
+     {
+      "who": "player",
+      "text": "Clean me. Then get me hard again. Braziers aren't lit."
+     },
+     {
+      "who": "narrator",
+      "text": "He licks your softening cock clean of both of you, then sucks you slowly back to iron, his hand wrapped round the root."
+     },
+     {
+      "who": "athis",
+      "text": "Greedy."
+     }
+    ],
+    "next": "win-again2"
+   },
+   "win-again2": {
+    "scene": "OARE_SittingFellatio",
+    "fallback": "OStim2PKneelingLyingMM",
+    "climax": {
+     "player": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You hold his head and fuck his mouth in short deep strokes, his nose in your hair on every one."
+     },
+     {
+      "who": "player",
+      "text": "Take it. All of it."
+     }
+    ],
+    "next": "win-again2-c"
+   },
+   "win-again2-c": {
+    "noBack": true,
+    "climax": {
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You spill a second time, down his throat, holding him there till he swallows."
+     },
+     {
+      "who": "narrator",
+      "text": "He swallows again, and wipes his lip with his thumb, eyes on yours."
+     },
+     {
+      "who": "athis",
+      "text": "I yield. Twice. Officially. Tell no one."
+     }
+    ],
+    "next": "after"
+   },
+   "win-done": {
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You let go. He pulls his breeches up over the mess between his thighs and gives you a long look."
+     },
+     {
+      "who": "athis",
+      "text": "That's all? You had me till sundown."
+     },
+     {
+      "who": "player",
+      "text": "I'll save the rest. You'll think about it all evening."
+     }
+    ],
+    "next": "after"
+   },
+   "fair": {
+    "noBack": true,
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You fight him straight, and he takes you apart: patient, long-armed, never where you aim. He hooks your legs from under you and you land on both knees."
+     },
+     {
+      "who": "athis",
+      "text": "Clean. Not a shoulder in sight."
+     },
+     {
+      "who": "player",
+      "text": "Fine. I yield."
+     },
+     {
+      "who": "athis",
+      "text": "Then lie down. On your back. I've wanted to see your face from above for a month."
+     },
+     {
+      "who": "player",
+      "text": "A month? You never said a word."
+     },
+     {
+      "who": "athis",
+      "text": "I said plenty. With a sword. You weren't listening."
+     },
+     {
+      "who": "player",
+      "text": "*I'm flat on my back in the yard and the bastard is smiling down at me like he's already got my cock in his hand.*"
+     }
+    ],
+    "next": "loss-hand"
+   },
+   "loss-hand": {
+    "scene": "OARE_MaleLyingHJ",
+    "fallback": "OStim2PKneelingLyingMM",
+    "undress": {
+     "player": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "player": 40,
+     "athis": 30
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He pushes you flat, sits beside you and opens your breeches as if he's unwrapping something he won at dice. His long grey fingers close round your cock and stroke, slow, maddening."
+     },
+     {
+      "who": "athis",
+      "text": "Hard already. For me. Losing suits you."
+     },
+     {
+      "who": "narrator",
+      "text": "His other hand cups your balls and rolls them. Every time you push up into his fist he loosens it."
+     },
+     {
+      "who": "player",
+      "text": "*He's not going to let me finish. He's going to play with me till I'm begging, and then he'll decide.*"
+     }
+    ],
+    "next": "loss-hand2"
+   },
+   "loss-hand2": {
+    "scene": "OARE_MaleLyingHJ",
+    "fallback": "OStim2PKneelingLyingMM",
+    "excitement": {
+     "player": 65
+    },
+    "say": [
+     {
+      "who": "athis",
+      "text": "Close? Already? Shame."
+     },
+     {
+      "who": "narrator",
+      "text": "He stops, thumb pressed hard under the head until the edge slides away, then starts again, slower."
+     },
+     {
+      "who": "player",
+      "text": "You bastard. You absolute grey bastard. Stroke it properly."
+     },
+     {
+      "who": "athis",
+      "text": "Yes. Again, with feeling."
+     },
+     {
+      "who": "narrator",
+      "text": "He leans down until his breath is on your ear, still stroking, slow as treacle."
+     },
+     {
+      "who": "athis",
+      "text": "Your cock's leaking all over my fingers. Tell me who did that to you."
+     }
+    ],
+    "prompt": "He's waiting to see what you'll say.",
+    "choices": [
+     {
+      "text": "Bring up Njada",
+      "next": "loss-rival",
+      "sets": {
+       "osvg.cmp.spar.rival": 1
+      }
+     },
+     {
+      "text": "Keep her name out of it",
+      "next": "loss-quiet",
+      "sets": {
+       "osvg.cmp.spar.rival": 0
+      }
+     }
+    ]
+   },
+   "loss-rival": {
+    "scene": "OARE_MountedGrind",
+    "fallback": "OStim2PKneelingLyingMM",
+    "undress": {
+     "athis": [
+      "bottom"
+     ]
+    },
+    "excitement": {
+     "player": 80,
+     "athis": 70
+    },
+    "say": [
+     {
+      "who": "player",
+      "text": "Does Njada know you'd rather stroke a man than fight her?"
+     },
+     {
+      "who": "athis",
+      "text": "Oh, you'll pay for that."
+     },
+     {
+      "who": "narrator",
+      "text": "He drops his breeches, kneels over you and grinds his arse down along your cock, his own cock hard and slapping against your belly, rubbing the two of you together in long, dirty rolls."
+     },
+     {
+      "who": "athis",
+      "text": "Feel that? My cock dragging up the underside of yours, my arse riding your shaft. She'd break my nose for this. You're humping up into me like a dog."
+     },
+     {
+      "who": "player",
+      "text": "*He's right. My hips won't stay down. Every roll of his arse squeezes another drop out of me.*"
+     },
+     {
+      "who": "athis",
+      "text": "Say her name again. Go on. Every time, I press harder."
+     },
+     {
+      "who": "player",
+      "text": "Njada."
+     },
+     {
+      "who": "narrator",
+      "text": "He presses harder."
+     }
+    ],
+    "next": "loss-rival-mouth"
+   },
+   "loss-rival-mouth": {
+    "scene": "OARE_HJAndLicking",
+    "fallback": "OStim2PKneelingLyingMM",
+    "excitement": {
+     "player": 85,
+     "athis": 75
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He slides off you and down your side, grips your cock by the root and drags his tongue up the underside, slow, eyes on yours."
+     },
+     {
+      "who": "athis",
+      "text": "Say it again. Every time you do, I'll take more of you."
+     },
+     {
+      "who": "player",
+      "text": "Njada."
+     },
+     {
+      "who": "narrator",
+      "text": "He takes the head between his lips and sucks, hard, his fist pumping the wet down your shaft. You say it again, and he takes you deeper, and again, until your hips buck off the grass."
+     },
+     {
+      "who": "athis",
+      "text": "Gods, you're leaking down my chin. No. Not in my mouth. I want to watch you spill."
+     },
+     {
+      "who": "player",
+      "text": "*He's going to make me say her name till I can't remember mine.*"
+     }
+    ],
+    "next": "loss-rival-come"
+   },
+   "loss-rival-come": {
+    "scene": "OARE_MountedGrind",
+    "fallback": "OStim2PKneelingLyingMM",
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "athis": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He swings a knee back over you and grinds down."
+     },
+     {
+      "who": "narrator",
+      "text": "His cock drags up yours, slick with his own spit, and your hips jerk off the grass."
+     },
+     {
+      "who": "athis",
+      "text": "Now. Come for me. Show me the face."
+     }
+    ],
+    "next": "loss-rival-come-c"
+   },
+   "loss-rival-come-c": {
+    "noBack": true,
+    "climax": {
+     "player": "now",
+     "athis": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come at his word, spurting up between your bodies, his cock still rubbing along yours."
+     },
+     {
+      "who": "player",
+      "text": "Fuck... Athis..."
+     },
+     {
+      "who": "narrator",
+      "text": "He doesn't stop grinding while you spurt. He rides it out of you, slow and slick, until you're twitching and swearing under him."
+     }
+    ],
+    "next": "loss-rival-come-c2"
+   },
+   "loss-rival-come-c2": {
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "athis": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He jerks himself twice and comes across your belly, hot and messy."
+     },
+     {
+      "who": "athis",
+      "text": "Good bout. Tomorrow, I'll let you try the shoulder."
+     },
+     {
+      "who": "player",
+      "text": "*He's smearing it into my belly with two fingers like he's signing a contract. I'm going to lose to him on purpose. Often.*"
+     }
+    ],
+    "next": "after"
+   },
+   "loss-quiet": {
+    "scene": "OARE_HJAndLicking",
+    "fallback": "OStim2PKneelingLyingMM",
+    "noBack": true,
+    "climax": {
+     "player": "hold",
+     "athis": "hold"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You say nothing. You lie there and let him do as he likes."
+     },
+     {
+      "who": "athis",
+      "text": "Silent. Hm. Then I'll ask your cock instead. It's more honest."
+     },
+     {
+      "who": "narrator",
+      "text": "He stretches out on his side beside you, takes the root in his fist and licks the head, slow circles under the rim, a long wet drag up the vein, while his thumb works the slick down your shaft."
+     },
+     {
+      "who": "athis",
+      "text": "Leaking already. That's a yes. Say it with your mouth."
+     },
+     {
+      "who": "player",
+      "text": "*He wants me to fight him for it. I don't. I want to see what he does with a man who just takes it.*"
+     }
+    ],
+    "next": "loss-quiet2"
+   },
+   "loss-quiet2": {
+    "scene": "OARE_HJAndLicking",
+    "fallback": "OStim2PKneelingLyingMM",
+    "climax": {
+     "player": "hold",
+     "athis": "hold"
+    },
+    "excitement": {
+     "player": 90
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "He doesn't get bored. He gets patient. Every time you're close he stops, blows cool air on the wet head, waits, and starts again with his tongue."
+     },
+     {
+      "who": "athis",
+      "text": "Four times now. I can do this till the braziers. Can you?"
+     },
+     {
+      "who": "narrator",
+      "text": "On the fifth you swear at him, long and filthy, and he smiles round your cock and sucks hard."
+     }
+    ],
+    "next": "loss-quiet2-c"
+   },
+   "loss-quiet2-c": {
+    "noBack": true,
+    "climax": {
+     "player": "now"
+    },
+    "say": [
+     {
+      "who": "narrator",
+      "text": "You come on his tongue in thick pulses. He keeps his lips sealed round the head and swallows every one, his grey throat working, eyes on yours."
+     },
+     {
+      "who": "narrator",
+      "text": "He keeps you in his mouth till you go soft, then lets you slip out with a wet sound."
+     },
+     {
+      "who": "athis",
+      "text": "There. Found the word. Several, in fact. Tomorrow I'll find it faster."
+     },
+     {
+      "who": "player",
+      "text": "*He beat me in the yard and then he beat me in the grass. I'm going to swear at him the whole way through next time, just to see what he does.*"
+     }
+    ],
+    "next": "after"
+   },
+   "after": {
+    "scene": "OCR_MF_StandingConversationLoop",
+    "fallback": "OStim2PStandingApartMM",
+    "noBack": true,
+    "dress": "all",
+    "say": [
+     {
+      "who": "narrator",
+      "text": "Njada comes back out with her knuckle bandaged and stops dead. She looks at the grass on Athis's knees, then on yours."
+     },
+     {
+      "who": "narrator",
+      "text": "Njada: \"Both of you? Out here? And nobody sold tickets?\""
+     },
+     {
+      "who": "narrator",
+      "text": "Athis, buckling his belt: \"He won.\" A pause. \"This time.\"",
+      "requires": {
+       "flags": {
+        "osvg.cmp.spar.won": 1
+       }
+      }
+     },
+     {
+      "who": "narrator",
+      "text": "Athis tosses Njada his practice blade, hilt first: \"Clean win. Remember what that looks like.\"",
+      "requires": {
+       "flags": {
+        "osvg.cmp.spar.won": 2
+       }
+      }
+     },
+     {
+      "who": "player",
+      "text": "*Njada's looking at him like she's never seen him before. Supper's going to be loud.*"
+     }
+    ],
+    "end": true
+   }
+  }
+ }
+}

@@ -1,0 +1,222 @@
+[
+ {
+  "record_type": "Npc",
+  "editorid": "GO_DremoraF",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Dremora"
+   },
+   {
+    "field_path": "Race",
+    "value": "0131F0:Skyrim.esm"
+   },
+   {
+    "field_path": "Class",
+    "value": "017008:Skyrim.esm"
+   },
+   {
+    "field_path": "Voice",
+    "value": "01F1CE:Skyrim.esm"
+   },
+   {
+    "field_path": "Configuration.Level.Level",
+    "value": "30"
+   },
+   {
+    "field_path": "Configuration.Flags",
+    "value": "Female, Essential, Protected, Unique"
+   },
+   {
+    "field_path": "Configuration.DispositionBase",
+    "value": "50"
+   },
+   {
+    "field_path": "Configuration.SpeedMultiplier",
+    "value": "100"
+   },
+   {
+    "field_path": "AIData.Aggression",
+    "value": "Unaggressive"
+   },
+   {
+    "field_path": "AIData.Confidence",
+    "value": "Average"
+   },
+   {
+    "field_path": "AIData.EnergyLevel",
+    "value": "50"
+   },
+   {
+    "field_path": "AIData.Assistance",
+    "value": "HelpsNobody"
+   },
+   {
+    "field_path": "AIData.Responsibility",
+    "value": "NoCrime"
+   },
+   {
+    "field_path": "HeadParts",
+    "value": "0C824E:Skyrim.esm",
+    "op": "Add"
+   },
+   {
+    "field_path": "Height",
+    "value": "1"
+   },
+   {
+    "field_path": "Weight",
+    "value": "50"
+   },
+   {
+    "field_path": "SoundLevel",
+    "value": "Normal"
+   },
+   {
+    "field_path": "ObjectBounds.First",
+    "value": "-22,-14,0"
+   },
+   {
+    "field_path": "ObjectBounds.Second",
+    "value": "22,14,128"
+   },
+   {
+    "field_path": "PlayerSkills.Health",
+    "value": "400"
+   },
+   {
+    "field_path": "PlayerSkills.Magicka",
+    "value": "200"
+   },
+   {
+    "field_path": "PlayerSkills.Stamina",
+    "value": "200"
+   },
+   {
+    "field_path": "DefaultOutfit",
+    "value": "0F1ABF:Skyrim.esm"
+   },
+   {
+    "field_path": "Factions",
+    "op": "Add",
+    "compose": {
+     "type": "RankPlacement",
+     "fields": {
+      "Faction": "000DB1:Skyrim.esm",
+      "Rank": "0"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "record_type": "Npc",
+  "editorid": "GO_DremoraM",
+  "ops": [
+   {
+    "field_path": "Name",
+    "value": "Dremora"
+   },
+   {
+    "field_path": "Race",
+    "value": "0131F0:Skyrim.esm"
+   },
+   {
+    "field_path": "Class",
+    "value": "017008:Skyrim.esm"
+   },
+   {
+    "field_path": "Voice",
+    "value": "01F1CE:Skyrim.esm"
+   },
+   {
+    "field_path": "Configuration.Level.Level",
+    "value": "30"
+   },
+   {
+    "field_path": "Configuration.Flags",
+    "value": "Essential, Protected, Unique"
+   },
+   {
+    "field_path": "Configuration.DispositionBase",
+    "value": "50"
+   },
+   {
+    "field_path": "Configuration.SpeedMultiplier",
+    "value": "100"
+   },
+   {
+    "field_path": "AIData.Aggression",
+    "value": "Unaggressive"
+   },
+   {
+    "field_path": "AIData.Confidence",
+    "value": "Average"
+   },
+   {
+    "field_path": "AIData.EnergyLevel",
+    "value": "50"
+   },
+   {
+    "field_path": "AIData.Assistance",
+    "value": "HelpsNobody"
+   },
+   {
+    "field_path": "AIData.Responsibility",
+    "value": "NoCrime"
+   },
+   {
+    "field_path": "HeadParts",
+    "value": "0C824E:Skyrim.esm",
+    "op": "Add"
+   },
+   {
+    "field_path": "Height",
+    "value": "1"
+   },
+   {
+    "field_path": "Weight",
+    "value": "50"
+   },
+   {
+    "field_path": "SoundLevel",
+    "value": "Normal"
+   },
+   {
+    "field_path": "ObjectBounds.First",
+    "value": "-22,-14,0"
+   },
+   {
+    "field_path": "ObjectBounds.Second",
+    "value": "22,14,128"
+   },
+   {
+    "field_path": "PlayerSkills.Health",
+    "value": "400"
+   },
+   {
+    "field_path": "PlayerSkills.Magicka",
+    "value": "200"
+   },
+   {
+    "field_path": "PlayerSkills.Stamina",
+    "value": "200"
+   },
+   {
+    "field_path": "DefaultOutfit",
+    "value": "0F1ABF:Skyrim.esm"
+   },
+   {
+    "field_path": "Factions",
+    "op": "Add",
+    "compose": {
+     "type": "RankPlacement",
+     "fields": {
+      "Faction": "000DB1:Skyrim.esm",
+      "Rank": "0"
+     }
+    }
+   }
+  ]
+ }
+]

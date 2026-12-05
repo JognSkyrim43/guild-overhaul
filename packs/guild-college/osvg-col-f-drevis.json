@@ -1,0 +1,804 @@
+{
+  "osvg-col-f-drevis": {
+    "title": "Unseen",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "drevis": {
+        "id": "Skyrim.esm|01C198"
+      }
+    },
+    "setup": {
+      "furniture": {
+        "type": "chair"
+      },
+      "auto": false,
+      "positions": [
+        "drevis",
+        "player"
+      ]
+    },
+    "requires": {
+      "where": {
+        "places": [
+          "Skyrim.esm|01EB79"
+        ],
+        "indoors": true
+      }
+    },
+    "start": "shimmer",
+    "beats": {
+      "shimmer": {
+        "scene": "OStimChair2PSittingStandingMF",
+        "climax": {
+          "player": "hold",
+          "drevis": "hold"
+        },
+        "excitement": {
+          "player": 10,
+          "drevis": 10
+        },
+        "prompt": "Your voice too?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Drevis sits in the reading chair at the end of the Illusion stacks, one leg crossed, a book open on his knee. He looks up at you, smiles, and stops being there."
+          },
+          {
+            "who": "drevis",
+            "text": "You can't see me. Good. Neither can they.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "Cold runs down your spine like water. Your hands fade, then your robe, then the rest of you. Two shelves away Nirya mutters a formula under her breath. Urag sits at his counter by the door."
+          },
+          {
+            "who": "player",
+            "text": "(He's whispering. They're right there. My cunt clenched at \"neither can they\", and he's going to know it did.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Muffle me too",
+            "next": "muffled"
+          },
+          {
+            "text": "Leave my voice",
+            "next": "voiced",
+            "sets": {
+              "osvg.col.f.drevis.loud": 1,
+              "osvg.col.urag.heard": 1
+            }
+          }
+        ]
+      },
+      "muffled": {
+        "mute": {
+          "player": true
+        },
+        "next": "fingers",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "An unseen finger touches your throat once. Muffle settles over you like a damp cloth over a bell."
+          },
+          {
+            "who": "drevis",
+            "text": "There. You can scream into my lap and Nirya will hear a moth."
+          },
+          {
+            "who": "player",
+            "text": "(Safe. Which means he's going to make me want to scream.)"
+          }
+        ]
+      },
+      "voiced": {
+        "next": "fingers",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He leaves your voice where it is. You can feel him grinning in the air in front of you."
+          },
+          {
+            "who": "drevis",
+            "text": "Brave. Every sound you make is yours to answer for, then. Urag takes five points for noise. I've never seen him take a whole year off a student. Yet.",
+            "emotion": "smug"
+          }
+        ]
+      },
+      "fingers": {
+        "scene": "AnubsAfBigguySitting-2",
+        "fallback": "OStimChair2PSittingOnLapMF",
+        "undress": {
+          "player": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "player": 30,
+          "drevis": 20
+        },
+        "next": "calm",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "A hand you can't see takes your wrist and pulls you down astride his lap. His other hand slides up under your robe, along your bare thigh, and two fingers push straight into your cunt."
+          },
+          {
+            "who": "drevis",
+            "text": "Wet already. You walked in here wet. Was it the stacks, or me?"
+          },
+          {
+            "who": "player",
+            "text": "Both. Keep going."
+          },
+          {
+            "who": "narrator",
+            "text": "He crooks his fingers and works them in slow, filthy strokes. You can hear it, a soft wet click each time he draws back. Through the gap in the shelf Nirya moves her lamp closer to her book."
+          },
+          {
+            "who": "player",
+            "text": "(She's an arm's length from my bare ass, reading about Fortify Restoration, and I'm grinding on fingers I can't even see.)"
+          },
+          {
+            "who": "drevis",
+            "text": "Feel the spell? It's thinning at your shoulders. Thicken it. And don't you stop moving."
+          }
+        ]
+      },
+      "calm": {
+        "scene": "AnubsAfBigguySitting-1",
+        "fallback": "OStimChair2PSittingOnLapMF",
+        "excitement": {
+          "player": 45
+        },
+        "next": "rapture",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He tips you forward over his knees, face down across his lap with your ass in the air, and his fingers sink back in from behind. Then he breathes one word against your spine and Calm pours into you."
+          },
+          {
+            "who": "drevis",
+            "text": "Calm. Your mind will want to fight me. Your body won't bother. Watch it happen."
+          },
+          {
+            "who": "player",
+            "text": "(I can't hurry. I try to buck back onto his hand and my hips just... sway. Lazy, like warm wax. And all the while I'm getting wetter.)"
+          },
+          {
+            "who": "narrator",
+            "text": "He fucks you with three fingers now, in no hurry at all, stretching you open, and the spell keeps your hips docile while your thoughts claw at the walls."
+          },
+          {
+            "who": "drevis",
+            "text": "That's the lesson. Calm doesn't take away want. It takes away the hurry. Look how much want is left."
+          },
+          {
+            "who": "player",
+            "text": "Bastard. Take it off me."
+          },
+          {
+            "who": "player",
+            "text": "Or fuck me properly with those fingers, you smug bastard."
+          },
+          {
+            "who": "drevis",
+            "text": "Then ask for the right spell."
+          }
+        ]
+      },
+      "rapture": {
+        "scene": "AnubsAfChairDoggy-1",
+        "fallback": "OStimChair2PSittingKneelingMF",
+        "undress": {
+          "drevis": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "player": 60,
+          "drevis": 35
+        },
+        "next": "mouth",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He lifts the Calm off you like a lid and drops Rapture in its place. Heat floods your skin from scalp to soles. You slide off his knees onto all fours between his legs."
+          },
+          {
+            "who": "drevis",
+            "text": "Rapture. Every nerve you own, turned all the way up. Now taste me."
+          },
+          {
+            "who": "player",
+            "text": "Then give it to me. Put your cock in my mouth before I flicker out."
+          },
+          {
+            "who": "narrator",
+            "text": "You can't see his cock, only feel its heat by your face. You find his balls with your tongue and lick them, heavy and salty, and he groans so softly it could have been the chair."
+          },
+          {
+            "who": "player",
+            "text": "(Everything burns. The floor under my knees, the air on my wet cunt, the taste of him. I'd lick the floorboards if he told me to.)"
+          }
+        ]
+      },
+      "mouth": {
+        "scene": "BillyyChair2PBlowjobKneeling",
+        "fallback": "OStimChair2PSittingKneelingMF",
+        "speed": 2,
+        "excitement": {
+          "player": 65,
+          "drevis": 55
+        },
+        "next": "urag",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He guides you up onto your knees and feeds you his cock. It's thick and warm in your mouth and you suck it greedily."
+          },
+          {
+            "who": "narrator",
+            "text": "Then he starts reading aloud. \"On the Silencing of Footfalls, chapter three.\" His voice doesn't waver once, even as your lips slide down to his root."
+          },
+          {
+            "who": "drevis",
+            "text": "\"The caster must keep the image of nothing in the mind.\" Deeper. \"Must not be distracted by the body.\" Gorgeous concentration. Deeper."
+          },
+          {
+            "who": "player",
+            "text": "(He's giving me a lecture with his cock in my throat. Spit runs down my chin. I'm holding the spell with the one part of my mind that isn't drowning.)"
+          }
+        ]
+      },
+      "urag": {
+        "speed": 0,
+        "next": "lap",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "At the counter, Urag lifts his head."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.f.drevis.loud": 1
+              }
+            },
+            "who": "narrator",
+            "text": "You moaned around his cock. Not loudly. Loudly enough."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.f.drevis.loud": 0
+              }
+            },
+            "who": "narrator",
+            "text": "Under the Muffle you made no sound at all. The chair did. It creaked under Drevis's weight."
+          },
+          {
+            "who": "narrator",
+            "text": "\"Noise,\" Urag says to the empty air. \"Five points. From whoever that is.\""
+          },
+          {
+            "who": "player",
+            "text": "(I freeze with him in my mouth. All the way in, my nose in his hair. I can't swallow, can't breathe, can't move.)"
+          },
+          {
+            "who": "drevis",
+            "text": "Don't move. Hold it. Feel me twitch? That's because you're the most interesting thing in this library."
+          },
+          {
+            "who": "narrator",
+            "text": "Urag stares straight at you for a long moment. Then he looks down at his ledger and dips his quill."
+          }
+        ]
+      },
+      "lap": {
+        "scene": "AnubsAfAChairCg-3",
+        "fallback": "OStimChair2PSittingOnLapMF",
+        "undress": {
+          "player": "all"
+        },
+        "excitement": {
+          "player": 75,
+          "drevis": 65
+        },
+        "prompt": "The spell is fraying.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He pulls you off his cock by the hair, turns you round and sits you down on it, your back to his chest, facing the whole reading hall."
+          },
+          {
+            "who": "narrator",
+            "text": "He sinks into you to the root. Your thighs shake as you ride him in a squat, the stacks and Nirya's profile right there in front of you."
+          },
+          {
+            "who": "drevis",
+            "text": "There. Facing them. Open your knees a little. If the spell slips, the first thing anyone sees is my cock in your cunt."
+          },
+          {
+            "who": "player",
+            "text": "(I can see all of them. None of them can see me. It could flip any moment.)"
+          },
+          {
+            "who": "player",
+            "text": "Faster. Please. Fuck me faster.",
+            "emotion": "aroused"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Let it drop",
+            "next": "drop",
+            "sets": {
+              "osvg.col.urag.heard": 1,
+              "osvg.col.f.drevis.seen": 1
+            }
+          },
+          {
+            "text": "Hold it",
+            "next": "hold"
+          }
+        ]
+      },
+      "drop": {
+        "excitement": {
+          "player": 85
+        },
+        "next": "double",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You let go. Only for one breath. Colour floods back into your skin, your bare tits, your spread thighs, his cock wet and shining as it slides out of you and back in."
+          },
+          {
+            "who": "narrator",
+            "text": "Nirya looks up. Her eyes go wide and find yours. Then the spell closes over you again and she's looking at an empty chair."
+          },
+          {
+            "who": "player",
+            "text": "(She saw. She saw me being fucked. And I've never been so close to coming in my life.)"
+          },
+          {
+            "who": "drevis",
+            "text": "Oh, that was wicked. I didn't tell you to do that. Now I'll have to reward it.",
+            "emotion": "smug"
+          }
+        ]
+      },
+      "hold": {
+        "excitement": {
+          "player": 85
+        },
+        "next": "double",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You hold it. You clamp down on the spell the way your cunt clamps down on him, and the shimmer at the edge of your skin goes still."
+          },
+          {
+            "who": "drevis",
+            "text": "Good. Nobody saw a thing. You've earned something harder."
+          },
+          {
+            "who": "player",
+            "text": "(I held it. My jaw aches from holding it. My cunt's pulsing around him and I didn't let one inch of me show.)"
+          }
+        ]
+      },
+      "double": {
+        "scene": "AnubsAfAChairCg-5",
+        "fallback": "OStimChair2PSittingOnLapMF",
+        "sets": {
+          "osvg.col.f.drevis.double": 1
+        },
+        "excitement": {
+          "player": 92,
+          "drevis": 85
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He lifts your feet onto his knees, spreads you wide and bounces you on his cock. Then a second Drevis steps out of the air in front of you, smiling, hands folded in his sleeves."
+          },
+          {
+            "who": "drevis",
+            "text": "Two of me. One is an illusion. Guess which one is fucking you."
+          },
+          {
+            "who": "player",
+            "text": "(The one in front is talking. The one inside me is breathing in my ear. They both sound like him. I can't think.)"
+          },
+          {
+            "who": "drevis",
+            "text": "Deep. Again. You're dripping onto my knees. Again."
+          }
+        ],
+        "prompt": "Which one is real?",
+        "choices": [
+          {
+            "text": "The one inside me",
+            "next": "right"
+          },
+          {
+            "text": "The one in front",
+            "next": "wrong"
+          },
+          {
+            "text": "Grab the double",
+            "next": "handoff",
+            "sets": {
+              "osvg.col.f.drevis.double": 2
+            },
+            "requires": {
+              "global": {
+                "GuildOverhaul.esp|000833": ">=0"
+              }
+            }
+          }
+        ]
+      },
+      "right": {
+        "next": "peak",
+        "say": [
+          {
+            "who": "player",
+            "text": "That one. The one inside me. Gods, that one."
+          },
+          {
+            "who": "drevis",
+            "text": "Right. Top marks."
+          },
+          {
+            "who": "narrator",
+            "text": "The one in front bows from the waist and goes out like a candle."
+          }
+        ]
+      },
+      "wrong": {
+        "next": "peak",
+        "say": [
+          {
+            "who": "player",
+            "text": "The one in front. The one talking."
+          },
+          {
+            "who": "narrator",
+            "text": "\"Wrong,\" breathes the one inside you, and the one in front dissolves laughing."
+          },
+          {
+            "who": "player",
+            "text": "(Wrong. Which means the cock in me is the real one. I knew that. My cunt knew that.)"
+          }
+        ]
+      },
+      "handoff": {
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You reach out and grab the double by the wrist. Your fingers close on something. It shouldn't be there, and it is."
+          },
+          {
+            "who": "drevis",
+            "text": "Oh. Oh, that's not mine. Hold on to it. Whatever you do, don't let go.",
+            "emotion": "surprised"
+          },
+          {
+            "who": "player",
+            "text": "(It's warm. It's getting warmer. And it's hard in my other hand.)"
+          }
+        ]
+      },
+      "peak": {
+        "climax": {
+          "player": "hold",
+          "drevis": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The real one grips your hips and drags you down on him, and you ride him in a squat, hard, your thighs burning."
+          },
+          {
+            "who": "drevis",
+            "text": "Now. Let them see you, if they can."
+          }
+        ],
+        "next": "peak-c",
+        "scene": "AnubsAfAChairCg-3",
+        "fallback": "OStimChair2PSittingOnLapMF"
+      },
+      "peak-c": {
+        "climax": {
+          "player": "now",
+          "drevis": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come on his cock with your mouth wide open and your spell tearing like wet paper."
+          },
+          {
+            "who": "narrator",
+            "text": "You clench on him so hard he stops moving, and the stacks go white at the edges."
+          },
+          {
+            "who": "player",
+            "text": "(I don't know if I'm visible. I don't care. My legs won't stop shaking.)"
+          }
+        ],
+        "next": "peak-c2"
+      },
+      "peak-c2": {
+        "climax": {
+          "drevis": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You feel him swell and spill inside you, hot pulse after hot pulse, his mouth pressed hard to the back of your neck to keep himself quiet."
+          },
+          {
+            "who": "drevis",
+            "text": "Your spell broke on the fourth stroke. I counted. Again tomorrow?",
+            "emotion": "happy"
+          }
+        ],
+        "next": "coda"
+      },
+      "coda": {
+        "scene": "OStimChair2PSittingStandingMF",
+        "dress": "all",
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The invisibility runs off you like bathwater. You stand and tug your robe straight, his seed sliding down the inside of your thigh."
+          },
+          {
+            "who": "narrator",
+            "text": "Nirya hasn't turned a page in an hour."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.f.drevis.seen": 1
+              }
+            },
+            "who": "narrator",
+            "text": "When you pass her shelf she won't meet your eyes, and her ears are scarlet."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.f.drevis.loud": 1
+              }
+            },
+            "who": "narrator",
+            "text": "Urag is writing something in his ledger. Slowly. In capitals."
+          },
+          {
+            "who": "drevis",
+            "text": "Same chair, same time. Bring a better spell. Or a louder one."
+          },
+          {
+            "who": "player",
+            "text": "(Tomorrow. Yes.)"
+          }
+        ]
+      }
+    }
+  },
+  "osvg-col-f-drevis-double": {
+    "versionOf": "osvg-col-f-drevis",
+    "pairing": "MMF",
+    "trigger": "quest",
+    "cast": {
+      "drevis": {
+        "id": "Skyrim.esm|01C198"
+      },
+      "double": {}
+    },
+    "setup": {
+      "furniture": {
+        "type": "chair"
+      },
+      "auto": false,
+      "positions": [
+        "double",
+        "drevis",
+        "player"
+      ]
+    },
+    "start": "real",
+    "beats": {
+      "real": {
+        "scene": "AnubsAfFmmThrone-2",
+        "fallback": "OStimChair3PSittingStandingMMF",
+        "undress": {
+          "player": "all",
+          "drevis": "all",
+          "double": "all"
+        },
+        "climax": {
+          "player": "hold",
+          "drevis": "hold",
+          "double": "hold"
+        },
+        "excitement": {
+          "player": 80,
+          "drevis": 70,
+          "double": 70
+        },
+        "next": "lap",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The double doesn't vanish. It flickers, pale as breath on glass, and then it has weight. It steps up to the chair and you feel the heat of it against your shin."
+          },
+          {
+            "who": "drevis",
+            "text": "Oh, that's new. You did that, not me. Your spell caught hold of mine and gave it a body."
+          },
+          {
+            "who": "narrator",
+            "text": "You're in the chair now, one leg hooked over the armrest, spread wide for both of them. You wrap your hand round one cock and press the sole of your foot to the other, and both of them twitch at once."
+          },
+          {
+            "who": "player",
+            "text": "(Two of him. Two cocks, the same length, the same curve, the same smug smile. One of them's barely there, and I can't tell which.)"
+          },
+          {
+            "who": "player",
+            "text": "Both of you. I want both of you inside me. Now."
+          },
+          {
+            "who": "double",
+            "text": "Greedy."
+          },
+          {
+            "who": "drevis",
+            "text": "Gods, I love a student who skips ahead."
+          }
+        ]
+      },
+      "lap": {
+        "scene": "AnubsAfFmmThrone-4",
+        "fallback": "OStimChair3PSittingStandingMMF",
+        "excitement": {
+          "player": 88,
+          "drevis": 80,
+          "double": 78
+        },
+        "next": "both",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "One of them sits and pulls you down onto his lap, facing away, and his cock slides up into your cunt. The other one catches your ankles in his hands and works your feet round his cock in slow wet strokes."
+          },
+          {
+            "who": "double",
+            "text": "Look at you. Filled at one end, your feet full at the other. Every reader in this hall would give a year's stipend to see it."
+          },
+          {
+            "who": "player",
+            "text": "Let them look. Make me drip on the floor."
+          },
+          {
+            "who": "drevis",
+            "text": "Which one of us is in you, apprentice? Last chance to guess."
+          },
+          {
+            "who": "player",
+            "text": "(The one in me is hotter. The one at my feet is cooler, like a draught. I'm wrong half the time. I don't care.)"
+          }
+        ]
+      },
+      "both": {
+        "scene": "AnubsAfFmmThrone-5",
+        "fallback": "OStimChair3PSittingStandingMMF",
+        "excitement": {
+          "player": 95,
+          "drevis": 60,
+          "double": 60
+        },
+        "climax": {
+          "player": "hold",
+          "double": "hold",
+          "drevis": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You turn and kneel up on the lap of the one in the chair, his cock still deep in your cunt, and reach back to spread yourself for the other."
+          },
+          {
+            "who": "narrator",
+            "text": "He slicks you with oil from nowhere, an illusionist's trick, and pushes into your ass, slow, until you're stuffed so full you can't breathe."
+          },
+          {
+            "who": "player",
+            "text": "Oh gods. Both. Both of you. Don't stop."
+          },
+          {
+            "who": "narrator",
+            "text": "They find a rhythm, out of step and then in it, and you can feel them rub against each other through the thin wall inside you."
+          },
+          {
+            "who": "double",
+            "text": "Guess which of us is coming first."
+          }
+        ],
+        "next": "both-c"
+      },
+      "both-c": {
+        "climax": {
+          "player": "now",
+          "double": "allow",
+          "drevis": "allow"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come screaming into the chair-back, clenching on both, and it drags them both over with you."
+          },
+          {
+            "who": "narrator",
+            "text": "The one behind you spills in your ass, cool as meltwater. The one under you floods your cunt, hot, pulse after pulse."
+          },
+          {
+            "who": "player",
+            "text": "Cold and hot. Gods, I can feel you both twitch."
+          },
+          {
+            "who": "narrator",
+            "text": "Their cocks throb against each other through that thin wall while you pulse round them in long hard waves, and the heat and the cold meet inside you."
+          },
+          {
+            "who": "double",
+            "text": "A tie. Of course it's a tie. I'm him."
+          },
+          {
+            "who": "drevis",
+            "text": "There. That's how an illusion should finish."
+          }
+        ],
+        "next": "fade"
+      },
+      "fade": {
+        "scene": "tt_fmm_chair_regular_anubs",
+        "fallback": "OStimChair3PSittingStandingMMF",
+        "dress": "all",
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The double thins out between one breath and the next. All that's left of him is a cool trickle down your thigh, and then not even that."
+          },
+          {
+            "who": "drevis",
+            "text": "I'll write it up as your spell, you know. Mirabelle will think I'm making it up."
+          },
+          {
+            "who": "player",
+            "text": "(My legs are jelly and I'm leaking the both of them. I'm going to practise that spell until I can cast it on purpose.)"
+          }
+        ]
+      }
+    }
+  }
+}

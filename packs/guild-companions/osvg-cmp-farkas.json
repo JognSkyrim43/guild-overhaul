@@ -1,0 +1,1086 @@
+{
+  "osvg-cmp-farkas": {
+    "title": "Farkas Can't Lie",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "farkas": {
+        "id": "Skyrim.esm|01A692"
+      }
+    },
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "farkas",
+        "player"
+      ]
+    },
+    "requires": {
+      "hour": [
+        20,
+        6
+      ],
+      "where": {
+        "places": [
+          "Skyrim.esm|023E5D"
+        ],
+        "indoors": true
+      }
+    },
+    "start": "door",
+    "beats": {
+      "door": {
+        "scene": "OCR_MF_StandingConversationLoop",
+        "fallback": "OStim2PStandingApartMF",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Farkas's door is open. He's standing by his bed with a mug of mead in each fist, like he's forgotten what he meant to do with them."
+          },
+          {
+            "who": "farkas",
+            "text": "Oh. It's you. Good. I mean... come in. Shut the door."
+          },
+          {
+            "who": "player",
+            "text": "*He's the size of a wardrobe and he looks like he's about to be scolded.*"
+          }
+        ],
+        "end": true,
+        "then": {
+          "story": "osvg-cmp-farkas-bed",
+          "furniture": "bed",
+          "ref": "Skyrim.esm|0794AB",
+          "radius": 800
+        }
+      }
+    }
+  },
+  "osvg-cmp-farkas-bed": {
+    "title": "Farkas Can't Lie (his bed)",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "farkas": {
+        "id": "Skyrim.esm|01A692"
+      }
+    },
+    "setup": {
+      "furniture": {
+        "type": "bed",
+        "radius": 800,
+        "required": true
+      },
+      "auto": false,
+      "positions": [
+        "farkas",
+        "player"
+      ]
+    },
+    "requires": {
+      "furniture": "bed"
+    },
+    "start": "mugs",
+    "beats": {
+      "mugs": {
+        "scene": "AnubsAfBedP-1",
+        "fallback": "OStimSingleBedLeft2PBothSittingMF",
+        "sets": {
+          "osvg.cmp.farkas.pace": 0
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He sits down on the edge of his narrow bed and holds one of the mugs out to you."
+          },
+          {
+            "who": "farkas",
+            "text": "I didn't wait for you. I just had two mugs. People have two mugs."
+          },
+          {
+            "who": "player",
+            "text": "The foam's gone flat, Farkas."
+          },
+          {
+            "who": "farkas",
+            "text": "...It was a long time of not waiting."
+          }
+        ],
+        "next": "confess"
+      },
+      "confess": {
+        "say": [
+          {
+            "who": "farkas",
+            "text": "After the barrow. When you saw what I turn into. I thought you'd look at me like a dog that bit somebody."
+          },
+          {
+            "who": "farkas",
+            "text": "You didn't. You look at me like now. I don't know what to do with my hands when you look at me like now."
+          },
+          {
+            "who": "player",
+            "text": "Give me the mug, for a start."
+          },
+          {
+            "who": "narrator",
+            "text": "He hands it over. His fingers stay on yours, then drift up to the clasp at your collar and stop there. Not pulling. Resting, like a question."
+          },
+          {
+            "who": "player",
+            "text": "*He'd let go the moment I flinched. I'm not going to flinch.*"
+          }
+        ],
+        "next": "clasp"
+      },
+      "clasp": {
+        "scene": "OStimSingleBedLeft2PBothSittingKissMF",
+        "excitement": {
+          "farkas": 25,
+          "player": 15
+        },
+        "climax": {
+          "farkas": "hold",
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You sit beside him on the narrow bed. His arm comes round your shoulders, his fingers lace into yours, and you kiss him and undo the clasp yourself with your free hand. Then his belt."
+          },
+          {
+            "who": "narrator",
+            "text": "He stops breathing. Your hand finds him through his breeches and he's hard as an anvil."
+          },
+          {
+            "who": "farkas",
+            "text": "I'm big everywhere. Vilkas says. I don't want to hurt you."
+          },
+          {
+            "who": "player",
+            "text": "*He's said it like a confession. Like it's the second thing he's ashamed of.*"
+          }
+        ],
+        "prompt": "His arm is still round your shoulders.",
+        "choices": [
+          {
+            "text": "Slower",
+            "next": "slow",
+            "sets": {
+              "osvg.cmp.farkas.pace": 1,
+              "osvg.me.lead": "+1"
+            }
+          },
+          {
+            "text": "Don't spare me",
+            "next": "hard",
+            "sets": {
+              "osvg.cmp.farkas.pace": 2,
+              "osvg.me.lead": "+1"
+            }
+          }
+        ],
+        "fallback": "OStimSingleBedLeft2PBothSittingMF"
+      },
+      "slow": {
+        "scene": "BillyyBlaysidebj-1",
+        "fallback": "OStimSingleBedLeft2PKneelingBlowjobMF",
+        "excitement": {
+          "farkas": 40
+        },
+        "say": [
+          {
+            "who": "player",
+            "text": "Then we go slow. Sit back. Let me."
+          },
+          {
+            "who": "narrator",
+            "text": "You ease his breeches down and take his cock in your hand. It's huge, thick as your wrist and hot, a vein throbbing under your thumb. You stroke him slowly, root to tip, and he leans back on his hands and grabs the blanket."
+          },
+          {
+            "who": "farkas",
+            "text": "Oh. Oh, that's... is that allowed?"
+          },
+          {
+            "who": "player",
+            "text": "It's your bed. Everything's allowed. Watch me."
+          }
+        ],
+        "next": "slow-mouth",
+        "undress": {
+          "farkas": [
+            "bottom"
+          ]
+        }
+      },
+      "slow-mouth": {
+        "scene": "BillyyBlaysidebj-2",
+        "fallback": "OStimSingleBedLeft2PKneelingBlowjobMF",
+        "excitement": {
+          "farkas": 48
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You bend over his lap, one hand on the mattress, and take him in your mouth as far as you can, which isn't far, and suck the head while your fist strokes the rest of him."
+          },
+          {
+            "who": "player",
+            "text": "*He tastes clean and salty. He's shaking. Farkas, who carries trolls home on his shoulders, shaking because of my tongue.*"
+          }
+        ],
+        "next": "slow2"
+      },
+      "slow2": {
+        "scene": "BillyyBlaysidebj-3",
+        "fallback": "OStimSingleBedLeft2PKneelingBlowjobMF",
+        "excitement": {
+          "farkas": 55,
+          "player": 35
+        },
+        "say": [
+          {
+            "who": "farkas",
+            "text": "Your mouth's so warm. If you keep... I'll spill in your mouth, and that's not polite."
+          },
+          {
+            "who": "narrator",
+            "text": "You pull off with a wet pop, spit shining on your lips, and keep stroking him slow, base to tip."
+          },
+          {
+            "who": "player",
+            "text": "Then don't be polite. But not yet. I want you in me first."
+          },
+          {
+            "who": "farkas",
+            "text": "In you. Right. Yes. I want that more than the other thing. I think."
+          }
+        ],
+        "next": "ride"
+      },
+      "hard": {
+        "scene": "AnubsBed69-2",
+        "fallback": "OStimSingleBedLeft2PKneelingBlowjobMF",
+        "excitement": {
+          "farkas": 45
+        },
+        "say": [
+          {
+            "who": "player",
+            "text": "Don't spare me. I'm not glass, Farkas. Show me how big."
+          },
+          {
+            "who": "narrator",
+            "text": "You push him down to sit on the edge of the bed, drop to your knees on the floor, drag his breeches down and swallow his cock as deep as it will go, gagging on it, spit running down onto his balls."
+          },
+          {
+            "who": "farkas",
+            "text": "Gods! You said no sparing. I didn't know you meant you."
+          },
+          {
+            "who": "player",
+            "text": "Hold my head. Push. I want to choke on you."
+          },
+          {
+            "who": "narrator",
+            "text": "His hand on your head is so careful it's barely there. He pushes once, gently, and moans as if it hurts him."
+          }
+        ],
+        "next": "hard2",
+        "undress": {
+          "farkas": [
+            "bottom"
+          ]
+        }
+      },
+      "hard2": {
+        "scene": "AnubsABedBoobjob-2",
+        "fallback": "OStimSingleBedLeft2PKneelingBlowjobMF",
+        "undress": {
+          "player": [
+            "top"
+          ]
+        },
+        "excitement": {
+          "farkas": 60,
+          "player": 35
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You pull off, spit on his cock and press it between your breasts, squeezing them round him and sliding up and down, the head pushing up wet against your chin."
+          },
+          {
+            "who": "farkas",
+            "text": "...I've seen this in a book. Torvar's book."
+          },
+          {
+            "who": "player",
+            "text": "Then you know how it ends. But not yet. I want you in me first."
+          },
+          {
+            "who": "player",
+            "text": "*He's leaking all over my tits and trying very hard to keep his hips still. Sweet idiot.*"
+          }
+        ],
+        "next": "ride"
+      },
+      "ride": {
+        "scene": "AnubsBedEdge-5",
+        "fallback": "OStimSingleBedLeft2PCowgirlMF",
+        "undress": {
+          "player": "all"
+        },
+        "excitement": {
+          "player": 50,
+          "farkas": 60
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You push him flat on the narrow bed and lean over him from its edge, one hand on his chest, his cock in your fist. You rub the head through your wet lips, again and again, until he's begging with his eyes."
+          },
+          {
+            "who": "farkas",
+            "text": "Please. I'll keep still. I'll keep so still."
+          },
+          {
+            "who": "narrator",
+            "text": "You sink down. He's so thick it stretches you to burning, and you take him an inch at a time while he holds your hips as if they were eggs."
+          },
+          {
+            "who": "player",
+            "text": "You're not hurting me. You're filling me. That's different. Feel how wet I am on you."
+          },
+          {
+            "who": "farkas",
+            "text": "You're so wet. It's running down me. I didn't know it did that."
+          },
+          {
+            "who": "player",
+            "text": "*Every inch makes me gasp and every gasp makes him flinch. I need him to stop being afraid of himself.*"
+          }
+        ],
+        "next": "fear"
+      },
+      "fear": {
+        "scene": "AnubsAfBedP-5",
+        "fallback": "OStimSingleBedLeft2PCowgirlMF",
+        "excitement": {
+          "player": 75,
+          "farkas": 75
+        },
+        "say": [
+          {
+            "who": "farkas",
+            "text": "You made a noise. Did I... was that bad?"
+          },
+          {
+            "who": "player",
+            "text": "That was good. Hold my hips. Push up into me. Hard."
+          },
+          {
+            "who": "narrator",
+            "text": "He tries. Then he does it properly, and you cry out, and this time he doesn't stop: his big hands pull you down onto him and he thrusts up into your cunt so deep your teeth click."
+          },
+          {
+            "who": "farkas",
+            "text": "Can I say what I want? I want you to come on me. On my cock. I want to feel it."
+          },
+          {
+            "who": "player",
+            "text": "Then make me."
+          }
+        ],
+        "next": "come"
+      },
+      "come": {
+        "scene": "BillyyBmissedge-4",
+        "fallback": "OStimSingleBedLeft2PCowgirlMF",
+        "noBack": true,
+        "climax": {
+          "player": "hold",
+          "farkas": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You pull him over on top of you. He kneels between your thighs and leans over you, holding you like something he's scared to drop, your head tipped back over the edge of the narrow bed and your legs locked round his waist."
+          },
+          {
+            "who": "narrator",
+            "text": "He fucks you in short deep thrusts, careful even now, and every one of them knocks a sound out of you."
+          },
+          {
+            "who": "player",
+            "text": "*He's still holding back. I can feel it in his arms. I want every inch of him to forget how to be careful.*"
+          },
+          {
+            "who": "player",
+            "text": "Harder, Farkas. Don't you dare be careful now. Fill me up."
+          }
+        ],
+        "next": "come-c"
+      },
+      "come-c": {
+        "scene": "BillyyBmissedge-3",
+        "fallback": "OStimSingleBedLeft2PCowgirlMF",
+        "noBack": true,
+        "climax": {
+          "player": "now",
+          "farkas": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He isn't careful. He folds your thighs back to your chest and drives down into you, and you come under him with your hands knotted in your own hair, your cunt clenching on him in long helpless waves."
+          },
+          {
+            "who": "farkas",
+            "text": "Oh. Oh, I felt it. You squeezed me. You squeezed me so hard."
+          }
+        ],
+        "next": "come-c2"
+      },
+      "come-c2": {
+        "noBack": true,
+        "climax": {
+          "player": "hold",
+          "farkas": "now"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He comes a moment later with his face in your neck, a deep shuddering groan, filling you so full it runs out of you onto the blanket."
+          },
+          {
+            "who": "farkas",
+            "text": "{player}... oh. I'm inside you. All of it."
+          },
+          {
+            "who": "narrator",
+            "text": "He stays buried in you, heavy and shaking, and when you push at his chest he only lifts an inch, to look at you."
+          }
+        ],
+        "next": "after"
+      },
+      "after": {
+        "scene": "tt_fm_bed",
+        "fallback": "OStimSingleBedLeft2PBothSittingMF",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Afterwards you lie side by side on the too-small bed, your leg over his, his hand holding yours on his chest. His heart thuds like a war drum, slowing."
+          },
+          {
+            "who": "farkas",
+            "text": "Can I ask you something? Do I smell like a dog? Vilkas says I smell like a wet dog."
+          },
+          {
+            "who": "player",
+            "text": "*It isn't about the smell. He wants to know if I'm staying.*"
+          },
+          {
+            "who": "player",
+            "text": "You smell like the forge, and mead, and me."
+          },
+          {
+            "who": "farkas",
+            "text": "...Good. That's good."
+          }
+        ],
+        "prompt": "His thumb is moving slowly over your knuckles.",
+        "choices": [
+          {
+            "text": "Stay till morning",
+            "next": "stay",
+            "sets": {
+              "osvg.cmp.farkas.night": 2
+            }
+          },
+          {
+            "text": "Go before Tilma's up",
+            "next": "leave",
+            "sets": {
+              "osvg.cmp.farkas.night": 1
+            }
+          }
+        ]
+      },
+      "stay": {
+        "scene": "tt_fm_bed_regular",
+        "fallback": "OStimSingleBedLeft2PBothSittingMF",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You stay. He falls asleep in about three breaths, one arm thrown over you like a log, snoring softly into your neck."
+          },
+          {
+            "who": "player",
+            "text": "*I can't move. I don't want to.*"
+          }
+        ],
+        "next": "stay2"
+      },
+      "stay2": {
+        "scene": "AnubsAfBedP-1",
+        "fallback": "OStimSingleBedLeft2PBothSittingMF",
+        "noBack": true,
+        "dress": "all",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "In the morning the door is ajar. On the chest beside the bed someone's left a loaf, two hunks of cheese and two mugs. Two."
+          },
+          {
+            "who": "farkas",
+            "text": "Tilma knows."
+          },
+          {
+            "who": "player",
+            "text": "Tilma knows everything."
+          },
+          {
+            "who": "farkas",
+            "text": "She cut the bread in half for us. She never cuts the bread for me."
+          },
+          {
+            "who": "narrator",
+            "text": "He looks at it like it's a medal."
+          },
+          {
+            "who": "farkas",
+            "text": "I'm going to tell Vilkas I slept good. Just that. He'll know anyway."
+          }
+        ],
+        "end": true
+      },
+      "leave": {
+        "scene": "AnubsAfBedP-1",
+        "fallback": "OStimSingleBedLeft2PBothSittingMF",
+        "noBack": true,
+        "dress": "all",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You dress in the dark. Farkas sits up to watch, blanket round his waist, very solemn."
+          },
+          {
+            "who": "narrator",
+            "text": "At the door he catches you and pushes something into your hand: half the heel of bread he's been saving under his pillow."
+          },
+          {
+            "who": "farkas",
+            "text": "For breakfast. So you don't have to go up to the hall and get looked at."
+          },
+          {
+            "who": "farkas",
+            "text": "If anyone asks, I'll say I slept. I'm bad at lying. I'll say I slept and then I'll go red."
+          },
+          {
+            "who": "player",
+            "text": "*He will. Vilkas will know in one look. Somehow I don't mind.*"
+          }
+        ],
+        "end": true
+      }
+    }
+  },
+  "osvg-cmp-farkas-mm": {
+    "versionOf": "osvg-cmp-farkas",
+    "pairing": "MM",
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "farkas",
+        "player"
+      ]
+    },
+    "requires": {
+      "hour": [
+        20,
+        6
+      ],
+      "where": {
+        "places": [
+          "Skyrim.esm|023E5D"
+        ],
+        "indoors": true
+      }
+    },
+    "start": "mugs",
+    "beats": {
+      "mugs": {
+        "scene": "OCR_MF_StandingConversationLoop",
+        "fallback": "OStim2PStandingApartMM",
+        "sets": {
+          "osvg.cmp.farkas.pace": 0
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Farkas is standing in the doorway of his room with a mug of mead in each fist."
+          },
+          {
+            "who": "farkas",
+            "text": "I didn't wait for you. I just had two mugs. People have two mugs."
+          },
+          {
+            "who": "player",
+            "text": "The foam's gone flat, Farkas."
+          },
+          {
+            "who": "farkas",
+            "text": "...It was a long time of not waiting."
+          },
+          {
+            "who": "player",
+            "text": "*Built like a siege tower and blushing like a bride. I've wanted to put my hands on him since the barrow.*"
+          },
+          {
+            "who": "narrator",
+            "text": "You take the mug. The mead is warm from his hands."
+          }
+        ],
+        "next": "confess"
+      },
+      "confess": {
+        "say": [
+          {
+            "who": "farkas",
+            "text": "After the barrow, when you saw what I turn into, I thought you'd look at me like a dog that bit somebody."
+          },
+          {
+            "who": "farkas",
+            "text": "You don't. You look at me like now. And I keep thinking about your mouth, and that's not a brother-in-arms thing to think. Is it?"
+          },
+          {
+            "who": "player",
+            "text": "It can be. Give me the mug."
+          },
+          {
+            "who": "narrator",
+            "text": "He hands it over. His fingers stay on yours, then slide up your wrist and stop, as if he's not sure he's allowed further."
+          },
+          {
+            "who": "farkas",
+            "text": "Vilkas says I think with my fists. I don't think my fists are what's thinking right now."
+          },
+          {
+            "who": "player",
+            "text": "*Neither is my head. I can see the bulge in his breeches from here, and it's as big as everything else about him.*"
+          }
+        ],
+        "next": "hands"
+      },
+      "hands": {
+        "scene": "OARE_HoldingChin",
+        "fallback": "OStim2PStandingApartMM",
+        "undress": {
+          "player": [
+            "top"
+          ]
+        },
+        "excitement": {
+          "player": 15,
+          "farkas": 15
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He undoes your collar clasp. Then your shirt, one hook at a time, with the same slow, careful hands he uses to oil his blade."
+          },
+          {
+            "who": "farkas",
+            "text": "You've got scars too. Here. And here. I like them."
+          },
+          {
+            "who": "narrator",
+            "text": "When the shirt's off he doesn't touch your chest. He cups your chin and just looks at you, breathing through his mouth. The front of his breeches is straining."
+          },
+          {
+            "who": "player",
+            "text": "*Nobody's ever undressed me like I might break. I'm so hard it aches, and he hasn't even kissed me yet.*"
+          }
+        ],
+        "next": "clasp"
+      },
+      "clasp": {
+        "scene": "OARE_StandingTwoHandsHoldingKiss",
+        "fallback": "OStim2PStandingApartMM",
+        "excitement": {
+          "farkas": 25,
+          "player": 25
+        },
+        "climax": {
+          "farkas": "hold",
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You put both mugs down, take his big hands in yours and kiss him. He goes completely still. Then he kisses back, clumsy and hungry, his beard scraping your chin."
+          },
+          {
+            "who": "farkas",
+            "text": "I never did this with a man. I never did much with anyone. I don't want to hurt you. I'm big. Everywhere."
+          },
+          {
+            "who": "player",
+            "text": "*He means it as a warning. My cock heard it as a promise.*"
+          }
+        ],
+        "prompt": "He's waiting for you to tell him how.",
+        "choices": [
+          {
+            "text": "Slower",
+            "next": "slow",
+            "sets": {
+              "osvg.cmp.farkas.pace": 1,
+              "osvg.me.lead": "+1"
+            }
+          },
+          {
+            "text": "Don't spare me",
+            "next": "hard",
+            "sets": {
+              "osvg.cmp.farkas.pace": 2,
+              "osvg.me.lead": "+1"
+            }
+          }
+        ]
+      },
+      "slow": {
+        "scene": "OARE_HandjobKiss",
+        "fallback": "OStim2PStandingApartMM",
+        "undress": {
+          "farkas": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "farkas": 40,
+          "player": 35
+        },
+        "say": [
+          {
+            "who": "player",
+            "text": "Then slow. Let me find out how big."
+          },
+          {
+            "who": "narrator",
+            "text": "You open his breeches while you kiss him and wrap your hand round his cock. It's enormous, hot, thick enough that your fingers don't meet. He groans into your mouth."
+          },
+          {
+            "who": "farkas",
+            "text": "Your hand's... oh. Oh, that's good. Is it good for you?"
+          },
+          {
+            "who": "player",
+            "text": "Farkas, I'm hard as a pike just holding it."
+          }
+        ],
+        "next": "slow2"
+      },
+      "slow2": {
+        "scene": "OARE_SittingFellatioHandOnHead",
+        "fallback": "OStim2PKneelingLyingMM",
+        "excitement": {
+          "farkas": 60
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You push him down to sit on the edge of the chest, kneel between his knees and lick him from the root to the tip, slow, then take the head in your mouth."
+          },
+          {
+            "who": "farkas",
+            "text": "You're... you're kissing it. With your whole mouth."
+          },
+          {
+            "who": "narrator",
+            "text": "You suck him as deep as you can manage, spit running down his shaft, one hand pumping what your mouth can't reach. His big hand settles on your head, not pushing, just holding on, and the chest creaks under him."
+          },
+          {
+            "who": "farkas",
+            "text": "Your mouth's so hot. I'm going to leak all over your tongue. I can't stop it."
+          },
+          {
+            "who": "player",
+            "text": "*He tastes of salt and smoke. I want to hear what he sounds like when he forgets to be gentle.*"
+          }
+        ],
+        "next": "grind"
+      },
+      "hard": {
+        "scene": "OARE_FSquatting_FellatioHoldHead",
+        "fallback": "OStim2PKneelingLyingMM",
+        "undress": {
+          "farkas": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "farkas": 60,
+          "player": 40
+        },
+        "say": [
+          {
+            "who": "player",
+            "text": "Don't spare me. I'm not glass. Stand still and let me choke on you."
+          },
+          {
+            "who": "narrator",
+            "text": "You squat in front of him, drag his breeches down and swallow his cock until it hits the back of your throat, one hand flat on his belly."
+          },
+          {
+            "who": "farkas",
+            "text": "Gods! You said don't spare you. I didn't know you meant you."
+          },
+          {
+            "who": "narrator",
+            "text": "You gag, pull back, spit dripping off your chin, and take him again, deeper. His hand comes down on your head, so gentle it's barely there."
+          }
+        ],
+        "next": "hard2"
+      },
+      "hard2": {
+        "scene": "OARE_SittingFellatioForwardBend",
+        "fallback": "OStim2PKneelingLyingMM",
+        "excitement": {
+          "farkas": 70
+        },
+        "say": [
+          {
+            "who": "player",
+            "text": "Sit. On the chest. And stop being careful, Farkas. Push up into my mouth. Use it."
+          },
+          {
+            "who": "narrator",
+            "text": "He sits. You go down on all fours between his boots, hands braced on his thighs, and he bucks up into your mouth until your nose is in his belly hair."
+          },
+          {
+            "who": "farkas",
+            "text": "Like that? Gods. Like that. Your throat's squeezing me."
+          },
+          {
+            "who": "narrator",
+            "text": "You hum around him and he bucks, swearing in a soft surprised voice, a string of spit hanging from your lip to his balls when you come up for air."
+          },
+          {
+            "who": "player",
+            "text": "*There he is. There's the wolf. He just needed telling.*"
+          }
+        ],
+        "next": "grind"
+      },
+      "grind": {
+        "scene": "OARE_MaleLyingKiss",
+        "fallback": "OStim2PKneelingLyingMM",
+        "undress": {
+          "player": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "farkas": 75,
+          "player": 70
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You push him onto his back on the furs, strip off your breeches and stretch out half on top of him, your cock hard and leaking against his hip, your hand flat on his chest, and kiss him slow and deep."
+          },
+          {
+            "who": "farkas",
+            "text": "I can feel you on my leg. You're wet. Is that from me?"
+          },
+          {
+            "who": "player",
+            "text": "All from you. Feel what you do to me."
+          },
+          {
+            "who": "narrator",
+            "text": "You rock against his thigh, smearing him with it, and his cock twitches against your belly every time."
+          },
+          {
+            "who": "farkas",
+            "text": "Can I say what I want? I want to come with you. Together. Your cock on me."
+          },
+          {
+            "who": "player",
+            "text": "*He asked. Out loud. Farkas asked me for something.*"
+          }
+        ],
+        "next": "come"
+      },
+      "come": {
+        "scene": "OARE_HJAndLicking",
+        "fallback": "OStim2PKneelingLyingMM",
+        "noBack": true,
+        "climax": {
+          "player": "hold",
+          "farkas": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You slide down along his side, take his cock in your fist and stroke, slow, then fast, licking the head between strokes, your own cock grinding against his thigh in the same rhythm."
+          },
+          {
+            "who": "farkas",
+            "text": "Don't stop. Please. Your tongue... I'm... I'm going to..."
+          }
+        ],
+        "next": "come-c"
+      },
+      "come-c": {
+        "noBack": true,
+        "climax": {
+          "farkas": "now",
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He comes first, a deep shuddering groan, thick spurts over your lips and your hand and his own belly."
+          },
+          {
+            "who": "farkas",
+            "text": "I'm... sorry, I'm all over you. I didn't know I could... that much."
+          }
+        ],
+        "next": "come-c2"
+      },
+      "come-c2": {
+        "noBack": true,
+        "climax": {
+          "farkas": "hold",
+          "player": "now"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come a heartbeat after against his thigh, spilling hot down his leg, both of you a mess together."
+          },
+          {
+            "who": "narrator",
+            "text": "It pulses out of you in thick hot spurts, your hips grinding against him, his hand clamped on your arse to keep you there."
+          },
+          {
+            "who": "player",
+            "text": "*Farkas, sticky and wrecked and grinning at the ceiling. I did that.*"
+          }
+        ],
+        "next": "after"
+      },
+      "after": {
+        "scene": "OARE_CuddleFromBehind",
+        "fallback": "OStim2PStandingApartMM",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Afterwards he wraps himself round you from behind like a bear round a honeycomb, his breath in your hair."
+          },
+          {
+            "who": "farkas",
+            "text": "Can I ask you something? Do I smell like a dog? Vilkas says I smell like a wet dog."
+          },
+          {
+            "who": "player",
+            "text": "*It isn't about the smell. He wants to know if I'm staying.*"
+          },
+          {
+            "who": "player",
+            "text": "You smell like the forge, and mead, and me."
+          },
+          {
+            "who": "farkas",
+            "text": "...Good. That's good."
+          }
+        ],
+        "prompt": "His arms are heavy and warm.",
+        "choices": [
+          {
+            "text": "Stay till morning",
+            "next": "stay",
+            "sets": {
+              "osvg.cmp.farkas.night": 2
+            }
+          },
+          {
+            "text": "Go before Tilma's up",
+            "next": "leave",
+            "sets": {
+              "osvg.cmp.farkas.night": 1
+            }
+          }
+        ]
+      },
+      "stay": {
+        "scene": "OARE_GentleEmbrace",
+        "fallback": "OStim2PStandingApartMM",
+        "noBack": true,
+        "dress": "all",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You stay. In the morning the door is ajar and someone's left a loaf, two hunks of cheese and two mugs on the chest. Two."
+          },
+          {
+            "who": "farkas",
+            "text": "Tilma knows. She cut the bread in half for us. She never cuts the bread for me."
+          },
+          {
+            "who": "farkas",
+            "text": "I'm going to tell Vilkas I slept good. Just that. He'll know anyway."
+          },
+          {
+            "who": "player",
+            "text": "*He's looking at that bread like it's a medal. So am I, a little.*"
+          },
+          {
+            "who": "farkas",
+            "text": "Next time I'll bring three mugs. In case you're thirsty after."
+          }
+        ],
+        "end": true
+      },
+      "leave": {
+        "scene": "OARE_GentleEmbrace",
+        "fallback": "OStim2PStandingApartMM",
+        "noBack": true,
+        "dress": "all",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You dress in the dark. At the door he catches your arm and pushes half the heel of a loaf into your hand."
+          },
+          {
+            "who": "farkas",
+            "text": "For breakfast. So you don't have to go up to the hall and get looked at."
+          },
+          {
+            "who": "farkas",
+            "text": "If anyone asks, I'll say I slept. Then I'll go red."
+          },
+          {
+            "who": "player",
+            "text": "Then say you slept with me, and go red anyway."
+          },
+          {
+            "who": "farkas",
+            "text": "...Vilkas would choke on his porridge. I'd like to see that."
+          },
+          {
+            "who": "player",
+            "text": "*He will. Vilkas will know at a glance. I find I don't mind.*"
+          }
+        ],
+        "end": true
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+* text=auto
+*.esp binary
+*.esm binary
+*.esl binary
+*.seq binary
+*.pex binary

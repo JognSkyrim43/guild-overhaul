@@ -1,0 +1,5644 @@
+{
+  "osvg-col-conj-contract": {
+    "title": "The Contract",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "phinis": {
+        "id": "Skyrim.esm|01C199"
+      }
+    },
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "phinis",
+        "player"
+      ]
+    },
+    "requires": {
+      "hour": [
+        20,
+        6
+      ],
+      "where": {
+        "indoors": true
+      }
+    },
+    "start": "desk",
+    "beats": {
+      "desk": {
+        "scene": "OStim2PStandingApartFemaleBehindMF",
+        "sets": {
+          "osvg.col.pact.dawn": 0,
+          "osvg.col.pact.harm": 0,
+          "osvg.col.pact.obey": 0,
+          "osvg.col.pact.silent": 0,
+          "osvg.col.pact.leave": 0,
+          "osvg.col.pact.touch": 0
+        },
+        "next": "page1",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Phinis doesn't turn from his desk. He holds a quill out over his shoulder until you take it, then a sheet of vellum, still curling from the press."
+          },
+          {
+            "who": "phinis",
+            "text": "Contract practical. Six clauses, three signatures. The circle holds exactly what you sign and not one word more."
+          },
+          {
+            "who": "player",
+            "text": "Which three do I need?"
+          },
+          {
+            "who": "phinis",
+            "text": "Need? I've never read one of these to the end in my life. That's what students are for. I'd forget something on purpose, if I were you. It makes for better notes."
+          },
+          {
+            "who": "player",
+            "text": "(He means it. He's already opened a fresh notebook.)"
+          }
+        ]
+      },
+      "page1": {
+        "prompt": "Page one. Sign one clause.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The first page has two clauses and room for one name. A rust-red fingerprint marks the space below the first clause."
+          },
+          {
+            "who": "phinis",
+            "text": "Time or temper. A dremora with no term stays as long as it likes. One with no restraint does whatever it likes, to whatever is nearest. You, mostly."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Serves until dawn",
+            "next": "page2",
+            "sets": {
+              "osvg.col.pact.dawn": 1
+            }
+          },
+          {
+            "text": "Does no harm",
+            "next": "page2",
+            "sets": {
+              "osvg.col.pact.harm": 1
+            }
+          }
+        ]
+      },
+      "page2": {
+        "prompt": "Page two. Sign one clause.",
+        "say": [
+          {
+            "who": "player",
+            "text": "Done. And the next?"
+          },
+          {
+            "who": "phinis",
+            "text": "Will or voice. Obeys the summoner, or keeps its mouth shut. You'd be amazed what they say when they're allowed to talk."
+          },
+          {
+            "who": "phinis",
+            "text": "Will and voice bind the act. Time, temper and touch bind the stay. Write that down; I won't."
+          },
+          {
+            "who": "player",
+            "text": "And if it doesn't obey?"
+          },
+          {
+            "who": "phinis",
+            "text": "Then it leads, and I take very good notes."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Obeys the summoner",
+            "next": "page3",
+            "sets": {
+              "osvg.col.pact.obey": 1
+            }
+          },
+          {
+            "text": "Keeps silent",
+            "next": "page3",
+            "sets": {
+              "osvg.col.pact.silent": 1
+            }
+          }
+        ]
+      },
+      "page3": {
+        "prompt": "Last page. Sign one clause.",
+        "say": [
+          {
+            "who": "phinis",
+            "text": "Last page. Leaves at your word, or touches no one but you. Mind the second one. I'm in the room."
+          },
+          {
+            "who": "player",
+            "text": "You could sit outside."
+          },
+          {
+            "who": "phinis",
+            "text": "And miss it? Sign."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Leaves at my word",
+            "next": "summon",
+            "sets": {
+              "osvg.col.pact.leave": 1
+            }
+          },
+          {
+            "text": "Touches no one else",
+            "next": "summon",
+            "sets": {
+              "osvg.col.pact.touch": 1
+            }
+          }
+        ]
+      },
+      "summon": {
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Phinis chalks a circle on the floorboards without looking at it, sits back in his chair and wets the nib of a second quill."
+          },
+          {
+            "who": "phinis",
+            "text": "Stand clear of the line. When the smoke stops, it's yours, or you're its. I'll be here. Writing."
+          },
+          {
+            "who": "player",
+            "text": "You're enjoying this."
+          },
+          {
+            "who": "phinis",
+            "text": "Professionally. Go on. Speak to it when it comes."
+          },
+          {
+            "who": "player",
+            "text": "(Three clauses signed. Three I let go. I hope I let go of the right ones.)"
+          }
+        ]
+      }
+    },
+    "sets": {
+      "osvg.do": 330,
+      "osvg.arg.index": 2,
+      "osvg.col.conj.summoned": 1,
+      "osvg.col.conj.contract": 1
+    }
+  },
+  "osvg-col-conj-contract-mm": {
+    "versionOf": "osvg-col-conj-contract",
+    "pairing": "MM",
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "phinis",
+        "player"
+      ]
+    },
+    "start": "desk",
+    "beats": {
+      "desk": {
+        "scene": "OStim2PStandingApartMM",
+        "sets": {
+          "osvg.col.pact.dawn": 0,
+          "osvg.col.pact.harm": 0,
+          "osvg.col.pact.obey": 0,
+          "osvg.col.pact.silent": 0,
+          "osvg.col.pact.leave": 0,
+          "osvg.col.pact.touch": 0
+        },
+        "next": "page1",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Phinis doesn't look up from his desk. He holds a quill out until you take it, then a sheet of vellum, still curling from the press."
+          },
+          {
+            "who": "phinis",
+            "text": "Contract practical. Six clauses, three signatures. The circle holds exactly what you sign and not one word more."
+          },
+          {
+            "who": "player",
+            "text": "Which three do I need?"
+          },
+          {
+            "who": "phinis",
+            "text": "Need? I've never read one of these to the end in my life. That's what students are for. I'd forget something on purpose, if I were you. It makes for better notes."
+          },
+          {
+            "who": "player",
+            "text": "(He means it. He's already opened a fresh notebook.)"
+          }
+        ]
+      },
+      "page1": {
+        "prompt": "Page one. Sign one clause.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The first page has two clauses and room for one name. A rust-red fingerprint marks the space below the first clause."
+          },
+          {
+            "who": "phinis",
+            "text": "Time or temper. A dremora with no term stays as long as it likes. One with no restraint does whatever it likes, to whatever is nearest. You, mostly."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Serves until dawn",
+            "next": "page2",
+            "sets": {
+              "osvg.col.pact.dawn": 1
+            }
+          },
+          {
+            "text": "Does no harm",
+            "next": "page2",
+            "sets": {
+              "osvg.col.pact.harm": 1
+            }
+          }
+        ]
+      },
+      "page2": {
+        "prompt": "Page two. Sign one clause.",
+        "say": [
+          {
+            "who": "player",
+            "text": "Done. And the next?"
+          },
+          {
+            "who": "phinis",
+            "text": "Will or voice. Obeys the summoner, or keeps its mouth shut. You'd be amazed what they say when they're allowed to talk."
+          },
+          {
+            "who": "phinis",
+            "text": "Will and voice bind the act. Time, temper and touch bind the stay. Write that down; I won't."
+          },
+          {
+            "who": "player",
+            "text": "And if it doesn't obey?"
+          },
+          {
+            "who": "phinis",
+            "text": "Then it leads, and I take very good notes."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Obeys the summoner",
+            "next": "page3",
+            "sets": {
+              "osvg.col.pact.obey": 1
+            }
+          },
+          {
+            "text": "Keeps silent",
+            "next": "page3",
+            "sets": {
+              "osvg.col.pact.silent": 1
+            }
+          }
+        ]
+      },
+      "page3": {
+        "prompt": "Last page. Sign one clause.",
+        "say": [
+          {
+            "who": "phinis",
+            "text": "Last page. Leaves at your word, or touches no one but you. Mind the second one. I'm in the room."
+          },
+          {
+            "who": "player",
+            "text": "You could sit outside."
+          },
+          {
+            "who": "phinis",
+            "text": "And miss it? Sign."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Leaves at my word",
+            "next": "summon",
+            "sets": {
+              "osvg.col.pact.leave": 1
+            }
+          },
+          {
+            "text": "Touches no one else",
+            "next": "summon",
+            "sets": {
+              "osvg.col.pact.touch": 1
+            }
+          }
+        ]
+      },
+      "summon": {
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Phinis chalks a circle on the floorboards without looking at it, sits back in his chair and wets the nib of a second quill."
+          },
+          {
+            "who": "phinis",
+            "text": "Stand clear of the line. When the smoke stops, it's yours, or you're its. I'll be here. Writing."
+          },
+          {
+            "who": "player",
+            "text": "You're enjoying this."
+          },
+          {
+            "who": "phinis",
+            "text": "Professionally. Go on. Speak to it when it comes."
+          },
+          {
+            "who": "player",
+            "text": "(Three clauses signed. Three I let go. I hope I let go of the right ones.)"
+          }
+        ]
+      }
+    },
+    "sets": {
+      "osvg.do": 330,
+      "osvg.arg.index": 1,
+      "osvg.col.conj.summoned": 1,
+      "osvg.col.conj.contract": 1
+    }
+  },
+  "osvg-col-conj-she-lead": {
+    "title": "Contract: Your Lead",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "dremora": {
+        "id": "GuildOverhaul.esp|00082A"
+      }
+    },
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "player",
+        "dremora"
+      ]
+    },
+    "start": "arrive",
+    "beats": {
+      "arrive": {
+        "scene": "OStim2PStandingSquattingMF",
+        "excitement": {
+          "player": 10
+        },
+        "next": "taunt",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The chalk circle smokes, then spits her out onto the floorboards: ash-grey skin, horns swept back like a blade's guard, armour that looks grown rather than forged."
+          },
+          {
+            "who": "narrator",
+            "text": "She looks at the room, at Phinis, at you. In that order, and with less interest each time."
+          },
+          {
+            "who": "player",
+            "text": "(She's taller than me. The contract says that doesn't matter. My knees haven't read the contract.)"
+          },
+          {
+            "who": "player",
+            "text": "Down. On your heels, in front of me."
+          },
+          {
+            "who": "narrator",
+            "text": "She squats at your feet because the circle makes her, and looks up at you like you're a stain on a good floor."
+          }
+        ]
+      },
+      "taunt": {
+        "prompt": "What do you want for it?",
+        "say": [
+          {
+            "who": "dremora",
+            "text": "Mortal. I have been commanded by kings of ash, on bridges over rivers of fire. You sound like a farm boy calling a goat.",
+            "emotion": "angry"
+          },
+          {
+            "who": "player",
+            "text": "The goat came when it was called. So did you."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 1
+              }
+            },
+            "who": "dremora",
+            "text": "You bought me until dawn. What do you want for it?"
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 0
+              }
+            },
+            "who": "dremora",
+            "text": "You bought me. For how long, you didn't write. What do you want for it?"
+          },
+          {
+            "who": "player",
+            "text": "(Everything. I want her to stop looking at me like that. I want her to keep looking at me like that.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Strip for me",
+            "next": "strip",
+            "sets": {
+              "osvg.col.conj.start": 1
+            }
+          },
+          {
+            "text": "Open your mouth",
+            "next": "mouth",
+            "sets": {
+              "osvg.col.conj.start": 2
+            }
+          }
+        ]
+      },
+      "strip": {
+        "undress": {
+          "dremora": "all"
+        },
+        "next": "mouth",
+        "say": [
+          {
+            "who": "player",
+            "text": "Take it off. Slowly. I paid for slow."
+          },
+          {
+            "who": "narrator",
+            "text": "She unbuckles the armour plate by plate and lets each piece drop with a clang, like she's throwing coins at a beggar. Under it she's hard grey muscle and black nipples, and a smell like a struck match."
+          },
+          {
+            "who": "dremora",
+            "text": "Look all you like, summoner. Looking is free. It's the rest that costs.",
+            "emotion": "smug"
+          },
+          {
+            "who": "player",
+            "text": "(I've seen naked women. I've never seen one make it sound like a threat.)"
+          }
+        ]
+      },
+      "mouth": {
+        "scene": "OARE_FSquatting_FellatioHoldHead",
+        "fallback": "OStim2PSquattingBlowjobHoldingHeadMF",
+        "speed": 1,
+        "undress": {
+          "player": [
+            "bottom"
+          ],
+          "dremora": "all"
+        },
+        "excitement": {
+          "player": 30
+        },
+        "next": "throat",
+        "say": [
+          {
+            "who": "player",
+            "text": "Mouth. Hands on my hips, eyes up."
+          },
+          {
+            "who": "narrator",
+            "text": "You take her by the horns. They're warm and ridged and fit your fists. She takes your cock in her mouth with all the enthusiasm of a clerk stamping forms."
+          },
+          {
+            "who": "narrator",
+            "text": "Her tongue is rough as a cat's and scalding, dragging along the underside of your cock every time she pulls back."
+          },
+          {
+            "who": "narrator",
+            "text": "Halfway down she stops, looks up and pulls off with a wet pop."
+          },
+          {
+            "who": "dremora",
+            "text": "Is this the whole spell? I've been banished with more ceremony."
+          },
+          {
+            "who": "player",
+            "text": "Less talking. More throat."
+          }
+        ]
+      },
+      "throat": {
+        "scene": "OStim2PSquattingFaceFuckMF",
+        "speed": 2,
+        "excitement": {
+          "player": 45
+        },
+        "next": "lay",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You hold her horns and fuck her face. She takes it without blinking, throat working, spit running down her chin onto her chest."
+          },
+          {
+            "who": "player",
+            "text": "Eyes up. I want you watching me while you choke on it."
+          },
+          {
+            "who": "player",
+            "text": "(She isn't even gagging. She's bored. I can feel her being bored around my cock.)"
+          },
+          {
+            "who": "narrator",
+            "text": "She hums around you. It sounds exactly like a yawn. \"Subject's teeth are retracted,\" Phinis remarks to his notebook. \"Interesting.\""
+          }
+        ]
+      },
+      "lay": {
+        "scene": "OARE_MissionaryHoldingLegs",
+        "fallback": "OStim2PMissionaryLegsUpMF",
+        "speed": 1,
+        "excitement": {
+          "player": 50,
+          "dremora": 20
+        },
+        "prompt": "She's bored. And she has teeth.",
+        "say": [
+          {
+            "who": "player",
+            "text": "On your back. Legs up. Heels on my chest."
+          },
+          {
+            "who": "narrator",
+            "text": "She lies down on the floorboards like it's a bed she didn't choose and props her heels on your chest. You push into her. Her cunt grips you like a fist in a furnace, slick and scalding, and she doesn't so much as sigh."
+          },
+          {
+            "who": "dremora",
+            "text": "There. You're in. Congratulations. Shall I clap?"
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.harm": 0
+              }
+            },
+            "who": "narrator",
+            "text": "When you shift her ankle she turns her head and bites your wrist, hard enough to draw a bead of blood. 'Does no harm' was the page you skipped."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.harm": 0
+              }
+            },
+            "who": "player",
+            "text": "Fuck! You little —"
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.harm": 0
+              }
+            },
+            "who": "dremora",
+            "text": "Little? Say that again with your cock inside me, mortal. I dare you.",
+            "emotion": "happy"
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.harm": 1
+              }
+            },
+            "who": "narrator",
+            "text": "She bares her teeth at your wrist and stops a hair from the skin. The clause you signed hums in the circle like a plucked string."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.harm": 1
+              }
+            },
+            "who": "dremora",
+            "text": "'Does no harm.' Pity. You have such a bitable little wrist.",
+            "emotion": "happy"
+          },
+          {
+            "who": "player",
+            "text": "Keep your teeth to yourself and your cunt tight. That's all I need from you."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Pin her down",
+            "next": "pin",
+            "sets": {
+              "osvg.col.grade.conjuration": 2,
+              "osvg.arg.grade": 3,
+              "osvg.col.conj.over": 0
+            }
+          },
+          {
+            "text": "Make her wait",
+            "next": "pace",
+            "sets": {
+              "osvg.col.grade.conjuration": 2,
+              "osvg.arg.grade": 3,
+              "osvg.col.conj.over": 0
+            }
+          },
+          {
+            "text": "Let her take over",
+            "next": "over",
+            "sets": {
+              "osvg.col.grade.conjuration": 1,
+              "osvg.arg.grade": 2,
+              "osvg.col.conj.over": 1
+            }
+          }
+        ]
+      },
+      "pin": {
+        "scene": "OARE_MatingPressHoldingHands",
+        "fallback": "OStim2PMissionaryLegsStretchedMF",
+        "speed": 2,
+        "excitement": {
+          "player": 70,
+          "dremora": 55
+        },
+        "next": "pin2",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You fold her knees to her chest, catch both her wrists and pin them to the boards over her head. Your weight drives your cock so deep into her wet heat that her horns scrape the floor, and her cunt squeezes you hard on every thrust."
+          },
+          {
+            "who": "dremora",
+            "text": "...Oh.",
+            "emotion": "surprised"
+          },
+          {
+            "who": "player",
+            "text": "Look at me. Not at the ceiling. Not at him. Me."
+          },
+          {
+            "who": "narrator",
+            "text": "She looks. Something in her face changes, the way a fire changes when the wind turns."
+          },
+          {
+            "who": "dremora",
+            "text": "There's a spine in you after all. Use it, then. Harder. Make me remember your name.",
+            "emotion": "aroused"
+          }
+        ]
+      },
+      "pin2": {
+        "scene": "OARE_MatingPress",
+        "fallback": "OStim2PMissionaryLegsStretchedMF",
+        "speed": 3,
+        "excitement": {
+          "player": 85,
+          "dremora": 80
+        },
+        "next": "finish",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You fuck her into the floor. Her heels lock behind your back now instead of pushing at your chest, and she's meeting every thrust."
+          },
+          {
+            "who": "dremora",
+            "text": "Yes — like that, you stubborn little animal — don't you dare slow down —"
+          },
+          {
+            "who": "player",
+            "text": "I'll slow down when I like. Take it. Take all of it, you smug bitch. Feel me in your belly."
+          },
+          {
+            "who": "player",
+            "text": "(She's talking to me differently. Like I'm something that might be worth keeping.)"
+          },
+          {
+            "who": "player",
+            "text": "Who's bored now?"
+          },
+          {
+            "who": "dremora",
+            "text": "...Not me. Ash and embers. Not me."
+          }
+        ]
+      },
+      "pace": {
+        "scene": "OARE_MissionarySpreadLegs",
+        "fallback": "OStim2PMissionaryMF",
+        "speed": 1,
+        "excitement": {
+          "player": 65,
+          "dremora": 60
+        },
+        "next": "pace2",
+        "say": [
+          {
+            "who": "player",
+            "text": "Not yet. You don't come until I say, dremora. You're bound to obey. Obey that."
+          },
+          {
+            "who": "narrator",
+            "text": "You pull out to the tip every time her cunt starts to flutter, slide back in slow, and stop. Her heels dig into your chest. Her lip curls back off her teeth."
+          },
+          {
+            "who": "dremora",
+            "text": "You petty little — move, mortal, move —",
+            "emotion": "angry"
+          },
+          {
+            "who": "player",
+            "text": "Ask nicely."
+          },
+          {
+            "who": "player",
+            "text": "(She's soaking my balls. She's shaking. A daedra is shaking because I won't fuck her.)"
+          }
+        ]
+      },
+      "pace2": {
+        "scene": "OARE_Missionary",
+        "fallback": "OStim2PMissionaryMF",
+        "speed": 2,
+        "excitement": {
+          "player": 80,
+          "dremora": 90
+        },
+        "next": "finish",
+        "say": [
+          {
+            "who": "dremora",
+            "text": "...Please. Fuck me. Please, summoner."
+          },
+          {
+            "who": "narrator",
+            "text": "The word comes out of her like a pulled tooth. You give her three long, deep strokes, then stop again, buried to the root, and feel her cunt clench and beg around you."
+          },
+          {
+            "who": "player",
+            "text": "Better. Again. Louder, so Phinis can spell it."
+          },
+          {
+            "who": "dremora",
+            "text": "Please —"
+          },
+          {
+            "who": "narrator",
+            "text": "You fuck her properly then, hard and deep, and the sound she makes has nothing bored left in it."
+          }
+        ]
+      },
+      "over": {
+        "scene": "OARE_CowgirlSquattingLetGo",
+        "fallback": "OStim2PCowgirlMF",
+        "speed": 2,
+        "excitement": {
+          "player": 70,
+          "dremora": 60
+        },
+        "next": "over2",
+        "say": [
+          {
+            "who": "player",
+            "text": "Fine. Show me, then. Since you know better."
+          },
+          {
+            "who": "narrator",
+            "text": "She's up before you've finished the sentence, rolling you onto your back and squatting over your cock, feet planted, hands on her knees. She drops onto you like she's sitting on a throne she owns."
+          },
+          {
+            "who": "dremora",
+            "text": "Better. Lie there. Look pretty. Leave the work to someone who's done it before.",
+            "emotion": "smug"
+          },
+          {
+            "who": "player",
+            "text": "(I signed 'obeys'. She's obeying. She's just obeying the one order that lets her do whatever she wants.)"
+          }
+        ]
+      },
+      "over2": {
+        "scene": "OARE_CowgirlLeanBack",
+        "fallback": "OStim2PCowgirlHoldingHipMF",
+        "speed": 3,
+        "excitement": {
+          "player": 85,
+          "dremora": 80
+        },
+        "next": "finish",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She leans back on her hands and rides you hard, hips snapping, the boards creaking under your shoulders. She isn't bored now. She's hungry, and she's taking it out of you."
+          },
+          {
+            "who": "narrator",
+            "text": "Her tits bounce, her cunt clenches wetly on every drop, and her nails rake red lines down your thighs."
+          },
+          {
+            "who": "dremora",
+            "text": "Is this what you wanted, summoner? To be ridden by a daedra on a schoolroom floor?"
+          },
+          {
+            "who": "player",
+            "text": "Yes. Gods, yes."
+          },
+          {
+            "who": "dremora",
+            "text": "Then say thank you.",
+            "emotion": "happy"
+          },
+          {
+            "who": "player",
+            "text": "...Thank you."
+          }
+        ]
+      },
+      "finish": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "prompt": "The circle is still warm.",
+        "say": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.over": 0
+              }
+            },
+            "who": "narrator",
+            "text": "Your balls draw up tight. You grab her hips and slam into her once, twice, and then you're coming, cock jerking deep inside her, spilling rope after hot rope into that scalding cunt."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.over": 1
+              }
+            },
+            "who": "narrator",
+            "text": "She grinds down and doesn't let you move. You come because she decides you will, cock jerking deep inside her, spilling rope after hot rope into that scalding cunt."
+          },
+          {
+            "who": "narrator",
+            "text": "She clenches down and milks you through every pulse, eyes on your face, lips parted. On the last one she shudders, a hard rolling spasm up her belly, and a sound escapes her that she clearly didn't permit."
+          },
+          {
+            "who": "dremora",
+            "text": "...Done? The circle is still warm."
+          },
+          {
+            "who": "player",
+            "text": "(She came. She'll deny it to her grave. I felt her squeeze me.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Her mouth, again",
+            "next": "again"
+          },
+          {
+            "text": "That's enough",
+            "next": "after",
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 1
+              }
+            }
+          },
+          {
+            "text": "That's enough",
+            "next": "hook",
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 0
+              }
+            }
+          }
+        ]
+      },
+      "again": {
+        "scene": "OARE_SittingFellatioHandOnHead",
+        "fallback": "OStim2PMaleSittingBlowJobMF",
+        "speed": 1,
+        "excitement": {
+          "player": 50
+        },
+        "noBack": true,
+        "next": "again2",
+        "say": [
+          {
+            "who": "player",
+            "text": "Clean it. With your tongue. Now."
+          },
+          {
+            "who": "dremora",
+            "text": "Order me properly, mortal."
+          },
+          {
+            "who": "player",
+            "text": "Kneel between my legs and clean my cock with your tongue, dremora. Every drop."
+          },
+          {
+            "who": "narrator",
+            "text": "That's the first order she seems to like. She kneels, takes you back into her mouth and doesn't stop when you twitch. Your hand finds her horn again. She lets it stay."
+          },
+          {
+            "who": "player",
+            "text": "(Softer than I expected. Slower. Like she's learning what I taste like.)"
+          }
+        ]
+      },
+      "again2": {
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She works you with her lips and her rough tongue until you're hard again, then sucks, hollow-cheeked, until your hips lift off the floor."
+          },
+          {
+            "who": "player",
+            "text": "Don't stop. Gods, your mouth. Take all of it."
+          }
+        ],
+        "next": "again2-c"
+      },
+      "again2-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come in her mouth with your fist round her horn. She swallows every pulse, keeps sucking past the point where it hurts, then lets you slip out and wipes her mouth with her thumb."
+          },
+          {
+            "who": "dremora",
+            "text": "Better. In a century or two you might be adequate.",
+            "emotion": "smug"
+          },
+          {
+            "who": "player",
+            "text": "Adequate? You came on my cock and swallowed the rest. Say thank you."
+          },
+          {
+            "who": "dremora",
+            "text": "...Thank you, summoner."
+          }
+        ],
+        "next": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 0
+              }
+            },
+            "beat": "hook"
+          },
+          {
+            "beat": "after"
+          }
+        ]
+      },
+      "after": {
+        "scene": "OStim2PSittingMF",
+        "dress": "all",
+        "noBack": true,
+        "next": "notes",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She sits across from you on the floorboards while the circle dims, buckling her armour back on piece by piece. Her eyes don't leave your face."
+          },
+          {
+            "who": "dremora",
+            "text": "Your contract was dull, summoner. You were less dull than your contract. Daedra don't give compliments. We give receipts."
+          },
+          {
+            "who": "player",
+            "text": "Then here's yours. Kneel. Kiss my hand. Then go."
+          },
+          {
+            "who": "narrator",
+            "text": "She looks at your hand for a long moment. Then she kneels and presses her mouth to your knuckles, slow, and smiles against them."
+          }
+        ]
+      },
+      "notes": {
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.over": 0
+              }
+            },
+            "who": "narrator",
+            "text": "Phinis turns a page. \"Summoner led throughout. Subject bored, then not.\""
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.over": 1
+              }
+            },
+            "who": "narrator",
+            "text": "Phinis turns a page. \"Summoner led, then handed the lead over and said thank you for it. Underline 'thank you'.\""
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.harm": 0
+              }
+            },
+            "who": "narrator",
+            "text": "\"Bite on the summoner's wrist: noted, not healed,\" he adds."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.harm": 1
+              }
+            },
+            "who": "narrator",
+            "text": "\"Attempted bite. Clause held. Disappointing,\" he adds."
+          },
+          {
+            "who": "dremora",
+            "text": "Summon me again when you've learned to want something bigger than this room, mortal."
+          },
+          {
+            "who": "player",
+            "text": "Next time I'll write the contract longer. Every clause about you on your knees."
+          },
+          {
+            "who": "narrator",
+            "text": "She's still smiling when the circle takes her."
+          }
+        ]
+      },
+      "hook": {
+        "scene": "OStim2PSittingMF",
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The circle should be dimming. It isn't. She doesn't reach for her armour."
+          },
+          {
+            "who": "narrator",
+            "text": "She looks at the window, then at you, and smiles like someone who has read the contract to the end."
+          },
+          {
+            "who": "dremora",
+            "text": "You never wrote a dawn, summoner. Go on. Try to dismiss me.",
+            "emotion": "smug"
+          },
+          {
+            "who": "player",
+            "text": "(Phinis told me to forget something on purpose. I'm starting to remember what.)"
+          }
+        ]
+      }
+    }
+  },
+  "osvg-col-conj-she-taken": {
+    "title": "Contract: Her Lead",
+    "pairing": "FM",
+    "trigger": "quest",
+    "cast": {
+      "dremora": {
+        "id": "GuildOverhaul.esp|00082A"
+      }
+    },
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "dremora",
+        "player"
+      ],
+      "dominant": [
+        "dremora"
+      ]
+    },
+    "requires": {
+      "flags": {
+        "osvg.col.pact.obey": 0
+      }
+    },
+    "start": "arrive",
+    "beats": {
+      "arrive": {
+        "scene": "OARE_HoldingChin",
+        "excitement": {
+          "player": 10
+        },
+        "next": "hold",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The chalk circle smokes and she steps out of it as if out of a bath: ash-grey, horned, armour like black glass. Before you can speak she has your chin in her fingers."
+          },
+          {
+            "who": "narrator",
+            "text": "She turns your face to the lamp, left, then right, as if she were pricing you. Her lips move. No sound comes out."
+          },
+          {
+            "who": "player",
+            "text": "(Silence. I signed silence. I didn't sign obedience.)"
+          },
+          {
+            "who": "narrator",
+            "text": "That is worse than any words. She says something slowly, so you can read it on her lips. You don't know the language. You know the tone."
+          },
+          {
+            "who": "player",
+            "text": "I'm your summoner. Let go of my face."
+          },
+          {
+            "who": "narrator",
+            "text": "She doesn't. Her thumb moves along your jaw, considering."
+          }
+        ]
+      },
+      "hold": {
+        "scene": "OARE_HoldingChinHug",
+        "prompt": "Her face is an inch from yours.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She steps in close. One hand stays on your chin; the other settles at the small of your back, the way you'd rest a hand on a horse you've just bought."
+          },
+          {
+            "who": "player",
+            "text": "(She smells like a forge. She's warm everywhere she touches me.)"
+          },
+          {
+            "who": "narrator",
+            "text": "Behind you the quill scratches. \"Subject has initiated contact,\" Phinis murmurs. \"Summoner has not.\""
+          }
+        ],
+        "choices": [
+          {
+            "text": "Stare her down",
+            "next": "kneel",
+            "sets": {
+              "osvg.col.conj.start": 1
+            }
+          },
+          {
+            "text": "Ask what she wants",
+            "next": "kneel-ask",
+            "sets": {
+              "osvg.col.conj.start": 2
+            }
+          }
+        ]
+      },
+      "kneel": {
+        "scene": "OARE_MaleStandingFemaleSquatting",
+        "undress": {
+          "player": [
+            "top"
+          ]
+        },
+        "next": "strap",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You hold her stare. She smiles at that, slow and delighted, and pushes down on your shoulders until your knees give and you're squatting at her feet."
+          },
+          {
+            "who": "player",
+            "text": "(Wrong move. Or exactly the right one. She liked it.)"
+          }
+        ]
+      },
+      "kneel-ask": {
+        "scene": "OARE_MaleStandingFemaleSquatting",
+        "undress": {
+          "player": [
+            "top"
+          ]
+        },
+        "next": "strap",
+        "say": [
+          {
+            "who": "player",
+            "text": "What do you want?"
+          },
+          {
+            "who": "narrator",
+            "text": "She mouths one word, slowly, so you can't mistake it, then pushes down on your shoulders until you're squatting at her feet. You didn't need to read lips for that one."
+          },
+          {
+            "who": "player",
+            "text": "(I think it was 'you'. I think I'm what she wants.)"
+          }
+        ]
+      },
+      "strap": {
+        "excitement": {
+          "player": 25
+        },
+        "next": "bend",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She unbuckles a plate at her hip. Under it, strapped to her like it grew there, is a cock of black ridged horn, polished and warm from her body."
+          },
+          {
+            "who": "player",
+            "text": "You're joking."
+          },
+          {
+            "who": "narrator",
+            "text": "She isn't. She taps it against your lips, twice, the way you'd knock on a door, and waits until you open your mouth."
+          },
+          {
+            "who": "player",
+            "text": "(It tastes of iron and smoke. My face is burning and my cock is hard and I hate that Phinis can see both.)"
+          }
+        ]
+      },
+      "bend": {
+        "scene": "OARE_StandingSexForwardBend",
+        "speed": 1,
+        "equip": {
+          "dremora": [
+            "strapon"
+          ]
+        },
+        "undress": {
+          "player": "all"
+        },
+        "excitement": {
+          "player": 35
+        },
+        "next": "bend2",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She hauls you up by the arm, turns you round and bends you forward. Her fingers spread you, slick with something that tingles."
+          },
+          {
+            "who": "narrator",
+            "text": "The strap goes in slow. Ridged horn stretches you open inch by inch, and every ridge drags over the spot inside that makes your cock jerk and drip onto the floor."
+          },
+          {
+            "who": "narrator",
+            "text": "Then not slow."
+          },
+          {
+            "who": "player",
+            "text": "Fuck — fuck, you could have warned me —"
+          },
+          {
+            "who": "narrator",
+            "text": "She can't. You made sure of that. She pats the small of your back, almost kindly, and starts to fuck you."
+          },
+          {
+            "who": "player",
+            "text": "(It's too much. It's not enough. I don't know which way my body wants to move.)"
+          }
+        ]
+      },
+      "bend2": {
+        "speed": 2,
+        "excitement": {
+          "player": 50
+        },
+        "prompt": "She fucks you like you're hers.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Her grip on your hips tightens. Every thrust shoves you half a step forward, and she drags you back onto the strap by the hips like she's correcting a stubborn mule."
+          },
+          {
+            "who": "player",
+            "text": "That's — you're — gods, you're enjoying this."
+          },
+          {
+            "who": "narrator",
+            "text": "No answer. Just the wet slap of it, her breath through her nose, and the quill behind you, quick as a sparrow."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Command her",
+            "next": "command",
+            "sets": {
+              "osvg.col.grade.conjuration": 1,
+              "osvg.arg.grade": 2
+            }
+          },
+          {
+            "text": "Push back onto her",
+            "next": "carry",
+            "sets": {
+              "osvg.col.grade.conjuration": 2,
+              "osvg.arg.grade": 3
+            }
+          }
+        ]
+      },
+      "command": {
+        "scene": "OARE_HoldingArmsStandingBack",
+        "speed": 3,
+        "excitement": {
+          "player": 70
+        },
+        "next": "command2",
+        "say": [
+          {
+            "who": "player",
+            "text": "Dremora. I summoned you. On your knees. That is an order."
+          },
+          {
+            "who": "narrator",
+            "text": "She answers by taking both your wrists and pulling your arms back until your spine bows like a drawn bow, and then she fucks the order straight out of your mouth."
+          },
+          {
+            "who": "narrator",
+            "text": "\"Commands to an unbound will,\" says Phinis to his notebook. \"Ineffective. Underline that.\""
+          },
+          {
+            "who": "player",
+            "text": "(She heard me. She heard me and decided not to. That's the part I can't get out of my head.)"
+          }
+        ]
+      },
+      "command2": {
+        "excitement": {
+          "player": 85
+        },
+        "next": "peak",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She leans over you, her breasts against your back. She turns your chin until you can see her mouth. *Tight.* Then, smiling: *Mine.*"
+          },
+          {
+            "who": "narrator",
+            "text": "You feel every slow, deep stroke of the strap grinding into your ass, your cock bobbing and leaking under you."
+          },
+          {
+            "who": "player",
+            "text": "Gods. Gods. Don't stop. Fuck my ass, don't stop."
+          },
+          {
+            "who": "narrator",
+            "text": "She wasn't going to."
+          }
+        ]
+      },
+      "carry": {
+        "scene": "OARE_RearCarryingSex",
+        "speed": 2,
+        "excitement": {
+          "player": 70
+        },
+        "next": "carry2",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You push back onto her. Once, then again, meeting her. She stops dead for a heartbeat, surprised, then hooks her arms under your thighs and lifts you off the floor."
+          },
+          {
+            "who": "player",
+            "text": "Put me — oh. Oh, fuck."
+          },
+          {
+            "who": "narrator",
+            "text": "She holds you open on the strap with your back against her chest and your feet kicking at nothing, and bounces you on it like you weigh no more than a cloak."
+          },
+          {
+            "who": "player",
+            "text": "(Nobody has ever carried me. Not like this. Not like a thing they own and like.)"
+          }
+        ]
+      },
+      "carry2": {
+        "speed": 3,
+        "excitement": {
+          "player": 85
+        },
+        "next": "peak",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Every bounce drives the strap deep and slaps your cock against your belly, leaking."
+          },
+          {
+            "who": "narrator",
+            "text": "Her teeth find your shoulder. You brace for the bite. Her lips close over her teeth."
+          },
+          {
+            "who": "player",
+            "text": "More. Please. More."
+          },
+          {
+            "who": "narrator",
+            "text": "She catches you looking back and mouths one word: *Beg.*"
+          },
+          {
+            "who": "narrator",
+            "text": "Her laugh is silent. You feel it shake through her chest into your back."
+          }
+        ]
+      },
+      "peak": {
+        "climax": {
+          "player": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She reaches round and wraps her hand around your cock, slick with your own leaking, and gives you three hard strokes, no more."
+          },
+          {
+            "who": "dremora",
+            "text": "Three. That's all you get."
+          }
+        ],
+        "next": "peak-c"
+      },
+      "peak-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "It's all it takes. You come with a shout, cock pulsing in her fist, splattering Phinis's floorboards while she keeps the strap buried in you and feels you clench around it."
+          },
+          {
+            "who": "narrator",
+            "text": "She fucks you slowly through the aftershocks until you're twitching and oversensitive. Then she pulls out, unhurried, and lets you drop."
+          },
+          {
+            "who": "player",
+            "text": "(Done. She decided. I didn't get a vote.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Reach for her",
+            "next": "again"
+          },
+          {
+            "text": "Stay where she left you",
+            "next": "after",
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 1
+              }
+            }
+          },
+          {
+            "text": "Stay where she left you",
+            "next": "hook",
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 0
+              }
+            }
+          }
+        ],
+        "prompt": "She's already turning back to the circle."
+      },
+      "again": {
+        "scene": "OARE_StandingRearSexMasturbation",
+        "speed": 1,
+        "excitement": {
+          "player": 50
+        },
+        "noBack": true,
+        "next": "again2",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You catch her wrist. She looks at your hand on her the way she looked at your chin: a purchase she's reconsidering."
+          },
+          {
+            "who": "player",
+            "text": "Again. If you're not bored yet."
+          },
+          {
+            "who": "narrator",
+            "text": "She bends you over a second time and puts your own hand on your cock. The meaning needs no words: you'll stroke for her while she takes you again."
+          },
+          {
+            "who": "player",
+            "text": "(I asked for this. I asked a daedra for this. Phinis is writing it down.)"
+          }
+        ]
+      },
+      "again2": {
+        "speed": 2,
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She takes her time, pounding you while you stroke yourself raw for her."
+          },
+          {
+            "who": "player",
+            "text": "Harder. Fuck me harder, I'm — gods, I'm close again —"
+          }
+        ],
+        "next": "again2-c"
+      },
+      "again2-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "When you come the second time it's thin and aching, dribbling over your knuckles while your ass clenches helplessly around her strap."
+          },
+          {
+            "who": "player",
+            "text": "(Still not a word out of her. Just her hips, and that look over my shoulder like she's counting what I'm worth.)"
+          },
+          {
+            "who": "narrator",
+            "text": "Then she stops mid-stroke, looks at the window, and pulls out as if you were a book she'd finished."
+          }
+        ],
+        "next": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 0
+              }
+            },
+            "beat": "hook"
+          },
+          {
+            "beat": "after"
+          }
+        ]
+      },
+      "after": {
+        "scene": "OARE_DevourDrainedFemaleStanding",
+        "unequip": {
+          "dremora": [
+            "strapon"
+          ]
+        },
+        "dress": "all",
+        "mute": {
+          "dremora": false
+        },
+        "noBack": true,
+        "next": "notes",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You stand, barely. She stands in front of you, dressing as she goes, and watches your head hang. As the circle starts to pull her back, the silence clause lets go of her a moment early."
+          },
+          {
+            "who": "dremora",
+            "text": "Next time, summoner, write me a mouth into the contract. I had so many things to say to you.",
+            "emotion": "smug"
+          },
+          {
+            "who": "player",
+            "text": "Say one now."
+          },
+          {
+            "who": "dremora",
+            "text": "You push back like a mortal who wants to be owned. I'll remember that."
+          }
+        ]
+      },
+      "notes": {
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Phinis closes the notebook on his pen. \"Silence held. Obedience absent. Summoner compliant by the end, which is not the same thing as obedient. I have ninety lines.\""
+          },
+          {
+            "who": "player",
+            "text": "You could have stopped it."
+          },
+          {
+            "who": "narrator",
+            "text": "\"I could,\" says Phinis. \"You didn't ask me to.\""
+          },
+          {
+            "who": "player",
+            "text": "(I didn't. I'm not sure I would have.)"
+          }
+        ]
+      },
+      "hook": {
+        "scene": "OARE_HoldingChin",
+        "unequip": {
+          "dremora": [
+            "strapon"
+          ]
+        },
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The circle should be dimming. It isn't. She doesn't reach for her armour."
+          },
+          {
+            "who": "narrator",
+            "text": "She takes your chin again, turns your face to the dark window, then back, and smiles like someone who has read the contract to the end."
+          },
+          {
+            "who": "narrator",
+            "text": "Her lips shape it slowly, so you can't miss it: *Dawn?*"
+          },
+          {
+            "who": "player",
+            "text": "(Phinis told me to forget something on purpose. I'm starting to remember what.)"
+          }
+        ]
+      }
+    },
+    "mute": {
+      "dremora": true
+    }
+  },
+  "osvg-col-conj-she-overtime-word": {
+    "title": "Contract: No Dawn",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "dremora": {
+        "id": "GuildOverhaul.esp|00082A"
+      }
+    },
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "player",
+        "dremora"
+      ]
+    },
+    "requires": {
+      "flags": {
+        "osvg.col.pact.leave": 1
+      }
+    },
+    "start": "refuse",
+    "beats": {
+      "refuse": {
+        "scene": "AnubsSwordCg-1",
+        "fallback": "OStim2PSittingMF",
+        "excitement": {
+          "player": 10
+        },
+        "sets": {
+          "osvg.col.conj.order": 0
+        },
+        "next": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 1
+              }
+            },
+            "beat": "order"
+          },
+          {
+            "beat": "refuse2"
+          }
+        ],
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You say the dismissal Phinis wrote in the margin. The circle stays dark. The dremora stays exactly where she is, buckling nothing back on."
+          },
+          {
+            "who": "dremora",
+            "text": "Leaves at your word, scrap. You just read his. Your word has to mean it.",
+            "emotion": "smug"
+          },
+          {
+            "who": "player",
+            "text": "Then go."
+          },
+          {
+            "who": "narrator",
+            "text": "Nothing. The circle doesn't even flicker."
+          },
+          {
+            "who": "dremora",
+            "text": "There. You heard it too. And there's no dawn in your contract."
+          },
+          {
+            "who": "player",
+            "text": "(It doesn't mean it. Gods help me, my mouth doesn't mean it.)"
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 1
+              }
+            },
+            "who": "player",
+            "text": "Stop, then. That's an order."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 1
+              }
+            },
+            "who": "dremora",
+            "text": "'Obeys the summoner.' For the act, and I obeyed every dull order. This is after. And stop what? Be precise. You never were."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 0
+              }
+            },
+            "who": "dremora",
+            "text": "Ah. My mouth. Did you miss it? I have nine hours of things to say to you."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 0
+              }
+            },
+            "who": "dremora",
+            "text": "By the third hour you'll wish you'd signed for obedience."
+          },
+          {
+            "who": "dremora",
+            "text": "Down."
+          },
+          {
+            "who": "narrator",
+            "text": "Your body obeys before you decide anything. Your knees fold and you land on the boards, propped on your hands. She stands over you and rests the point of her blade on your chest. Your arms won't lift you."
+          }
+        ]
+      },
+      "order": {
+        "prompt": "One order. Word it carefully.",
+        "say": [
+          {
+            "who": "dremora",
+            "text": "One order, then, scrap. Word it well. I'll keep it to the letter until I decide the night is over."
+          },
+          {
+            "who": "player",
+            "text": "(One order. A whole night. And she's smiling like she's already read it.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "\"Make me come.\"",
+            "next": "order-come",
+            "sets": {
+              "osvg.col.conj.order": 1
+            }
+          },
+          {
+            "text": "\"Go slow.\"",
+            "next": "order-slow",
+            "sets": {
+              "osvg.col.conj.order": 2
+            }
+          }
+        ]
+      },
+      "order-come": {
+        "scene": "OStim2PStandingApartHandjobMF",
+        "undress": {
+          "player": [
+            "bottom"
+          ]
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "player",
+            "text": "Make me come."
+          },
+          {
+            "who": "dremora",
+            "text": "As you command.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "She yanks your trousers open, spits in her palm and takes your cock in a fist like a vice. Four hard, fast strokes, nothing kind in any of them."
+          }
+        ],
+        "next": "order-come-c"
+      },
+      "order-come-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come before you're ready, spurting onto the boards between her feet with a shout, and it hurts as much as it feels good. She wipes her hand on your chest."
+          },
+          {
+            "who": "dremora",
+            "text": "Done. You said come. You didn't say enjoy it, and you didn't say once."
+          },
+          {
+            "who": "player",
+            "text": "(She's going to obey me all night. Gods help me.)"
+          }
+        ],
+        "next": "refuse2"
+      },
+      "order-slow": {
+        "next": "refuse2",
+        "say": [
+          {
+            "who": "player",
+            "text": "Go slow."
+          },
+          {
+            "who": "dremora",
+            "text": "As you command. Slow it is. Slow until dawn.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "She opens your trousers and drags one fingernail down your cock, root to tip, so slowly the candle gutters before she reaches the end. Then she starts again at the root."
+          },
+          {
+            "who": "dremora",
+            "text": "Slow, scrap. Every time you get close. Every hour. You'll beg me to break your order, and I won't. I'm obedient."
+          },
+          {
+            "who": "player",
+            "text": "(I gave her the whip and told her where to hit.)"
+          }
+        ]
+      },
+      "refuse2": {
+        "scene": "AnubsSwordCg-1",
+        "prompt": "\"Say it.\"",
+        "say": [
+          {
+            "who": "dremora",
+            "text": "Look at you. A little mage flat on the floor who can't even sit up, mouth hanging open. Do you know what we call your kind in the Deadlands, scrap?"
+          },
+          {
+            "who": "player",
+            "text": "Something rude, I expect."
+          },
+          {
+            "who": "dremora",
+            "text": "Livestock. Say it."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Say it",
+            "next": "watch",
+            "sets": {
+              "osvg.col.conj.start": 1
+            }
+          },
+          {
+            "text": "Make me",
+            "next": "watch-dare",
+            "sets": {
+              "osvg.col.conj.start": 2
+            }
+          }
+        ],
+        "fallback": "OStim2PStandingApartMF"
+      },
+      "watch": {
+        "scene": "AnubsSwordCg-2",
+        "fallback": "OStim2PSittingMF",
+        "undress": {
+          "dremora": "all",
+          "player": "all"
+        },
+        "excitement": {
+          "player": 20
+        },
+        "next": "ride",
+        "say": [
+          {
+            "who": "player",
+            "text": "...Livestock."
+          },
+          {
+            "who": "dremora",
+            "text": "Good beast. Sit. Watch.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "The blade lifts off your chest and you sit up on the boards, because she allows it. She squats beside you, bare, spreads her cunt open with two fingers and rubs her clit, slow and wet, as if you're a candle she's reading by. Your cock stands up and aches. You're not allowed to touch. You don't need to be told."
+          },
+          {
+            "who": "player",
+            "text": "(She's making me watch because she knows it's worse than anything she could do to me.)"
+          }
+        ]
+      },
+      "watch-dare": {
+        "scene": "AnubsSwordCg-2",
+        "fallback": "OStim2PSittingMF",
+        "undress": {
+          "dremora": "all",
+          "player": "all"
+        },
+        "excitement": {
+          "player": 20
+        },
+        "next": "ride",
+        "say": [
+          {
+            "who": "player",
+            "text": "Make me."
+          },
+          {
+            "who": "dremora",
+            "text": "Oh, I will. Sit. Watch.",
+            "emotion": "angry"
+          },
+          {
+            "who": "narrator",
+            "text": "The blade lifts off your chest and you sit up on the boards, because she allows it. She squats beside you, bare, and touches herself, slow and deliberate, just out of reach. Every time your hand moves she clicks her tongue, and it stops."
+          },
+          {
+            "who": "dremora",
+            "text": "Say it now, scrap."
+          },
+          {
+            "who": "player",
+            "text": "Livestock. Your livestock."
+          }
+        ]
+      },
+      "ride": {
+        "scene": "AnubsSwordCg-3",
+        "fallback": "OStim2PReverseCowgirlMF",
+        "speed": 1,
+        "excitement": {
+          "player": 35,
+          "dremora": 30
+        },
+        "next": "ride2",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "When she's wet enough to please herself, she turns her back to you and sinks down onto your cock, squatting, bouncing at her own pace, as if you're a stool she's testing."
+          },
+          {
+            "who": "narrator",
+            "text": "Her cunt swallows you to the root, scalding, and she grinds down until the head of your cock presses deep against the end of her."
+          },
+          {
+            "who": "dremora",
+            "text": "Don't move. Furniture doesn't move."
+          },
+          {
+            "who": "player",
+            "text": "Furniture doesn't get hard either."
+          },
+          {
+            "who": "dremora",
+            "text": "Then you're bad furniture. I'll keep you anyway.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "From the corner, the quill: \"Hour one.\""
+          }
+        ]
+      },
+      "ride2": {
+        "scene": "AnubsSwordCg-4",
+        "fallback": "OStim2PReverseCowgirlMF",
+        "speed": 2,
+        "excitement": {
+          "player": 60,
+          "dremora": 50
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "next": "face",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Hours. The candle burns down a finger's width, then two. She pushes you flat and rides you sideways, slow and grinding, then fast, then slow again whenever she sees your face change."
+          },
+          {
+            "who": "dremora",
+            "text": "Every time you get close, I'll stop. You signed 'does no harm', little beast. I'm being so careful with you."
+          },
+          {
+            "who": "player",
+            "text": "Fuck — let me — gods, let me come —"
+          },
+          {
+            "who": "dremora",
+            "text": "Your cock is mine until dawn, scrap. It comes when I'm bored of it. I'm not bored."
+          },
+          {
+            "who": "player",
+            "text": "(She's edging me with a contract I wrote. I'm going to remember this every time I hold a quill.)"
+          }
+        ]
+      },
+      "face": {
+        "scene": "AnubsAnubdomcow-2",
+        "speed": 1,
+        "excitement": {
+          "player": 55,
+          "dremora": 65
+        },
+        "prompt": "She's looking at Phinis.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "\"Hour three,\" says Phinis. She climbs off, pushes your knees to your chest and settles her thighs around your head, hands braced on your knees, grinding her cunt down onto your mouth."
+          },
+          {
+            "who": "narrator",
+            "text": "Her cunt is soaked and swollen; she smears it over your lips and nose and grinds harder whenever your tongue slows."
+          },
+          {
+            "who": "dremora",
+            "text": "Tongue, scrap. Breathe through your nose. You'll learn."
+          },
+          {
+            "who": "player",
+            "text": "(She tastes of smoke and salt. I can't see anything but her. I can hear Phinis turning pages.)"
+          },
+          {
+            "who": "narrator",
+            "text": "Then she lifts her head and looks past you at Phinis. Slowly. Like a cat finding a second mouse."
+          },
+          {
+            "who": "dremora",
+            "text": "Your master is very quiet. 'Touches no one else'... you didn't sign that one either, did you?",
+            "emotion": "smug"
+          },
+          {
+            "who": "narrator",
+            "text": "Phinis's quill stops."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Say the word",
+            "next": "word",
+            "sets": {
+              "osvg.col.grade.conjuration": 2,
+              "osvg.arg.grade": 3,
+              "osvg.col.conj.quill": 0
+            }
+          },
+          {
+            "text": "Let her look",
+            "next": "look",
+            "sets": {
+              "osvg.col.grade.conjuration": 1,
+              "osvg.arg.grade": 2,
+              "osvg.col.conj.quill": 1
+            }
+          }
+        ]
+      },
+      "word": {
+        "next": "rune",
+        "say": [
+          {
+            "who": "player",
+            "text": "Leave him. You leave at my word. That's the word."
+          },
+          {
+            "who": "narrator",
+            "text": "Her head snaps back to you as if the contract had yanked a chain round her throat. For a moment she looks almost impressed."
+          },
+          {
+            "who": "dremora",
+            "text": "So the scrap can read. Fine. Your master keeps his virtue. You'll pay for it."
+          },
+          {
+            "who": "player",
+            "text": "(Worth it. Probably. Ask me at dawn.)"
+          }
+        ]
+      },
+      "look": {
+        "next": "rune",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You say nothing. She rises off your face, crosses the room naked and plucks the quill out of Phinis's fingers."
+          },
+          {
+            "who": "narrator",
+            "text": "Phinis drops the notebook. He does not pick it up. He doesn't breathe, as far as you can tell."
+          },
+          {
+            "who": "dremora",
+            "text": "This one smells of ink and fear. Dull. You're more fun, scrap."
+          },
+          {
+            "who": "narrator",
+            "text": "She snaps the quill in two, drops the halves into his lap and comes back to you, wiping her mouth."
+          },
+          {
+            "who": "player",
+            "text": "(I let her do that. I wanted to see his face. I'm a terrible student.)"
+          }
+        ]
+      },
+      "rune": {
+        "scene": "AnubsRune-1",
+        "fallback": "OStim2PStandingApartHandjobMF",
+        "speed": 1,
+        "excitement": {
+          "player": 70,
+          "dremora": 70
+        },
+        "next": "float",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Near the end of the night she hauls you to your feet with a word in her own tongue and lifts one hand. Your body stops answering you. Her fingers are the only thing it listens to."
+          },
+          {
+            "who": "dremora",
+            "text": "One more, mortal. Then I'll decide what you're worth."
+          },
+          {
+            "who": "player",
+            "text": "You keep saying 'one more'."
+          },
+          {
+            "who": "dremora",
+            "text": "And you keep getting hard when I do."
+          }
+        ]
+      },
+      "float": {
+        "scene": "AnubsRune-4",
+        "fallback": "OStim2PCowgirlMF",
+        "excitement": {
+          "player": 95,
+          "dremora": 90
+        },
+        "speed": 3,
+        "climax": {
+          "player": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The rune lifts you off the floor. She floats down onto your cock and works you up and down inside her like a pump handle, holding you in the air by magic and spite."
+          },
+          {
+            "who": "dremora",
+            "text": "Now, scrap. Come for me. I've had my use of you; give me the last of it.",
+            "emotion": "aroused"
+          }
+        ],
+        "next": "float-c"
+      },
+      "float-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come hanging in the air, cock buried in her, pumping into her in long helpless pulses while she clamps down and rides out her own orgasm on top of you, head thrown back, horns scraping the beams."
+          },
+          {
+            "who": "narrator",
+            "text": "When she's wrung every drop out of you, she lets the rune go and you drop the last inch to the boards."
+          },
+          {
+            "who": "player",
+            "text": "(I think that was the first time she said 'for me'.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Ask for more",
+            "next": "more"
+          },
+          {
+            "text": "Stay down",
+            "next": "after"
+          }
+        ],
+        "prompt": "Grey light in the window."
+      },
+      "more": {
+        "scene": "AnubsRune-2",
+        "fallback": "OStim2PStandingApartHandjobMF",
+        "speed": 1,
+        "excitement": {
+          "player": 60
+        },
+        "noBack": true,
+        "next": "more2",
+        "say": [
+          {
+            "who": "player",
+            "text": "That's it? I thought the night was yours."
+          },
+          {
+            "who": "dremora",
+            "text": "...Did the livestock just ask for more?",
+            "emotion": "surprised"
+          },
+          {
+            "who": "narrator",
+            "text": "She floats you on your back at the height of her throat and strokes you, slow, curious, watching your face the way Phinis watches a page."
+          },
+          {
+            "who": "player",
+            "text": "(She's studying me. I'm the exam now.)"
+          }
+        ]
+      },
+      "more2": {
+        "climax": {
+          "player": "now"
+        },
+        "next": "after",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Her fist slows, tightens, twists over the head of your cock until you're shaking. There's nothing left: your cock jerks dry in her fist, barely a pulse, and she laughs, delighted."
+          },
+          {
+            "who": "narrator",
+            "text": "Then she lets the rune go. You land on your back like a dropped sack."
+          },
+          {
+            "who": "dremora",
+            "text": "Interesting. Very well, beast. Dawn."
+          }
+        ]
+      },
+      "after": {
+        "scene": "OARE_DevourDrainedMaleSitting",
+        "fallback": "OStim2PSittingMF",
+        "dress": "all",
+        "noBack": true,
+        "next": "notes",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Grey light at the window. You try to get up. On the second try she puts a hand on your shoulder. She kneels and slips her other arm round your neck. You let her take your weight."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.order": 1
+              }
+            },
+            "who": "dremora",
+            "text": "You ordered me to make you come. I did, every time I felt like it. Now I decide that order is finished."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.order": 2
+              }
+            },
+            "who": "dremora",
+            "text": "You ordered slow. I gave you a whole night of slow. Now I decide that's enough."
+          },
+          {
+            "who": "dremora",
+            "text": "Dawn. You lasted, little beast. Most of you cry by the third hour."
+          },
+          {
+            "who": "player",
+            "text": "Will you come back if I summon you again?"
+          },
+          {
+            "who": "dremora",
+            "text": "I'll come back if you write me another contract with holes in it. Leave them where I can find them.",
+            "emotion": "smug"
+          }
+        ]
+      },
+      "notes": {
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.quill": 0
+              }
+            },
+            "who": "narrator",
+            "text": "The circle takes her in pieces, horns last. In the corner, Phinis is still writing."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.quill": 0
+              }
+            },
+            "who": "narrator",
+            "text": "\"Hour nine,\" says Phinis. \"Summoner conscious. That's a first for the term.\""
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.quill": 1
+              }
+            },
+            "who": "narrator",
+            "text": "The circle takes her in pieces, horns last. In the corner Phinis sits with half a quill in each hand. He hasn't written a word since the third hour."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.quill": 1
+              }
+            },
+            "who": "narrator",
+            "text": "\"No notes,\" says Phinis. \"I'll grade you from memory. That has never once gone well for a student.\""
+          },
+          {
+            "who": "player",
+            "text": "(Every muscle hurts. And I can still say the word whenever I like. Next time I'll mean it later.)"
+          }
+        ]
+      }
+    }
+  },
+  "osvg-col-conj-she-overtime": {
+    "title": "Contract: No Dawn, No Door",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "dremora": {
+        "id": "GuildOverhaul.esp|00082A"
+      }
+    },
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "player",
+        "dremora"
+      ]
+    },
+    "start": "refuse",
+    "beats": {
+      "refuse": {
+        "scene": "AnubsSwordCg-1",
+        "fallback": "OStim2PSittingMF",
+        "excitement": {
+          "player": 10
+        },
+        "sets": {
+          "osvg.col.conj.order": 0
+        },
+        "next": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 1
+              }
+            },
+            "beat": "order"
+          },
+          {
+            "beat": "refuse2"
+          }
+        ],
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You say the dismissal Phinis wrote in the margin. The circle stays dark. The dremora stays exactly where she is, buckling nothing back on."
+          },
+          {
+            "who": "dremora",
+            "text": "Dismissed? Read your contract, mortal scrap. No dawn in it, and no word to send me off with. You wrote me a room with no door.",
+            "emotion": "smug"
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 1
+              }
+            },
+            "who": "player",
+            "text": "Stop, then. That's an order."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 1
+              }
+            },
+            "who": "dremora",
+            "text": "'Obeys the summoner.' For the act, and I obeyed every dull order. This is after. And stop what? Be precise. You never were."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 0
+              }
+            },
+            "who": "dremora",
+            "text": "Ah. My mouth. Did you miss it? I have nine hours of things to say to you."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 0
+              }
+            },
+            "who": "dremora",
+            "text": "By the third hour you'll wish you'd signed for obedience."
+          },
+          {
+            "who": "dremora",
+            "text": "The night is mine. Down."
+          },
+          {
+            "who": "narrator",
+            "text": "Your body obeys before you decide anything. Your knees fold and you land on the boards, propped on your hands. She stands over you and rests the point of her blade on your chest. Your arms won't lift you."
+          },
+          {
+            "who": "player",
+            "text": "(Nine hours. She's going to use every one of them.)"
+          }
+        ]
+      },
+      "order": {
+        "prompt": "One order. Word it carefully.",
+        "say": [
+          {
+            "who": "dremora",
+            "text": "One order, then, scrap. Word it well. I'll keep it to the letter until I decide the night is over."
+          },
+          {
+            "who": "player",
+            "text": "(One order. A whole night. And she's smiling like she's already read it.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "\"Make me come.\"",
+            "next": "order-come",
+            "sets": {
+              "osvg.col.conj.order": 1
+            }
+          },
+          {
+            "text": "\"Go slow.\"",
+            "next": "order-slow",
+            "sets": {
+              "osvg.col.conj.order": 2
+            }
+          }
+        ]
+      },
+      "order-come": {
+        "scene": "OStim2PStandingApartHandjobMF",
+        "undress": {
+          "player": [
+            "bottom"
+          ]
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "player",
+            "text": "Make me come."
+          },
+          {
+            "who": "dremora",
+            "text": "As you command.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "She yanks your trousers open, spits in her palm and takes your cock in a fist like a vice. Four hard, fast strokes, nothing kind in any of them."
+          }
+        ],
+        "next": "order-come-c"
+      },
+      "order-come-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come before you're ready, spurting onto the boards between her feet with a shout, and it hurts as much as it feels good. She wipes her hand on your chest."
+          },
+          {
+            "who": "dremora",
+            "text": "Done. You said come. You didn't say enjoy it, and you didn't say once."
+          },
+          {
+            "who": "player",
+            "text": "(She's going to obey me all night. Gods help me.)"
+          }
+        ],
+        "next": "refuse2"
+      },
+      "order-slow": {
+        "next": "refuse2",
+        "say": [
+          {
+            "who": "player",
+            "text": "Go slow."
+          },
+          {
+            "who": "dremora",
+            "text": "As you command. Slow it is. Slow until dawn.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "She opens your trousers and drags one fingernail down your cock, root to tip, so slowly the candle gutters before she reaches the end. Then she starts again at the root."
+          },
+          {
+            "who": "dremora",
+            "text": "Slow, scrap. Every time you get close. Every hour. You'll beg me to break your order, and I won't. I'm obedient."
+          },
+          {
+            "who": "player",
+            "text": "(I gave her the whip and told her where to hit.)"
+          }
+        ]
+      },
+      "refuse2": {
+        "scene": "AnubsSwordCg-1",
+        "prompt": "\"Say it.\"",
+        "say": [
+          {
+            "who": "dremora",
+            "text": "Look at you. A little mage flat on the floor who can't even sit up, mouth hanging open. Do you know what we call your kind in the Deadlands, scrap?"
+          },
+          {
+            "who": "player",
+            "text": "Something rude, I expect."
+          },
+          {
+            "who": "dremora",
+            "text": "Livestock. Say it."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Say it",
+            "next": "watch",
+            "sets": {
+              "osvg.col.conj.start": 1
+            }
+          },
+          {
+            "text": "Make me",
+            "next": "watch-dare",
+            "sets": {
+              "osvg.col.conj.start": 2
+            }
+          }
+        ],
+        "fallback": "OStim2PStandingApartMF"
+      },
+      "watch": {
+        "scene": "AnubsSwordCg-2",
+        "fallback": "OStim2PSittingMF",
+        "undress": {
+          "dremora": "all",
+          "player": "all"
+        },
+        "excitement": {
+          "player": 20
+        },
+        "next": "ride",
+        "say": [
+          {
+            "who": "player",
+            "text": "...Livestock."
+          },
+          {
+            "who": "dremora",
+            "text": "Good beast. Sit. Watch.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "The blade lifts off your chest and you sit up on the boards, because she allows it. She squats beside you, bare, spreads her cunt open with two fingers and rubs her clit, slow and wet, as if you're a candle she's reading by. Your cock stands up and aches. You're not allowed to touch. You don't need to be told."
+          },
+          {
+            "who": "player",
+            "text": "(She's making me watch because she knows it's worse than anything she could do to me.)"
+          }
+        ]
+      },
+      "watch-dare": {
+        "scene": "AnubsSwordCg-2",
+        "fallback": "OStim2PSittingMF",
+        "undress": {
+          "dremora": "all",
+          "player": "all"
+        },
+        "excitement": {
+          "player": 20
+        },
+        "next": "ride",
+        "say": [
+          {
+            "who": "player",
+            "text": "Make me."
+          },
+          {
+            "who": "dremora",
+            "text": "Oh, I will. Sit. Watch.",
+            "emotion": "angry"
+          },
+          {
+            "who": "narrator",
+            "text": "The blade lifts off your chest and you sit up on the boards, because she allows it. She squats beside you, bare, and touches herself, slow and deliberate, just out of reach. Every time your hand moves she clicks her tongue, and it stops."
+          },
+          {
+            "who": "dremora",
+            "text": "Say it now, scrap."
+          },
+          {
+            "who": "player",
+            "text": "Livestock. Your livestock."
+          }
+        ]
+      },
+      "ride": {
+        "scene": "AnubsSwordCg-3",
+        "fallback": "OStim2PReverseCowgirlMF",
+        "speed": 1,
+        "excitement": {
+          "player": 35,
+          "dremora": 30
+        },
+        "next": "ride2",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "When she's wet enough to please herself, she turns her back to you and sinks down onto your cock, squatting, bouncing at her own pace, as if you're a stool she's testing."
+          },
+          {
+            "who": "narrator",
+            "text": "Her cunt swallows you to the root, scalding, and she grinds down until the head of your cock presses deep against the end of her."
+          },
+          {
+            "who": "dremora",
+            "text": "Don't move. Furniture doesn't move."
+          },
+          {
+            "who": "player",
+            "text": "Furniture doesn't get hard either."
+          },
+          {
+            "who": "dremora",
+            "text": "Then you're bad furniture. I'll keep you anyway.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "From the corner, the quill: \"Hour one.\""
+          }
+        ]
+      },
+      "ride2": {
+        "scene": "AnubsSwordCg-4",
+        "fallback": "OStim2PReverseCowgirlMF",
+        "speed": 2,
+        "excitement": {
+          "player": 60,
+          "dremora": 50
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "next": "face",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Hours. The candle burns down a finger's width, then two. She pushes you flat and rides you sideways, slow and grinding, then fast, then slow again whenever she sees your face change."
+          },
+          {
+            "who": "dremora",
+            "text": "Every time you get close, I'll stop. You signed 'does no harm', little beast. I'm being so careful with you."
+          },
+          {
+            "who": "player",
+            "text": "Fuck — let me — gods, let me come —"
+          },
+          {
+            "who": "dremora",
+            "text": "Your cock is mine until dawn, scrap. It comes when I'm bored of it. I'm not bored."
+          },
+          {
+            "who": "player",
+            "text": "(She's edging me with a contract I wrote. I'm going to remember this every time I hold a quill.)"
+          }
+        ]
+      },
+      "face": {
+        "scene": "AnubsAnubdomcow-2",
+        "speed": 1,
+        "excitement": {
+          "player": 65,
+          "dremora": 65
+        },
+        "prompt": "You're aching.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "\"Hour three,\" says Phinis. She climbs off, pushes your knees to your chest and settles her thighs around your head, hands braced on your knees, grinding her cunt down onto your mouth."
+          },
+          {
+            "who": "narrator",
+            "text": "Her cunt is soaked and swollen; she smears it over your lips and nose and grinds harder whenever your tongue slows."
+          },
+          {
+            "who": "dremora",
+            "text": "Tongue, scrap. Breathe through your nose. You'll learn."
+          },
+          {
+            "who": "narrator",
+            "text": "She glances at Phinis once over your knees, then away. \"Touches no one else,\" she says, and sounds disappointed. \"Pity. He'd squeak.\""
+          },
+          {
+            "who": "player",
+            "text": "(She's so close to coming on my face and I'm so close to coming on nothing at all.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Beg to come",
+            "next": "beg",
+            "sets": {
+              "osvg.col.grade.conjuration": 1,
+              "osvg.arg.grade": 2
+            }
+          },
+          {
+            "text": "Bite your tongue",
+            "next": "bite",
+            "sets": {
+              "osvg.col.grade.conjuration": 2,
+              "osvg.arg.grade": 3
+            }
+          }
+        ]
+      },
+      "beg": {
+        "next": "rune",
+        "say": [
+          {
+            "who": "player",
+            "text": "Please. Please let me come. I'll say anything."
+          },
+          {
+            "who": "dremora",
+            "text": "Begging. How sweet. No.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "She grinds down harder and comes on your mouth instead, thighs clamped round your ears, and you understand that she'll decide when, and that begging only made her decide later."
+          }
+        ]
+      },
+      "bite": {
+        "next": "rune",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You bite your tongue and say nothing, and lick, and say nothing."
+          },
+          {
+            "who": "dremora",
+            "text": "Silent. You think that's defiance, little beast. It's just quiet. I like quiet."
+          },
+          {
+            "who": "narrator",
+            "text": "She comes on your mouth anyway, thighs clamped round your ears, slow and shuddering, and pats your cheek afterwards like you're a dog that fetched."
+          }
+        ]
+      },
+      "rune": {
+        "scene": "AnubsRune-1",
+        "fallback": "OStim2PStandingApartHandjobMF",
+        "speed": 1,
+        "excitement": {
+          "player": 75,
+          "dremora": 70
+        },
+        "next": "float",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Near the end of the night she hauls you to your feet with a word in her own tongue and lifts one hand. Your body stops answering you. Her fingers are the only thing it listens to."
+          },
+          {
+            "who": "dremora",
+            "text": "One more, mortal. Then I'll decide what you're worth."
+          },
+          {
+            "who": "player",
+            "text": "You keep saying 'one more'."
+          },
+          {
+            "who": "dremora",
+            "text": "And you keep getting hard when I do."
+          }
+        ]
+      },
+      "float": {
+        "scene": "AnubsRune-4",
+        "fallback": "OStim2PCowgirlMF",
+        "excitement": {
+          "player": 95,
+          "dremora": 90
+        },
+        "speed": 3,
+        "climax": {
+          "player": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The rune lifts you off the floor. She floats down onto your cock and works you up and down inside her like a pump handle, holding you in the air by magic and spite."
+          },
+          {
+            "who": "dremora",
+            "text": "Now, scrap. Come. I've had my use of you.",
+            "emotion": "aroused"
+          }
+        ],
+        "next": "float-c"
+      },
+      "float-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come hanging in the air, cock buried in her, pumping into her in long helpless pulses while she clamps down and grinds out her own orgasm on top of you, head thrown back."
+          },
+          {
+            "who": "narrator",
+            "text": "Then she lets the rune go, you drop the last inch to the boards, and she steps off you and stretches, bored already. \"Enough.\""
+          },
+          {
+            "who": "player",
+            "text": "(She's done. She decided. Dawn's still an hour off.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Ask for more",
+            "next": "more"
+          },
+          {
+            "text": "Stay down",
+            "next": "after"
+          }
+        ],
+        "prompt": "She's done with you."
+      },
+      "more": {
+        "scene": "AnubsRune-2",
+        "fallback": "OStim2PStandingApartHandjobMF",
+        "speed": 1,
+        "excitement": {
+          "player": 60
+        },
+        "noBack": true,
+        "next": "more2",
+        "say": [
+          {
+            "who": "player",
+            "text": "That's it? I thought the night was yours."
+          },
+          {
+            "who": "dremora",
+            "text": "...Did the livestock just ask for more?",
+            "emotion": "surprised"
+          },
+          {
+            "who": "narrator",
+            "text": "She floats you on your back at the height of her throat and strokes you, slow, curious, watching your face the way Phinis watches a page."
+          },
+          {
+            "who": "player",
+            "text": "(She's studying me. I'm the exam now.)"
+          }
+        ]
+      },
+      "more2": {
+        "climax": {
+          "player": "now"
+        },
+        "next": "after",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Her fist slows, tightens, twists over the head of your cock until you're shaking. There's nothing left: your cock jerks dry in her fist, barely a pulse, and she laughs, delighted."
+          },
+          {
+            "who": "narrator",
+            "text": "Then she lets the rune go. You land on your back like a dropped sack."
+          },
+          {
+            "who": "dremora",
+            "text": "Interesting. Very well, beast. Dawn."
+          }
+        ]
+      },
+      "after": {
+        "scene": "OARE_DevourDrainedMaleSitting",
+        "fallback": "OStim2PSittingMF",
+        "dress": "all",
+        "noBack": true,
+        "next": "notes",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Grey light at the window. You try to get up. On the second try she puts a hand on your shoulder. She kneels and slips her other arm round your neck. You let her take your weight."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.order": 1
+              }
+            },
+            "who": "dremora",
+            "text": "You ordered me to make you come. I did, every time I felt like it. Now I decide that order is finished."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.order": 2
+              }
+            },
+            "who": "dremora",
+            "text": "You ordered slow. I gave you a whole night of slow. Now I decide that's enough."
+          },
+          {
+            "who": "dremora",
+            "text": "Dawn. And now the room has a door again. You lasted, little beast. Most of you cry by the third hour."
+          },
+          {
+            "who": "player",
+            "text": "Will you come back if I summon you again?"
+          },
+          {
+            "who": "dremora",
+            "text": "I'll come back if you write me another contract with holes in it. Leave them where I can find them.",
+            "emotion": "smug"
+          }
+        ]
+      },
+      "notes": {
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The circle takes her in pieces, horns last. In the corner, Phinis is still writing."
+          },
+          {
+            "who": "narrator",
+            "text": "\"No term. No word. Nine hours,\" says Phinis. \"I'm going to need a second notebook.\""
+          },
+          {
+            "who": "player",
+            "text": "(Every muscle hurts. I already know which page I'll forget next time.)"
+          }
+        ]
+      }
+    }
+  },
+  "osvg-col-conj-he-lead": {
+    "title": "Contract: Your Lead",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "dremora": {
+        "id": "GuildOverhaul.esp|00082B"
+      }
+    },
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "dremora",
+        "player"
+      ]
+    },
+    "start": "arrive",
+    "beats": {
+      "arrive": {
+        "scene": "AnubsMbf-1",
+        "fallback": "OStim2PStandingApartHandjobMF",
+        "undress": {
+          "dremora": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "player": 10,
+          "dremora": 15
+        },
+        "sets": {
+          "osvg.col.conj.begged": 0,
+          "osvg.col.conj.over": 0
+        },
+        "next": "taunt",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The chalk circle smokes and spits him out: a head taller than you, ash-grey, horns curled like a ram's, armour that looks grown rather than forged. The contract holds him upright and still, like a fly in amber."
+          },
+          {
+            "who": "narrator",
+            "text": "His eyes go to the door first. Then he sees the quill in Phinis's hand and rolls them."
+          },
+          {
+            "who": "player",
+            "text": "(He's twice my weight. The contract says that doesn't matter. My thighs are shaking anyway.)"
+          },
+          {
+            "who": "player",
+            "text": "Hold still. You're mine."
+          },
+          {
+            "who": "narrator",
+            "text": "You put one finger on his lips. Your other hand finds his cock, and you stroke it, loose and lazy, as if you're testing the weight of a sword in a shop."
+          }
+        ]
+      },
+      "taunt": {
+        "prompt": "How do you start?",
+        "say": [
+          {
+            "who": "dremora",
+            "text": "Mortal. I have broken legions on the plains of Oblivion. You hold me like a novice holding her first staff.",
+            "emotion": "angry"
+          },
+          {
+            "who": "player",
+            "text": "My staff holds still when I pick it up."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 1
+              }
+            },
+            "who": "dremora",
+            "text": "You bought me until dawn, girl. Spend me, then. If you know how."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 0
+              }
+            },
+            "who": "dremora",
+            "text": "You bought me, girl. For how long, you didn't write. Spend me, then. If you know how."
+          },
+          {
+            "who": "player",
+            "text": "(He's hot and heavy in my palm and he's sneering at me. I want to hear that voice beg.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Make him beg",
+            "next": "beg",
+            "sets": {
+              "osvg.col.conj.start": 1
+            }
+          },
+          {
+            "text": "Take your time",
+            "next": "tease",
+            "sets": {
+              "osvg.col.conj.start": 2
+            }
+          }
+        ]
+      },
+      "beg": {
+        "sets": {
+          "osvg.col.conj.begged": 1
+        },
+        "next": "mouth",
+        "say": [
+          {
+            "who": "player",
+            "text": "Beg for my mouth."
+          },
+          {
+            "who": "dremora",
+            "text": "Dremora do not beg."
+          },
+          {
+            "who": "player",
+            "text": "Then you'll stand there hard until dawn, and Phinis will write that down."
+          },
+          {
+            "who": "narrator",
+            "text": "A long pause. Then, through his teeth, in a voice like a door grinding open: \"...Please.\""
+          },
+          {
+            "who": "narrator",
+            "text": "His cock is already hard and twitching in front of your face, a bead of wet at the tip."
+          },
+          {
+            "who": "player",
+            "text": "(Gods. That word, from that mouth. I'm going to suck him until he forgets every other word.)"
+          }
+        ]
+      },
+      "tease": {
+        "next": "mouth",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You take your time. A fingertip along the underside of his cock. Your tongue round the swollen head, once. A slow stroke, then nothing. He growls, and the contract holds him so still that the growl is all he can do."
+          },
+          {
+            "who": "dremora",
+            "text": "Is this torture or incompetence, summoner?"
+          },
+          {
+            "who": "player",
+            "text": "Yes."
+          }
+        ]
+      },
+      "mouth": {
+        "scene": "AnubsMbf-2",
+        "fallback": "OStim2PSquattingBlowjobMF",
+        "speed": 1,
+        "excitement": {
+          "player": 20,
+          "dremora": 40
+        },
+        "next": "lay",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You squat in front of him and take him in your mouth, one hand cupping his balls, and you stop every time he starts to enjoy it."
+          },
+          {
+            "who": "dremora",
+            "text": "Stop once more, and I swear by the Lord of Schemes —"
+          },
+          {
+            "who": "player",
+            "text": "You'll what? You can't move. Read your contract."
+          },
+          {
+            "who": "narrator",
+            "text": "Behind you, Phinis's quill scratches. You hear him underline something."
+          },
+          {
+            "who": "narrator",
+            "text": "\"Carry on,\" says Phinis, not looking up. \"Subject's patience is finite. Interesting.\""
+          }
+        ]
+      },
+      "lay": {
+        "scene": "AnubsAmazon-3",
+        "fallback": "OStim2PCowgirlMF",
+        "speed": 1,
+        "undress": {
+          "player": "all",
+          "dremora": "all"
+        },
+        "excitement": {
+          "player": 45,
+          "dremora": 50
+        },
+        "prompt": "He's sneering. And he has teeth.",
+        "say": [
+          {
+            "who": "player",
+            "text": "Down. On your back, legs up, and keep them up."
+          },
+          {
+            "who": "narrator",
+            "text": "The contract folds him down onto the floorboards for you. You squat over him and push his thighs back toward his horns with both hands."
+          },
+          {
+            "who": "narrator",
+            "text": "His cock stretches you wide, scalding hot, and you sink down until he's buried to the root and you can feel him throb."
+          },
+          {
+            "who": "dremora",
+            "text": "A lord of the Deadlands, folded like laundry. My brothers will laugh about this for an age."
+          },
+          {
+            "who": "player",
+            "text": "Let them. They'll hear you moaned."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.harm": 0
+              }
+            },
+            "who": "narrator",
+            "text": "When you put your thumb to his mouth to shut him up he bites it, hard enough to draw a bead of blood. 'Does no harm' was the page you skipped."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.harm": 0
+              }
+            },
+            "who": "player",
+            "text": "Ow — you bastard —"
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.harm": 1
+              }
+            },
+            "who": "narrator",
+            "text": "When you put your thumb to his mouth his teeth close on it, the circle hums like a plucked string, and his jaw stops a hair short of skin."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.harm": 1
+              }
+            },
+            "who": "dremora",
+            "text": "'Does no harm.' A pity. You have such a soft little thumb.",
+            "emotion": "happy"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Ride him harder",
+            "next": "hard",
+            "sets": {
+              "osvg.col.grade.conjuration": 2,
+              "osvg.arg.grade": 3,
+              "osvg.col.conj.over": 0
+            }
+          },
+          {
+            "text": "Make him wait",
+            "next": "pace",
+            "sets": {
+              "osvg.col.grade.conjuration": 2,
+              "osvg.arg.grade": 3,
+              "osvg.col.conj.over": 0
+            }
+          },
+          {
+            "text": "Let him take over",
+            "next": "over",
+            "sets": {
+              "osvg.col.grade.conjuration": 1,
+              "osvg.arg.grade": 2,
+              "osvg.col.conj.over": 1
+            }
+          }
+        ]
+      },
+      "hard": {
+        "scene": "AnubsAnubfemdom-3",
+        "fallback": "OStim2PCowgirlHoldingHipMF",
+        "speed": 2,
+        "excitement": {
+          "player": 70,
+          "dremora": 70
+        },
+        "next": "hard2",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You grab both his ankles, fold him almost in half and grind down onto his cock, slow and deep, your wet cunt swallowing him to the root, your weight pinning him to the boards."
+          },
+          {
+            "who": "dremora",
+            "text": "...Oh.",
+            "emotion": "surprised"
+          },
+          {
+            "who": "player",
+            "text": "That's right. Oh. Say it again."
+          },
+          {
+            "who": "narrator",
+            "text": "He doesn't, so you lift to the tip and slam down, and he says it again, louder."
+          },
+          {
+            "who": "player",
+            "text": "(His cock jumps inside me every time I drop. He can't hide it. Nothing in that armour could hide it.)"
+          }
+        ]
+      },
+      "hard2": {
+        "scene": "AnubsAnubfemdom-4",
+        "fallback": "OStim2PCowgirlHoldingHipMF",
+        "speed": 3,
+        "excitement": {
+          "player": 85,
+          "dremora": 85
+        },
+        "next": "finish",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You ride him hard, his ankles in your fists, his hips jerking up to meet you now instead of lying there like a bored statue."
+          },
+          {
+            "who": "dremora",
+            "text": "Ash and embers, girl — harder —"
+          },
+          {
+            "who": "player",
+            "text": "Look at you. A lord of the Deadlands with his legs in the air, fucked by a student. Fill me, you bastard. That's an order."
+          },
+          {
+            "who": "player",
+            "text": "(He's going to. I can feel it all the way up. I'm going to make a dremora come on command.)"
+          },
+          {
+            "who": "narrator",
+            "text": "He bares his teeth, and his whole body strains under you, obeying."
+          }
+        ]
+      },
+      "pace": {
+        "scene": "AnubsAmazon-4",
+        "fallback": "OStim2PCowgirlMF",
+        "speed": 1,
+        "excitement": {
+          "player": 65,
+          "dremora": 65
+        },
+        "next": "pace2",
+        "say": [
+          {
+            "who": "player",
+            "text": "Not yet. You don't come until I say. You're bound to obey. Obey that."
+          },
+          {
+            "who": "narrator",
+            "text": "You plant a foot on his chest, take his raised ankle in both hands and lift off him every time his cock starts to jerk, until only the tip is inside you, and wait."
+          },
+          {
+            "who": "dremora",
+            "text": "You spiteful little — sit down, mortal, sit —",
+            "emotion": "angry"
+          },
+          {
+            "who": "player",
+            "text": "Ask nicely."
+          },
+          {
+            "who": "player",
+            "text": "(He's leaking into me. His thighs are shaking. A daedra is shaking because I won't sit on him.)"
+          }
+        ]
+      },
+      "pace2": {
+        "scene": "AnubsAmazon-5",
+        "fallback": "OStim2PCowgirlMF",
+        "speed": 2,
+        "sets": {
+          "osvg.col.conj.begged": 1
+        },
+        "excitement": {
+          "player": 80,
+          "dremora": 90
+        },
+        "next": "finish",
+        "say": [
+          {
+            "who": "dremora",
+            "text": "...Please. Please, summoner."
+          },
+          {
+            "who": "narrator",
+            "text": "You sink down to the root once, grind, and lift off again. His cock twitches wet against your cunt and he swears in a language that makes the lamp gutter."
+          },
+          {
+            "who": "player",
+            "text": "Better. Louder, so Phinis can spell it."
+          },
+          {
+            "who": "dremora",
+            "text": "Please —"
+          },
+          {
+            "who": "narrator",
+            "text": "You drop onto him and ride him properly, and the sound he makes has nothing bored left in it."
+          }
+        ]
+      },
+      "over": {
+        "scene": "OARE_Missionary",
+        "fallback": "OStim2PMissionaryLegsUpMF",
+        "speed": 2,
+        "excitement": {
+          "player": 70,
+          "dremora": 65
+        },
+        "next": "over2",
+        "say": [
+          {
+            "who": "player",
+            "text": "Fine. Show me, then. Since you know better."
+          },
+          {
+            "who": "narrator",
+            "text": "He's been waiting for that order. He's up and over you before you've finished the sentence, kneeling between your legs with your hips in his hands."
+          },
+          {
+            "who": "narrator",
+            "text": "He shoves his cock into your cunt in one stroke, like he's collecting a debt. You're so wet it doesn't even hurt, and that's embarrassing."
+          },
+          {
+            "who": "dremora",
+            "text": "Better. Lie there. Look pretty. Leave the work to someone who's done it before.",
+            "emotion": "smug"
+          },
+          {
+            "who": "player",
+            "text": "(I signed 'obeys'. He's obeying. He's just obeying the one order that lets him do whatever he wants.)"
+          }
+        ]
+      },
+      "over2": {
+        "scene": "OARE_MatingPress",
+        "fallback": "OStim2PMissionaryLegsStretchedMF",
+        "speed": 3,
+        "excitement": {
+          "player": 85,
+          "dremora": 85
+        },
+        "next": "finish",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He folds your knees to your chest and fucks you into the floor, hips slamming, the boards creaking under your shoulders. He isn't bored now."
+          },
+          {
+            "who": "narrator",
+            "text": "Every thrust slams his cock against the end of you, your cunt slick and loud around him."
+          },
+          {
+            "who": "dremora",
+            "text": "You give orders so prettily, girl. Give me one now."
+          },
+          {
+            "who": "player",
+            "text": "Harder. Fuck me harder, you bastard."
+          },
+          {
+            "who": "dremora",
+            "text": "See? We'll make a summoner of you yet.",
+            "emotion": "happy"
+          }
+        ]
+      },
+      "finish": {
+        "climax": {
+          "player": "now",
+          "dremora": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "It builds and builds, and then it breaks: your cunt clenches around him in hard, helpless spasms and you come shaking, thighs locked, with a sound you'll hear again tonight when you try to sleep."
+          },
+          {
+            "who": "player",
+            "text": "(Gods. Gods. He's still moving.)"
+          }
+        ],
+        "next": "finish-c",
+        "scene": "AnubsAnubfemdom-3",
+        "fallback": "OStim2PCowgirlHoldingHipMF"
+      },
+      "finish-c": {
+        "climax": {
+          "dremora": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He follows a breath later, bucking up under you with his knees at his chest and your fists on his ankles, pumping into you hot and thick until it runs down your thighs, with a grunt he'll pretend never happened."
+          },
+          {
+            "who": "dremora",
+            "text": "Done? The circle is still warm."
+          },
+          {
+            "who": "player",
+            "text": "(He's right. It is. And so am I.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Sit on his face",
+            "next": "again"
+          },
+          {
+            "text": "That's enough",
+            "next": "after",
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 1
+              }
+            }
+          },
+          {
+            "text": "That's enough",
+            "next": "hook",
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 0
+              }
+            }
+          }
+        ],
+        "prompt": "The circle is still warm."
+      },
+      "again": {
+        "scene": "AnubsFacesit-3",
+        "speed": 1,
+        "excitement": {
+          "player": 60
+        },
+        "noBack": true,
+        "next": "again2",
+        "say": [
+          {
+            "who": "player",
+            "text": "Not finished. On your back. Tongue out."
+          },
+          {
+            "who": "dremora",
+            "text": "Say please."
+          },
+          {
+            "who": "player",
+            "text": "No. Lie down and lick my cunt clean, dremora, until I tell you otherwise."
+          },
+          {
+            "who": "narrator",
+            "text": "He lies back, and you squat over his face facing his feet, gripping his horns like the handles of a plough. For the first time all night, he works at it."
+          },
+          {
+            "who": "player",
+            "text": "(He's good at this. Of course he's good at this. Centuries of practice under some other woman.)"
+          }
+        ]
+      },
+      "again2": {
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "His tongue works your clit with a patience he never showed for anything else, flat and hot, then pointed, then sucking."
+          },
+          {
+            "who": "player",
+            "text": "Right there. Keep your tongue exactly there."
+          }
+        ],
+        "next": "again2-c"
+      },
+      "again2-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come grinding on his mouth, thighs locked round his head, soaking his face. When you lift off, he's licking his lips, thoughtful."
+          },
+          {
+            "who": "dremora",
+            "text": "Your taste is acceptable. For a mortal.",
+            "emotion": "smug"
+          },
+          {
+            "who": "player",
+            "text": "Acceptable? You're wet to the horns and still licking. Lie still till I'm dressed."
+          }
+        ],
+        "next": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 0
+              }
+            },
+            "beat": "hook"
+          },
+          {
+            "beat": "after"
+          }
+        ]
+      },
+      "after": {
+        "scene": "OStim2PSittingMF",
+        "dress": "all",
+        "noBack": true,
+        "next": "notes",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He sits across from you while the circle dims, armour going back on piece by piece. He keeps glancing at your mouth, then away, as if it annoys him."
+          },
+          {
+            "who": "dremora",
+            "text": "My brothers will never believe it. I'll tell them you were seven feet tall."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.begged": 1
+              }
+            },
+            "who": "player",
+            "text": "Tell them the truth. That you said please."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.begged": 0
+              }
+            },
+            "who": "player",
+            "text": "Tell them the truth. A student folded you in half and you came when she told you to."
+          },
+          {
+            "who": "narrator",
+            "text": "He laughs, a short ugly bark, and doesn't deny it."
+          }
+        ]
+      },
+      "notes": {
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.over": 0,
+                "osvg.col.conj.begged": 1
+              }
+            },
+            "who": "narrator",
+            "text": "Phinis turns a page. \"Summoner led throughout. Subject reduced to pleading.\""
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.over": 0,
+                "osvg.col.conj.begged": 0
+              }
+            },
+            "who": "narrator",
+            "text": "Phinis turns a page. \"Summoner led throughout. Subject finished on command.\""
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.over": 1
+              }
+            },
+            "who": "narrator",
+            "text": "Phinis turns a page. \"Summoner led, then lay back and gave orders from underneath. Novel.\""
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.harm": 0
+              }
+            },
+            "who": "narrator",
+            "text": "\"Bite on the summoner's thumb: noted,\" he adds."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.harm": 1
+              }
+            },
+            "who": "narrator",
+            "text": "\"Attempted bite; clause held,\" he adds."
+          },
+          {
+            "who": "dremora",
+            "text": "Call me again, girl. Bring rope next time, so I know you mean it."
+          },
+          {
+            "who": "player",
+            "text": "Next time I'll write you a contract with your mouth in every clause."
+          }
+        ]
+      },
+      "hook": {
+        "scene": "OStim2PSittingMF",
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The circle should be dimming. It isn't. He doesn't reach for his armour."
+          },
+          {
+            "who": "narrator",
+            "text": "He looks at the window, then at you, and smiles like someone who has read the contract to the end."
+          },
+          {
+            "who": "dremora",
+            "text": "You never wrote a dawn, girl. Go on. Try to dismiss me.",
+            "emotion": "smug"
+          },
+          {
+            "who": "player",
+            "text": "(Phinis told me to forget something on purpose. I'm starting to remember what.)"
+          }
+        ]
+      }
+    }
+  },
+  "osvg-col-conj-he-taken": {
+    "title": "Contract: His Lead",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "dremora": {
+        "id": "GuildOverhaul.esp|00082B"
+      }
+    },
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "dremora",
+        "player"
+      ],
+      "dominant": [
+        "dremora"
+      ]
+    },
+    "requires": {
+      "flags": {
+        "osvg.col.pact.obey": 0
+      }
+    },
+    "start": "arrive",
+    "beats": {
+      "arrive": {
+        "scene": "OStim2PStandingKneelingMF",
+        "excitement": {
+          "player": 10
+        },
+        "prompt": "He's looking down at you.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The chalk circle smokes and he steps out of it as if out of a bath: ash-grey, horned, armour like black glass. Before you can speak he has a hand on top of your head."
+          },
+          {
+            "who": "narrator",
+            "text": "He pushes, gently, the way you'd push down a lid. You kneel. His lips move. No sound comes out."
+          },
+          {
+            "who": "player",
+            "text": "(Silence. I signed silence. I didn't sign obedience.)"
+          },
+          {
+            "who": "narrator",
+            "text": "That is worse than any words. He says something slowly, so you can read it on his lips. You don't know the language. You know the tone."
+          },
+          {
+            "who": "player",
+            "text": "I'm your summoner. Take your hand off me."
+          },
+          {
+            "who": "narrator",
+            "text": "He doesn't. His thumb strokes your cheekbone, considering."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Stare him down",
+            "next": "stare",
+            "sets": {
+              "osvg.col.conj.start": 1
+            }
+          },
+          {
+            "text": "Ask what he wants",
+            "next": "ask",
+            "sets": {
+              "osvg.col.conj.start": 2
+            }
+          }
+        ]
+      },
+      "stare": {
+        "next": "mouth",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You hold his stare. He smiles at that, slow and delighted, and unbuckles the plate at his hip one-handed without looking away. His cock springs out, thick and dark and already hard."
+          },
+          {
+            "who": "player",
+            "text": "(Wrong move. Or exactly the right one. He liked it.)"
+          }
+        ]
+      },
+      "ask": {
+        "next": "mouth",
+        "say": [
+          {
+            "who": "player",
+            "text": "What do you want?"
+          },
+          {
+            "who": "narrator",
+            "text": "He mouths one word, slowly, so you can't mistake it, and unbuckles the plate at his hip, cock already hard. You didn't need to read lips for that one."
+          },
+          {
+            "who": "player",
+            "text": "(I think it was 'you'. I think I'm what he wants.)"
+          }
+        ]
+      },
+      "mouth": {
+        "scene": "OARE_FKneeling_MouthFuck",
+        "fallback": "OStim2PKneelingFacefuckMF",
+        "speed": 1,
+        "undress": {
+          "dremora": [
+            "bottom"
+          ],
+          "player": [
+            "top"
+          ]
+        },
+        "excitement": {
+          "player": 25,
+          "dremora": 30
+        },
+        "next": "mouth2",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He takes your head in both hands and slides his cock into your mouth. Not rough, not yet. Testing."
+          },
+          {
+            "who": "player",
+            "text": "(He's huge. He's hot. He tastes of iron and smoke and my face is burning, and I hate that Phinis can see it.)"
+          },
+          {
+            "who": "narrator",
+            "text": "Behind you the quill scratches. \"Subject has initiated contact,\" Phinis murmurs. \"Summoner has not.\""
+          }
+        ]
+      },
+      "mouth2": {
+        "speed": 2,
+        "excitement": {
+          "player": 40,
+          "dremora": 45
+        },
+        "next": "strip",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Then it's rough. He holds your head still and fucks your throat in long, patient strokes, and gives you a breath only when he decides you've earned one."
+          },
+          {
+            "who": "player",
+            "text": "You're... enjoying... this."
+          },
+          {
+            "who": "narrator",
+            "text": "No answer. Just his eyes, amused, and his fingers tightening in your hair until it stings."
+          }
+        ]
+      },
+      "strip": {
+        "scene": "OStim2PStandingKneelingMF",
+        "undress": {
+          "player": "all"
+        },
+        "excitement": {
+          "player": 45
+        },
+        "prompt": "He's deciding what to do with you.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He pulls you off by the hair, strips the rest of your robes off you with two hard tugs, and looks you over, unhurried. Your mouth still tastes of his cock, and your cunt is wet enough to drip down your thigh."
+          },
+          {
+            "who": "player",
+            "text": "(He took longer looking at me than he did getting me bare. He's got all night.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Command him",
+            "next": "command",
+            "sets": {
+              "osvg.col.grade.conjuration": 1,
+              "osvg.arg.grade": 2
+            }
+          },
+          {
+            "text": "Offer yourself",
+            "next": "offer",
+            "sets": {
+              "osvg.col.grade.conjuration": 2,
+              "osvg.arg.grade": 3
+            }
+          }
+        ]
+      },
+      "command": {
+        "scene": "AnubsAnubdoggystyle-3",
+        "fallback": "OStim2PDoggyStylePullingHairMF",
+        "speed": 2,
+        "excitement": {
+          "player": 65,
+          "dremora": 60
+        },
+        "next": "command2",
+        "say": [
+          {
+            "who": "player",
+            "text": "Dremora. I summoned you. On your knees. That is an order."
+          },
+          {
+            "who": "narrator",
+            "text": "He answers by putting you on all fours and planting a knee between your shoulder blades, and then he fucks the order straight out of your mouth."
+          },
+          {
+            "who": "narrator",
+            "text": "His cock splits you open in one long thrust. You're dripping, and you hate how easily he slides in."
+          },
+          {
+            "who": "narrator",
+            "text": "\"Commands to an unbound will,\" says Phinis to his notebook. \"Ineffective. Underline that.\""
+          },
+          {
+            "who": "player",
+            "text": "(He heard me. He heard me and decided not to. That's the part I can't get out of my head.)"
+          }
+        ]
+      },
+      "command2": {
+        "scene": "AnubsAnubdoggystyle-4",
+        "fallback": "OStim2PDoggyStyleMF",
+        "speed": 3,
+        "excitement": {
+          "player": 85,
+          "dremora": 75
+        },
+        "next": "peak",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He takes his knee off your back and simply kneels there, and you realise you're the one fucking yourself back onto him now, fast and desperate, because he's stopped moving and you can't."
+          },
+          {
+            "who": "player",
+            "text": "Gods. Gods. Move, you bastard —"
+          },
+          {
+            "who": "narrator",
+            "text": "He doesn't. He watches you do it. His lips shape something. You'd bet your soul it's 'good'."
+          }
+        ]
+      },
+      "offer": {
+        "scene": "MLCReverseEmbraceSex6",
+        "fallback": "OStim2PStandingBehindFuckHoldingArmsMF",
+        "speed": 2,
+        "excitement": {
+          "player": 65,
+          "dremora": 60
+        },
+        "next": "offer2",
+        "say": [
+          {
+            "who": "player",
+            "text": "Then take what you want. You will anyway."
+          },
+          {
+            "who": "narrator",
+            "text": "He hauls you up and bends you forward with one hand flat on your lower back, pressing until your spine bows and all you can see is the smoke from the circle."
+          },
+          {
+            "who": "narrator",
+            "text": "Then his cock slams into your cunt from behind, deep, and stays there."
+          },
+          {
+            "who": "player",
+            "text": "(Nobody has ever held me like this. Like a thing they own and like.)"
+          }
+        ]
+      },
+      "offer2": {
+        "scene": "MLCReverseEmbraceSex5",
+        "fallback": "OStim2PStandingBehindFuckMF",
+        "speed": 3,
+        "excitement": {
+          "player": 85,
+          "dremora": 75
+        },
+        "next": "peak",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He shoves two fingers into your mouth to keep you quiet, as if one of you being silent wasn't enough, and fucks you harder. Your free hand finds your clit on its own."
+          },
+          {
+            "who": "player",
+            "text": "Mmh — more — please —"
+          },
+          {
+            "who": "narrator",
+            "text": "He turns your face towards his and mouths it where you can see: *Wet.* Then: *Mine.*"
+          },
+          {
+            "who": "narrator",
+            "text": "His laugh is silent. You feel it shake through his chest into your back."
+          }
+        ]
+      },
+      "peak": {
+        "climax": {
+          "player": "now",
+          "dremora": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come first, clenching around him in long shuddering waves, gasping against the floorboards while he keeps going."
+          },
+          {
+            "who": "player",
+            "text": "(He doesn't even slow down.)"
+          }
+        ],
+        "next": "peak-c"
+      },
+      "peak-c": {
+        "climax": {
+          "dremora": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He fucks you through it, past it, and only when you've stopped shaking does he come, deep and silent, cock jerking inside you, filling you until it leaks down your thighs, his hand still spread across your back."
+          },
+          {
+            "who": "narrator",
+            "text": "Then he pulls out, unhurried, and lets you drop."
+          },
+          {
+            "who": "player",
+            "text": "(Done. He decided. I didn't get a vote.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Reach for him",
+            "next": "again"
+          },
+          {
+            "text": "Stay where he left you",
+            "next": "after",
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 1
+              }
+            }
+          },
+          {
+            "text": "Stay where he left you",
+            "next": "hook",
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 0
+              }
+            }
+          }
+        ],
+        "prompt": "He's already turning back to the circle."
+      },
+      "again": {
+        "scene": "OARE_FKneeling_Fellatio",
+        "fallback": "OStim2PKneelingBlowjobMF",
+        "speed": 1,
+        "excitement": {
+          "player": 50,
+          "dremora": 50
+        },
+        "noBack": true,
+        "next": "again2",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You catch his wrist. He looks at your hand on him the way he looked at your face: a purchase he's reconsidering."
+          },
+          {
+            "who": "player",
+            "text": "Again. If you're not bored yet."
+          },
+          {
+            "who": "narrator",
+            "text": "He pushes you back down to your knees and lets you take his cock in your mouth, your pace this time, sucking the taste of yourself off him. He allows it for exactly as long as it amuses him."
+          },
+          {
+            "who": "player",
+            "text": "(I asked for this. I asked a daedra for this. Phinis is writing it down.)"
+          }
+        ]
+      },
+      "again2": {
+        "speed": 2,
+        "climax": {
+          "dremora": "now"
+        },
+        "next": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.dawn": 0
+              }
+            },
+            "beat": "hook"
+          },
+          {
+            "beat": "after"
+          }
+        ],
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Then his fingers close in your hair and he holds you down to the root as he comes, thick salty pulses on the back of your tongue."
+          },
+          {
+            "who": "player",
+            "text": "(I swallow it like I'm thirsty, and I want more, and he knows it.)"
+          },
+          {
+            "who": "narrator",
+            "text": "He steps away mid-breath, glances at the window, and sets you aside like a book he's finished."
+          }
+        ]
+      },
+      "after": {
+        "scene": "OStim2PStandingDrainedFemaleMF",
+        "dress": "all",
+        "mute": {
+          "dremora": false
+        },
+        "noBack": true,
+        "next": "notes",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You lean against him because your legs won't hold you, and he lets you, the way a wall lets you lean on it. As the circle starts to pull him back, the silence clause lets go of him a moment early."
+          },
+          {
+            "who": "dremora",
+            "text": "Next time, summoner, write me a mouth into the contract. I had so many things to say to you.",
+            "emotion": "smug"
+          },
+          {
+            "who": "player",
+            "text": "Say one now."
+          },
+          {
+            "who": "dremora",
+            "text": "You kneel like a mortal who wants to be owned. I'll remember that."
+          }
+        ]
+      },
+      "notes": {
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Phinis closes the notebook on his pen. \"Silence held. Obedience absent. Summoner compliant by the end, which is not the same thing as obedient. I have ninety lines.\""
+          },
+          {
+            "who": "player",
+            "text": "You could have stopped it."
+          },
+          {
+            "who": "narrator",
+            "text": "\"I could,\" says Phinis. \"You didn't ask me to.\""
+          },
+          {
+            "who": "player",
+            "text": "(I didn't. I'm not sure I would have.)"
+          }
+        ]
+      },
+      "hook": {
+        "scene": "OStim2PStandingKneelingMF",
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The circle should be dimming. It isn't. He doesn't reach for his armour."
+          },
+          {
+            "who": "narrator",
+            "text": "He puts his hand on top of your head again, turns your face to the dark window, then back, and smiles like someone who has read the contract to the end."
+          },
+          {
+            "who": "narrator",
+            "text": "His lips shape it slowly, so you can't miss it: *Dawn?*"
+          },
+          {
+            "who": "player",
+            "text": "(Phinis told me to forget something on purpose. I'm starting to remember what.)"
+          }
+        ]
+      }
+    },
+    "mute": {
+      "dremora": true
+    }
+  },
+  "osvg-col-conj-he-overtime-word": {
+    "title": "Contract: No Dawn",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "dremora": {
+        "id": "GuildOverhaul.esp|00082B"
+      }
+    },
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "dremora",
+        "player"
+      ],
+      "dominant": [
+        "dremora"
+      ]
+    },
+    "requires": {
+      "flags": {
+        "osvg.col.pact.leave": 1
+      }
+    },
+    "start": "refuse",
+    "beats": {
+      "refuse": {
+        "scene": "AnubsTiedGentle-1",
+        "fallback": "OStim2PStandingKneelingMF",
+        "undress": {
+          "player": [
+            "top"
+          ]
+        },
+        "excitement": {
+          "player": 10
+        },
+        "sets": {
+          "osvg.col.conj.order": 0
+        },
+        "next": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 1
+              }
+            },
+            "beat": "order"
+          },
+          {
+            "beat": "refuse2"
+          }
+        ],
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You say the dismissal Phinis wrote in the margin. The circle stays dark, and somehow you're on your knees in front of him with your wrists stuck together behind your back, held by nothing you can see."
+          },
+          {
+            "who": "dremora",
+            "text": "Leaves at your word, little beast. You just read his. Your word has to mean it.",
+            "emotion": "smug"
+          },
+          {
+            "who": "player",
+            "text": "Then go."
+          },
+          {
+            "who": "narrator",
+            "text": "Nothing. The circle doesn't even flicker."
+          },
+          {
+            "who": "dremora",
+            "text": "There. You heard it too. And there's no dawn in your contract."
+          },
+          {
+            "who": "player",
+            "text": "(It doesn't mean it. Gods help me, my mouth doesn't mean it.)"
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 1
+              }
+            },
+            "who": "player",
+            "text": "Stop, then. That's an order."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 1
+              }
+            },
+            "who": "dremora",
+            "text": "'Obeys the summoner.' For the act, and I obeyed every dull order. This is after. And stop what? Be precise. You never were."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 0
+              }
+            },
+            "who": "dremora",
+            "text": "Ah. My mouth. Did you miss it? I have nine hours of things to say to you."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 0
+              }
+            },
+            "who": "dremora",
+            "text": "By the third hour you'll wish you'd signed for obedience."
+          },
+          {
+            "who": "narrator",
+            "text": "He kneels in front of you and runs one finger down your cheek, slow."
+          }
+        ]
+      },
+      "order": {
+        "prompt": "One order. Word it carefully.",
+        "say": [
+          {
+            "who": "dremora",
+            "text": "One order, then, little beast. Word it well. I'll keep it to the letter until I decide the night is over."
+          },
+          {
+            "who": "player",
+            "text": "(One order. A whole night. And he's smiling like he's already read it.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "\"Make me come.\"",
+            "next": "order-come",
+            "sets": {
+              "osvg.col.conj.order": 1
+            }
+          },
+          {
+            "text": "\"Go slow.\"",
+            "next": "order-slow",
+            "sets": {
+              "osvg.col.conj.order": 2
+            }
+          }
+        ]
+      },
+      "order-come": {
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "player",
+            "text": "Make me come."
+          },
+          {
+            "who": "dremora",
+            "text": "As you command.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "He pushes your knees apart where you kneel, shoves two fingers into your cunt and grinds the heel of his hand on your clit, hard and fast and merciless."
+          }
+        ],
+        "next": "order-come-c"
+      },
+      "order-come-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come in under a minute, bucking against the invisible knot at your wrists, sharp and too much and over before it's good. He wipes his fingers on your cheek."
+          },
+          {
+            "who": "dremora",
+            "text": "Done. You said come. You didn't say enjoy it, and you didn't say once."
+          },
+          {
+            "who": "player",
+            "text": "(He's going to obey me all night. Gods help me.)"
+          }
+        ],
+        "next": "refuse2"
+      },
+      "order-slow": {
+        "next": "refuse2",
+        "say": [
+          {
+            "who": "player",
+            "text": "Go slow."
+          },
+          {
+            "who": "dremora",
+            "text": "As you command. Slow it is. Slow until dawn.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "He draws one fingertip from your lips down between your breasts to your cunt, so slowly the candle gutters before he gets there. Then he starts again at your lips."
+          },
+          {
+            "who": "dremora",
+            "text": "Slow, little beast. Every time you get close. Every hour. You'll beg me to break your order, and I won't. I'm obedient."
+          },
+          {
+            "who": "player",
+            "text": "(I gave him the whip and told him where to hit.)"
+          }
+        ]
+      },
+      "refuse2": {
+        "scene": "AnubsTiedGentle-2",
+        "fallback": "OStim2PStandingKneelingMF",
+        "prompt": "\"Say it.\"",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "His hand slides down from your cheek to your breast and closes on it, not gently, weighing it."
+          },
+          {
+            "who": "dremora",
+            "text": "Do you know what we call your kind in the Deadlands, scrap?"
+          },
+          {
+            "who": "player",
+            "text": "Something rude, I expect."
+          },
+          {
+            "who": "dremora",
+            "text": "Livestock. Say it."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Say it",
+            "next": "anal",
+            "sets": {
+              "osvg.col.conj.start": 1
+            }
+          },
+          {
+            "text": "Make me",
+            "next": "anal-dare",
+            "sets": {
+              "osvg.col.conj.start": 2
+            }
+          }
+        ]
+      },
+      "anal": {
+        "scene": "LeitoAnalDoggy2-3",
+        "fallback": "OStim2PDoggyStylePullingHairMF",
+        "speed": 1,
+        "undress": {
+          "player": "all",
+          "dremora": "all"
+        },
+        "excitement": {
+          "player": 35,
+          "dremora": 35
+        },
+        "next": "anal2",
+        "say": [
+          {
+            "who": "player",
+            "text": "...Livestock."
+          },
+          {
+            "who": "dremora",
+            "text": "Good beast. On all fours.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "The invisible knot at your wrists lets go just long enough for you to catch yourself on your hands. He squats behind you, spits, and pushes into your ass, slow at first, one hand on your hip, the other pressing your cheek to the boards."
+          },
+          {
+            "who": "narrator",
+            "text": "He's thick, and it burns as he stretches your ass open, and then it's a deep, filthy fullness that makes your cunt drip onto the floor."
+          },
+          {
+            "who": "dremora",
+            "text": "'Does no harm.' You signed that one. So I'll be very, very careful to hurt nothing."
+          }
+        ]
+      },
+      "anal-dare": {
+        "scene": "LeitoAnalDoggy2-3",
+        "fallback": "OStim2PDoggyStylePullingHairMF",
+        "speed": 1,
+        "undress": {
+          "player": "all",
+          "dremora": "all"
+        },
+        "excitement": {
+          "player": 35,
+          "dremora": 35
+        },
+        "next": "anal2",
+        "say": [
+          {
+            "who": "player",
+            "text": "Make me."
+          },
+          {
+            "who": "dremora",
+            "text": "Oh, I will. On all fours.",
+            "emotion": "angry"
+          },
+          {
+            "who": "narrator",
+            "text": "He squats behind you, spits, and pushes into your ass, slow and deliberate, holding your arm and pulling your head back by the hair until your spine bows. Then he stops, deep inside you, and waits."
+          },
+          {
+            "who": "dremora",
+            "text": "Say it now, scrap."
+          },
+          {
+            "who": "player",
+            "text": "Livestock. Your livestock."
+          }
+        ]
+      },
+      "anal2": {
+        "speed": 2,
+        "excitement": {
+          "player": 50,
+          "dremora": 50
+        },
+        "next": "prone",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He starts to move, slow, his cock dragging out of your ass and pushing back in to the balls. \"Hour one,\" says the quill in the corner."
+          },
+          {
+            "who": "player",
+            "text": "You're a bastard."
+          },
+          {
+            "who": "dremora",
+            "text": "I'm a dremora. There's a difference. Bastards get tired.",
+            "emotion": "happy"
+          },
+          {
+            "who": "player",
+            "text": "(It burns, and then it doesn't, and then I'm pushing back on him and I don't remember deciding to.)"
+          }
+        ]
+      },
+      "prone": {
+        "scene": "BillyyLayarmg-1",
+        "fallback": "OStim2PProneMF",
+        "excitement": {
+          "player": 60,
+          "dremora": 60
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "prompt": "He's looking at Phinis.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Hours. The candle burns down a finger's width, then two. He flattens you onto the floorboards and fucks your cunt from behind, his forearm heavy across your shoulders, steady as a millwheel."
+          },
+          {
+            "who": "dremora",
+            "text": "Every time you get close, I'll stop. 'Does no harm', little beast. I'm being so careful with you."
+          },
+          {
+            "who": "player",
+            "text": "Fuck — let me — gods, let me come —"
+          },
+          {
+            "who": "dremora",
+            "text": "Your cunt is mine until dawn, livestock. It comes when I'm bored of it. I'm not bored."
+          },
+          {
+            "who": "narrator",
+            "text": "Then his weight shifts. He's looking past you at Phinis."
+          },
+          {
+            "who": "dremora",
+            "text": "Your master is very quiet. 'Touches no one else'... you didn't sign that one either, did you?",
+            "emotion": "smug"
+          },
+          {
+            "who": "narrator",
+            "text": "Phinis's quill stops."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Say the word",
+            "next": "word",
+            "sets": {
+              "osvg.col.grade.conjuration": 2,
+              "osvg.arg.grade": 3,
+              "osvg.col.conj.quill": 0
+            }
+          },
+          {
+            "text": "Let him look",
+            "next": "look",
+            "sets": {
+              "osvg.col.grade.conjuration": 1,
+              "osvg.arg.grade": 2,
+              "osvg.col.conj.quill": 1
+            }
+          }
+        ]
+      },
+      "word": {
+        "next": "hard",
+        "say": [
+          {
+            "who": "player",
+            "text": "Leave him. You leave at my word. That's the word."
+          },
+          {
+            "who": "narrator",
+            "text": "His head snaps back to you as if the contract had yanked a chain round his throat. For a moment he looks almost impressed."
+          },
+          {
+            "who": "dremora",
+            "text": "So the beast can read. Fine. Your master keeps his virtue. You'll pay for it."
+          },
+          {
+            "who": "player",
+            "text": "(Worth it. Probably. Ask me at dawn.)"
+          }
+        ]
+      },
+      "look": {
+        "next": "hard",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You say nothing. He pulls out, crosses the room naked and plucks the quill out of Phinis's fingers."
+          },
+          {
+            "who": "narrator",
+            "text": "Phinis drops the notebook. He does not pick it up. He doesn't breathe, as far as you can tell."
+          },
+          {
+            "who": "dremora",
+            "text": "This one smells of ink and fear. Dull. You're more fun, scrap."
+          },
+          {
+            "who": "narrator",
+            "text": "He snaps the quill in two, drops the halves into Phinis's lap and comes back to you."
+          },
+          {
+            "who": "player",
+            "text": "(I let him do that. I wanted to see Phinis's face. I'm a terrible student.)"
+          }
+        ]
+      },
+      "hard": {
+        "scene": "BillyyLayarmg-2",
+        "fallback": "OStim2PProneMaleMountedMF",
+        "excitement": {
+          "player": 90,
+          "dremora": 80
+        },
+        "climax": {
+          "player": "allow"
+        },
+        "next": "mouth",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He kneels over the backs of your thighs, pins one arm behind you and leans his weight on it, and fucks you until the window turns from black to grey."
+          },
+          {
+            "who": "player",
+            "text": "Come on, then. Finish it."
+          },
+          {
+            "who": "dremora",
+            "text": "When I decide, livestock. Not one breath before."
+          },
+          {
+            "who": "narrator",
+            "text": "When he finally lets you, you come with your face against the boards and your cunt clenching on his cock, so hard you see sparks, and he fucks you straight through it into a second one."
+          },
+          {
+            "who": "player",
+            "text": "(I'm not a summoner tonight. I'm something he's using, and I've never come so hard in my life.)"
+          }
+        ]
+      },
+      "mouth": {
+        "scene": "OARE_SquattingMouthFuck",
+        "fallback": "OStim2PSquattingFaceFuckMF",
+        "speed": 2,
+        "excitement": {
+          "dremora": 95
+        },
+        "climax": {
+          "dremora": "now"
+        },
+        "noBack": true,
+        "prompt": "Grey light in the window.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "At dawn he hauls you up by the arm, squats you in front of him and fucks your mouth deep, his balls slapping your chin, until he comes down your throat in hot, thick pulses with a groan that rattles the lamp."
+          },
+          {
+            "who": "dremora",
+            "text": "Enough. I've had my use of you."
+          },
+          {
+            "who": "player",
+            "text": "(He decided. Of course he decided.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Ask for more",
+            "next": "more"
+          },
+          {
+            "text": "Stay down",
+            "next": "after"
+          }
+        ]
+      },
+      "more": {
+        "scene": "OStim2PDoggyStylePullingHairMF",
+        "speed": 1,
+        "excitement": {
+          "player": 70
+        },
+        "noBack": true,
+        "next": "more2",
+        "say": [
+          {
+            "who": "player",
+            "text": "That's it? I thought the night was yours."
+          },
+          {
+            "who": "dremora",
+            "text": "...Did the livestock just ask for more?",
+            "emotion": "surprised"
+          },
+          {
+            "who": "narrator",
+            "text": "He puts you on all fours one last time and slides his cock into your sore, sloppy cunt slow, curious, one hand flat between your shoulder blades, watching your face over your shoulder the way Phinis watches a page."
+          },
+          {
+            "who": "player",
+            "text": "(Slow. Curious. He's reading me like one of Phinis's books.)"
+          }
+        ]
+      },
+      "more2": {
+        "climax": {
+          "player": "now"
+        },
+        "next": "after",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He wrings one last orgasm out of you with slow strokes that drag along every swollen inch."
+          },
+          {
+            "who": "narrator",
+            "text": "It's so small and so deep it feels like a hiccup in your womb. He grins as he feels it. Then he lets go, and you fold onto the boards like a dropped cloak."
+          },
+          {
+            "who": "dremora",
+            "text": "Interesting. Very well, beast. Dawn."
+          }
+        ]
+      },
+      "after": {
+        "scene": "OStim2PLyingOnTopMF",
+        "dress": "all",
+        "noBack": true,
+        "next": "notes",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "And then, absurdly, he lies down with his head on your stomach and his fingers laced through yours, and lets you stroke his hair while the light grows."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.order": 1
+              }
+            },
+            "who": "dremora",
+            "text": "You ordered me to make you come. I did, every time I felt like it. Now I decide that order is finished."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.order": 2
+              }
+            },
+            "who": "dremora",
+            "text": "You ordered slow. I gave you a whole night of slow. Now I decide that's enough."
+          },
+          {
+            "who": "player",
+            "text": "What is this?"
+          },
+          {
+            "who": "dremora",
+            "text": "Curiosity. Don't tell your mage."
+          }
+        ]
+      },
+      "notes": {
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.quill": 0
+              }
+            },
+            "who": "narrator",
+            "text": "The circle takes him in pieces, horns last. In the corner, Phinis is still writing."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.quill": 0
+              }
+            },
+            "who": "narrator",
+            "text": "\"Hour nine,\" says Phinis. \"Summoner conscious. Subject affectionate. I don't believe it either.\""
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.quill": 1
+              }
+            },
+            "who": "narrator",
+            "text": "The circle takes him in pieces, horns last. In the corner Phinis sits with half a quill in each hand. He hasn't written a word since the third hour."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.quill": 1
+              }
+            },
+            "who": "narrator",
+            "text": "\"No notes,\" says Phinis. \"I'll grade you from memory. That has never once gone well for a student.\""
+          },
+          {
+            "who": "player",
+            "text": "(Every muscle hurts. And the word is still mine. Next time I'll say it later.)"
+          }
+        ]
+      }
+    }
+  },
+  "osvg-col-conj-he-overtime": {
+    "title": "Contract: No Dawn, No Door",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "dremora": {
+        "id": "GuildOverhaul.esp|00082B"
+      }
+    },
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "dremora",
+        "player"
+      ],
+      "dominant": [
+        "dremora"
+      ]
+    },
+    "start": "refuse",
+    "beats": {
+      "refuse": {
+        "scene": "AnubsTiedGentle-1",
+        "fallback": "OStim2PStandingKneelingMF",
+        "undress": {
+          "player": [
+            "top"
+          ]
+        },
+        "excitement": {
+          "player": 10
+        },
+        "sets": {
+          "osvg.col.conj.order": 0
+        },
+        "next": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 1
+              }
+            },
+            "beat": "order"
+          },
+          {
+            "beat": "refuse2"
+          }
+        ],
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You say the dismissal Phinis wrote in the margin. The circle stays dark. The dremora stays exactly where he is, and somehow you're on your knees in front of him with your wrists stuck together behind your back, held by nothing you can see."
+          },
+          {
+            "who": "dremora",
+            "text": "Dismissed? Read your contract, little beast. No dawn in it, and no word to send me off with. You wrote me a room with no door.",
+            "emotion": "smug"
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 1
+              }
+            },
+            "who": "player",
+            "text": "Stop, then. That's an order."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 1
+              }
+            },
+            "who": "dremora",
+            "text": "'Obeys the summoner.' For the act, and I obeyed every dull order. This is after. And stop what? Be precise. You never were."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 0
+              }
+            },
+            "who": "dremora",
+            "text": "Ah. My mouth. Did you miss it? I have nine hours of things to say to you."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.pact.obey": 0
+              }
+            },
+            "who": "dremora",
+            "text": "By the third hour you'll wish you'd signed for obedience."
+          },
+          {
+            "who": "dremora",
+            "text": "The night is mine. Your mage holds the leash. Let's see who holds whom when he blinks."
+          },
+          {
+            "who": "narrator",
+            "text": "He kneels in front of you and runs one finger down your cheek, slow, the way you'd test a blade."
+          },
+          {
+            "who": "player",
+            "text": "(Nine hours. He's going to use every one of them.)"
+          }
+        ]
+      },
+      "order": {
+        "prompt": "One order. Word it carefully.",
+        "say": [
+          {
+            "who": "dremora",
+            "text": "One order, then, little beast. Word it well. I'll keep it to the letter until I decide the night is over."
+          },
+          {
+            "who": "player",
+            "text": "(One order. A whole night. And he's smiling like he's already read it.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "\"Make me come.\"",
+            "next": "order-come",
+            "sets": {
+              "osvg.col.conj.order": 1
+            }
+          },
+          {
+            "text": "\"Go slow.\"",
+            "next": "order-slow",
+            "sets": {
+              "osvg.col.conj.order": 2
+            }
+          }
+        ]
+      },
+      "order-come": {
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "player",
+            "text": "Make me come."
+          },
+          {
+            "who": "dremora",
+            "text": "As you command.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "He pushes your knees apart where you kneel, shoves two fingers into your cunt and grinds the heel of his hand on your clit, hard and fast and merciless."
+          }
+        ],
+        "next": "order-come-c"
+      },
+      "order-come-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come in under a minute, bucking against the invisible knot at your wrists, sharp and too much and over before it's good. He wipes his fingers on your cheek."
+          },
+          {
+            "who": "dremora",
+            "text": "Done. You said come. You didn't say enjoy it, and you didn't say once."
+          },
+          {
+            "who": "player",
+            "text": "(He's going to obey me all night. Gods help me.)"
+          }
+        ],
+        "next": "refuse2"
+      },
+      "order-slow": {
+        "next": "refuse2",
+        "say": [
+          {
+            "who": "player",
+            "text": "Go slow."
+          },
+          {
+            "who": "dremora",
+            "text": "As you command. Slow it is. Slow until dawn.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "He draws one fingertip from your lips down between your breasts to your cunt, so slowly the candle gutters before he gets there. Then he starts again at your lips."
+          },
+          {
+            "who": "dremora",
+            "text": "Slow, little beast. Every time you get close. Every hour. You'll beg me to break your order, and I won't. I'm obedient."
+          },
+          {
+            "who": "player",
+            "text": "(I gave him the whip and told him where to hit.)"
+          }
+        ]
+      },
+      "refuse2": {
+        "scene": "AnubsTiedGentle-2",
+        "fallback": "OStim2PStandingKneelingMF",
+        "prompt": "\"Say it.\"",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "His hand slides down from your cheek to your breast and closes on it, not gently, weighing it."
+          },
+          {
+            "who": "dremora",
+            "text": "Do you know what we call your kind in the Deadlands, scrap?"
+          },
+          {
+            "who": "player",
+            "text": "Something rude, I expect."
+          },
+          {
+            "who": "dremora",
+            "text": "Livestock. Say it."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Say it",
+            "next": "anal",
+            "sets": {
+              "osvg.col.conj.start": 1
+            }
+          },
+          {
+            "text": "Make me",
+            "next": "anal-dare",
+            "sets": {
+              "osvg.col.conj.start": 2
+            }
+          }
+        ]
+      },
+      "anal": {
+        "scene": "LeitoAnalDoggy2-3",
+        "fallback": "OStim2PDoggyStylePullingHairMF",
+        "speed": 1,
+        "undress": {
+          "player": "all",
+          "dremora": "all"
+        },
+        "excitement": {
+          "player": 35,
+          "dremora": 35
+        },
+        "next": "anal2",
+        "say": [
+          {
+            "who": "player",
+            "text": "...Livestock."
+          },
+          {
+            "who": "dremora",
+            "text": "Good beast. On all fours.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "The invisible knot at your wrists lets go just long enough for you to catch yourself on your hands. He squats behind you, spits, and pushes into your ass, slow at first, one hand on your hip, the other pressing your cheek to the boards."
+          },
+          {
+            "who": "narrator",
+            "text": "He's thick, and it burns as he stretches your ass open, and then it's a deep, filthy fullness that makes your cunt drip onto the floor."
+          },
+          {
+            "who": "dremora",
+            "text": "'Does no harm.' You signed that one. So I'll be very, very careful to hurt nothing."
+          }
+        ]
+      },
+      "anal-dare": {
+        "scene": "LeitoAnalDoggy2-3",
+        "fallback": "OStim2PDoggyStylePullingHairMF",
+        "speed": 1,
+        "undress": {
+          "player": "all",
+          "dremora": "all"
+        },
+        "excitement": {
+          "player": 35,
+          "dremora": 35
+        },
+        "next": "anal2",
+        "say": [
+          {
+            "who": "player",
+            "text": "Make me."
+          },
+          {
+            "who": "dremora",
+            "text": "Oh, I will. On all fours.",
+            "emotion": "angry"
+          },
+          {
+            "who": "narrator",
+            "text": "He squats behind you, spits, and pushes into your ass, slow and deliberate, holding your arm and pulling your head back by the hair until your spine bows. Then he stops, deep inside you, and waits."
+          },
+          {
+            "who": "dremora",
+            "text": "Say it now, scrap."
+          },
+          {
+            "who": "player",
+            "text": "Livestock. Your livestock."
+          }
+        ]
+      },
+      "anal2": {
+        "speed": 2,
+        "excitement": {
+          "player": 50,
+          "dremora": 50
+        },
+        "next": "prone",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He starts to move, slow, his cock dragging out of your ass and pushing back in to the balls. \"Hour one,\" says the quill in the corner."
+          },
+          {
+            "who": "player",
+            "text": "You're a bastard."
+          },
+          {
+            "who": "dremora",
+            "text": "I'm a dremora. There's a difference. Bastards get tired.",
+            "emotion": "happy"
+          },
+          {
+            "who": "player",
+            "text": "(It burns, and then it doesn't, and then I'm pushing back on him and I don't remember deciding to.)"
+          }
+        ]
+      },
+      "prone": {
+        "scene": "BillyyLayarmg-1",
+        "fallback": "OStim2PProneMF",
+        "excitement": {
+          "player": 65,
+          "dremora": 60
+        },
+        "climax": {
+          "player": "hold"
+        },
+        "prompt": "You're aching.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Hours. The candle burns down a finger's width, then two. He flattens you onto the floorboards and fucks your cunt from behind, his forearm heavy across your shoulders, steady as a millwheel."
+          },
+          {
+            "who": "dremora",
+            "text": "Every time you get close, I'll stop. 'Does no harm', little beast. I'm being so careful with you."
+          },
+          {
+            "who": "narrator",
+            "text": "He glances at Phinis once over your shoulder, then away. \"Touches no one else,\" he says, and sounds disappointed. \"Pity. He'd squeak.\""
+          },
+          {
+            "who": "player",
+            "text": "(I'm so close it hurts, and he can feel it, and he stops again.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Beg to come",
+            "next": "beg",
+            "sets": {
+              "osvg.col.grade.conjuration": 1,
+              "osvg.arg.grade": 2
+            }
+          },
+          {
+            "text": "Bite your tongue",
+            "next": "bite",
+            "sets": {
+              "osvg.col.grade.conjuration": 2,
+              "osvg.arg.grade": 3
+            }
+          }
+        ]
+      },
+      "beg": {
+        "next": "hard",
+        "say": [
+          {
+            "who": "player",
+            "text": "Please. Please let me come. I'll say anything."
+          },
+          {
+            "who": "dremora",
+            "text": "Begging. How sweet. No.",
+            "emotion": "happy"
+          },
+          {
+            "who": "narrator",
+            "text": "He keeps going exactly as before, and you understand that he'll decide when, and that begging only made him decide later."
+          }
+        ]
+      },
+      "bite": {
+        "next": "hard",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You bite your tongue and push back onto him without a word."
+          },
+          {
+            "who": "dremora",
+            "text": "Silent. You think that's defiance, little beast. It's just quiet. I like quiet."
+          },
+          {
+            "who": "narrator",
+            "text": "He pats your flank like a rider pleased with his mare."
+          }
+        ]
+      },
+      "hard": {
+        "scene": "BillyyLayarmg-2",
+        "fallback": "OStim2PProneMaleMountedMF",
+        "excitement": {
+          "player": 90,
+          "dremora": 80
+        },
+        "climax": {
+          "player": "allow"
+        },
+        "next": "mouth",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He kneels over the backs of your thighs, pins one arm behind you and leans his weight on it, and fucks you until the window turns from black to grey."
+          },
+          {
+            "who": "player",
+            "text": "Come on, then. Finish it."
+          },
+          {
+            "who": "dremora",
+            "text": "When I decide, livestock. Not one breath before."
+          },
+          {
+            "who": "narrator",
+            "text": "When he finally lets you, you come with your face against the boards and your cunt clenching on his cock, so hard you see sparks, and he fucks you straight through it into a second one."
+          },
+          {
+            "who": "player",
+            "text": "(I'm not a summoner tonight. I'm something he's using, and I've never come so hard in my life.)"
+          }
+        ]
+      },
+      "mouth": {
+        "scene": "OARE_SquattingMouthFuck",
+        "fallback": "OStim2PSquattingFaceFuckMF",
+        "excitement": {
+          "dremora": 95
+        },
+        "speed": 2,
+        "climax": {
+          "dremora": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Near dawn he hauls you up by the arm and squats you in front of him."
+          },
+          {
+            "who": "dremora",
+            "text": "Open. Wider."
+          }
+        ],
+        "next": "mouth-c"
+      },
+      "mouth-c": {
+        "climax": {
+          "dremora": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He fucks your mouth deep, his balls slapping your chin, until he comes down your throat in hot, thick pulses with a groan that rattles the lamp. Then he steps back and stretches, bored already."
+          },
+          {
+            "who": "dremora",
+            "text": "Enough. I've had my use of you."
+          },
+          {
+            "who": "player",
+            "text": "(He's done. He decided. Dawn's still an hour off.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Ask for more",
+            "next": "more"
+          },
+          {
+            "text": "Stay down",
+            "next": "after"
+          }
+        ],
+        "prompt": "He's done with you."
+      },
+      "more": {
+        "scene": "OStim2PDoggyStylePullingHairMF",
+        "speed": 1,
+        "excitement": {
+          "player": 70
+        },
+        "noBack": true,
+        "next": "more2",
+        "say": [
+          {
+            "who": "player",
+            "text": "That's it? I thought the night was yours."
+          },
+          {
+            "who": "dremora",
+            "text": "...Did the livestock just ask for more?",
+            "emotion": "surprised"
+          },
+          {
+            "who": "narrator",
+            "text": "He puts you on all fours one last time and slides his cock into your sore, sloppy cunt slow, curious, one hand flat between your shoulder blades, watching your face over your shoulder the way Phinis watches a page."
+          },
+          {
+            "who": "player",
+            "text": "(Slow. Curious. He's reading me like one of Phinis's books.)"
+          }
+        ]
+      },
+      "more2": {
+        "climax": {
+          "player": "now"
+        },
+        "next": "after",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He wrings one last orgasm out of you with slow strokes that drag along every swollen inch."
+          },
+          {
+            "who": "narrator",
+            "text": "It's so small and so deep it feels like a hiccup in your womb. He grins as he feels it. Then he lets go, and you fold onto the boards like a dropped cloak."
+          },
+          {
+            "who": "dremora",
+            "text": "Interesting. Very well, beast. Dawn."
+          }
+        ]
+      },
+      "after": {
+        "scene": "OStim2PLyingOnTopMF",
+        "dress": "all",
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "And then, absurdly, he lies down with his head on your stomach and his fingers laced through yours, and lets you stroke his hair while the light grows."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.order": 1
+              }
+            },
+            "who": "dremora",
+            "text": "You ordered me to make you come. I did, every time I felt like it. Now I decide that order is finished."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.conj.order": 2
+              }
+            },
+            "who": "dremora",
+            "text": "You ordered slow. I gave you a whole night of slow. Now I decide that's enough."
+          },
+          {
+            "who": "player",
+            "text": "What is this?"
+          },
+          {
+            "who": "dremora",
+            "text": "Curiosity. Now the room has a door again, and I find I'm in no hurry to use it. Don't tell your mage."
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1759 @@
+{
+  "osvg-col-destruction": {
+    "title": "Destruction I: The Measure of a Spark",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "faralda": {
+        "id": "Skyrim.esm|01C197"
+      }
+    },
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "player",
+        "faralda"
+      ]
+    },
+    "requires": {
+      "hour": [
+        20,
+        6
+      ],
+      "where": {
+        "places": [
+          "Skyrim.esm|01EB74",
+          "Skyrim.esm|01EB7A"
+        ],
+        "indoors": true
+      }
+    },
+    "start": "elements",
+    "beats": {
+      "elements": {
+        "scene": "OStim2PStandingApartMF",
+        "excitement": {
+          "player": 15,
+          "faralda": 15
+        },
+        "climax": {
+          "player": "hold",
+          "faralda": "hold"
+        },
+        "prompt": "Which element do you put on her?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Faralda turns the key and drops it down the front of her robe. The floor runes hum blue in the empty hall."
+          },
+          {
+            "who": "faralda",
+            "text": "You weren't on the bridge. Pity. Things carry better out there. In here only I get to hear you.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 0
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "On the bridge you took me by the robe. Tonight we find out whether that was nerve or weather.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 1,
+                "osvg.me.lead": ">=1",
+                "osvg.col.gate.broke": 0
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "On the bridge you stood still and let me. Tonight the spell is in your hands. Don't stand still.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 1,
+                "osvg.me.lead": "<=0",
+                "osvg.col.gate.broke": 0
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "You tore my binding on the bridge. Thirty years that spell held. Show me you can use just enough force to leave one whole.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 1,
+                "osvg.col.gate.broke": 1
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Exactly enough force. On me. Frost or lightning. Pick, and put it on my skin."
+          },
+          {
+            "who": "player",
+            "text": "*She's already unbuckled her belt, and her nipples are hard through the silk. The only way out of here is between her tits. Both my palms are prickling, and both spells want her.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Frost",
+            "next": "frost-prep"
+          },
+          {
+            "text": "Lightning",
+            "next": "spark-kiss"
+          }
+        ]
+      },
+      "frost-prep": {
+        "scene": "OARE_HoldingWaistKiss",
+        "fallback": "OStim2PStandingKissMF",
+        "next": "frost",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You let the frost gather until your fingers ache white, then slide both hands under her robe and lay them on her bare waist. She gasps into your mouth."
+          },
+          {
+            "who": "faralda",
+            "text": "Slower. I want to feel every finger arrive."
+          },
+          {
+            "who": "player",
+            "text": "Every finger, Professor. And then I'm putting them somewhere warmer."
+          },
+          {
+            "who": "player",
+            "text": "*Her skin pebbles under my hands, inch by inch, all the way up her ribs. She's holding her breath so I won't hear it shake.*"
+          }
+        ]
+      },
+      "frost": {
+        "scene": "OARE_StandingNippleSucking",
+        "fallback": "OStim2PStandingKissMF",
+        "undress": {
+          "faralda": [
+            "top"
+          ]
+        },
+        "excitement": {
+          "faralda": 35
+        },
+        "next": "frost-tits",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You breathe frost across her nipple, then close your mouth on it. It goes white, then dark and swollen, hard as a pebble on your tongue. She grabs your hair."
+          },
+          {
+            "who": "faralda",
+            "text": "Frost on the skin isn't pain. It's attention. Now the other one, and bite it."
+          },
+          {
+            "who": "player",
+            "text": "You're shaking. Is that the frost, or are you this wet already?"
+          },
+          {
+            "who": "faralda",
+            "text": "Find out. After you've bitten it."
+          },
+          {
+            "who": "player",
+            "text": "*I bite. She hisses and shoves her tit harder into my mouth.*"
+          }
+        ]
+      },
+      "frost-tits": {
+        "scene": "OStim2PStandingKneelingTitfuckMF",
+        "fallback": "OStim2PStandingKneelingBoobjobMF",
+        "undress": {
+          "player": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "player": 40,
+          "faralda": 45
+        },
+        "prompt": "She looks up at you, tongue out, waiting.",
+        "say": [
+          {
+            "who": "player",
+            "text": "Knees, Professor. I want my cock between those cold tits."
+          },
+          {
+            "who": "narrator",
+            "text": "She kneels and squeezes her frosted breasts around your shaft. The chill bites, then melts slick as you fuck up between them, your cockhead nudging her chin on every stroke."
+          },
+          {
+            "who": "faralda",
+            "text": "Drooling on my collarbone already. And you call yourself a Destruction student."
+          },
+          {
+            "who": "player",
+            "text": "*She licks the tip every time it reaches her mouth. Quick, cruel, precise. She's testing how long I'll take it.*"
+          },
+          {
+            "who": "faralda",
+            "text": "Come on my chin before you've so much as touched my cunt and I'll fail you, then frame the stain."
+          },
+          {
+            "who": "player",
+            "text": "Then I'd better put it somewhere you can't hang on a wall."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Keep it yours",
+            "next": "ice-demand"
+          },
+          {
+            "text": "Give her the lead",
+            "next": "takeover"
+          }
+        ]
+      },
+      "ice-demand": {
+        "scene": "OStim2PStandingBehindFuckMF",
+        "speed": 2,
+        "undress": {
+          "faralda": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "player": 60,
+          "faralda": 65
+        },
+        "prompt": "She orders you faster.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You haul her up, bend her over the lectern and fuck her from behind, both frosted palms clamped on her hips. Every stroke leaves white handprints that melt and bloom red."
+          },
+          {
+            "who": "narrator",
+            "text": "Her cunt sucks at you on every outstroke, wet and loud in the empty hall, and the lectern scrapes an inch across the flagstones with each thrust."
+          },
+          {
+            "who": "faralda",
+            "text": "Harder. You're stirring soup. Put it in me like a spell you intend to finish."
+          },
+          {
+            "who": "player",
+            "text": "You clench every time the cold touches you. You love this."
+          },
+          {
+            "who": "player",
+            "text": "*She wants me to lose my rhythm. She's begging for it with her whole cunt.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Keep the pace",
+            "next": "hold-pace",
+            "sets": {
+              "osvg.col.grade.destruction": 1,
+              "osvg.me.lead": "+1",
+              "osvg.me.hold": "+1"
+            }
+          },
+          {
+            "text": "Push it",
+            "next": "rushed"
+          }
+        ]
+      },
+      "spark-touch": {
+        "scene": "OARE_GropingFromBehind",
+        "fallback": "OStim2PStandingKissFingeringMF",
+        "undress": {
+          "faralda": [
+            "top",
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "faralda": 40
+        },
+        "next": "lightning",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You step behind her, cup a bare breast and push your other hand between her legs. Each circle of her clit, a hair-thin crack of lightning jumps from your fingertip to the wet flesh."
+          },
+          {
+            "who": "faralda",
+            "text": "Fuck. Smaller. Make it smaller. Make me notice it."
+          },
+          {
+            "who": "player",
+            "text": "Look at you. Wet to my knuckles over a spell a first-year could cast."
+          },
+          {
+            "who": "player",
+            "text": "*Every spark, her knees buckle a little more. She's grinding back against my cock through my trousers.*"
+          }
+        ]
+      },
+      "lightning": {
+        "scene": "OStim2PDoggyStyleLowLookingBackMF",
+        "speed": 1,
+        "undress": {
+          "player": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "player": 45,
+          "faralda": 55
+        },
+        "prompt": "She looks back over her shoulder, panting.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You push her down on hands and knees beside the floor rune and drive your cock into her from behind. Static crawls over her bare ass like frost made of light."
+          },
+          {
+            "who": "faralda",
+            "text": "Look at me when it sparks. I want to see your face."
+          },
+          {
+            "who": "player",
+            "text": "I'm looking. You're soaked down to your knees, Professor, and the rune lights up every time you clench."
+          },
+          {
+            "who": "narrator",
+            "text": "She drops onto her forearms and pushes her ass up higher, and the wet slap of your hips on her fills the empty hall."
+          },
+          {
+            "who": "player",
+            "text": "*Each thrust a spark jumps from my hips to her skin. She jerks forward and slams back, and her cunt grips me like a fist.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Keep it yours",
+            "next": "spark-demand"
+          },
+          {
+            "text": "Give her the lead",
+            "next": "takeover"
+          }
+        ]
+      },
+      "spark-demand": {
+        "scene": "OStim2PDoggyStylePullingHairMF",
+        "speed": 3,
+        "excitement": {
+          "player": 65,
+          "faralda": 70
+        },
+        "prompt": "Faster. That's an order, not a request.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You twist her braid around your fist and pull her head back. The charge runs down her hair into your hand, and her whole spine arches."
+          },
+          {
+            "who": "faralda",
+            "text": "Faster. ...No. Don't you dare listen to me. Faster."
+          },
+          {
+            "who": "narrator",
+            "text": "Her cunt clamps and lets go, clamps and lets go, milking you in time with the sparks."
+          },
+          {
+            "who": "player",
+            "text": "Listen to that. The great Faralda, out of corrections."
+          },
+          {
+            "who": "player",
+            "text": "*Steam's coming off the rune by her hand. Her voice is in pieces. So is my control.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Keep the pace",
+            "next": "hold-pace",
+            "sets": {
+              "osvg.col.grade.destruction": 2,
+              "osvg.me.lead": "+1",
+              "osvg.me.hold": "+1"
+            }
+          },
+          {
+            "text": "Push it",
+            "next": "rushed"
+          }
+        ]
+      },
+      "hold-pace": {
+        "scene": "AnubsChoke-5",
+        "fallback": "OStim2PStandingBehindFuckHoldingArmsMF",
+        "next": "hold-finish",
+        "say": [
+          {
+            "who": "player",
+            "text": "No. You wanted force. You get patience."
+          },
+          {
+            "who": "narrator",
+            "text": "You haul her up off the rug by the braid and bend her over the lectern.",
+            "requires": {
+              "flags": {
+                "osvg.col.grade.destruction": 2
+              }
+            }
+          },
+          {
+            "who": "narrator",
+            "text": "You pull out of her cunt, spit in your palm and press your cockhead to her ass. She goes still. Then she pushes back, slow, and opens around you an inch at a time."
+          },
+          {
+            "who": "faralda",
+            "text": "That's not on the ticket. ...Keep going. Exactly that slow. Hurry and I freeze it off.",
+            "emotion": "surprised"
+          },
+          {
+            "who": "player",
+            "text": "I wasn't going to hurry. I'm going to watch your ass stretch round me until you take all of me."
+          },
+          {
+            "who": "narrator",
+            "text": "She grips the head of your cock, lets go, grips again, and a low sound comes out of her that she clearly didn't authorise."
+          },
+          {
+            "who": "player",
+            "text": "*So tight I can feel her pulse around my cock. My handprints are still white on her hips.*",
+            "requires": {
+              "flags": {
+                "osvg.col.grade.destruction": 1
+              }
+            }
+          },
+          {
+            "who": "player",
+            "text": "*So tight I can feel her pulse around my cock. Static is still crawling over her ass where my hips hit it.*",
+            "requires": {
+              "flags": {
+                "osvg.col.grade.destruction": 2
+              }
+            }
+          }
+        ]
+      },
+      "hold-finish": {
+        "scene": "BillyyLegupa-3",
+        "fallback": "OStim2PStandingBehindFuckMF",
+        "climax": {
+          "player": "hold",
+          "faralda": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You hike her knee high, twist her face back to yours and fuck her ass in long, even strokes, frost and spark over her clit by turns."
+          },
+          {
+            "who": "player",
+            "text": "Come on my cock, Professor. In your ass, at my pace. Let the whole hall hear it."
+          },
+          {
+            "who": "faralda",
+            "text": "You patient, insufferable bastard. I'm going to...",
+            "emotion": "aroused"
+          }
+        ],
+        "next": "hold-finish-c"
+      },
+      "hold-finish-c": {
+        "climax": {
+          "faralda": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She comes in waves. Her ass clamps down on your cock hard enough to hurt and she bites your lip to keep the sound in."
+          },
+          {
+            "who": "narrator",
+            "text": "It doesn't work. The hall rings with it, ragged and loud, and the rune on the floor flares and goes out."
+          },
+          {
+            "who": "player",
+            "text": "*I'm still buried in her and I didn't come. My balls ache. I've never been so pleased with myself.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Leave her like this",
+            "next": "ink"
+          },
+          {
+            "text": "Make her finish you",
+            "next": "coda-mouth"
+          }
+        ],
+        "prompt": "She hangs off you, twitching."
+      },
+      "coda-mouth": {
+        "scene": "OStim2PSquattingBlowjobHoldingHeadMF",
+        "fallback": "OStim2PKneelingBlowjobMF",
+        "noBack": true,
+        "next": "coda-face",
+        "say": [
+          {
+            "who": "player",
+            "text": "Down. You've been smirking at me all night. Put that mouth to work."
+          },
+          {
+            "who": "narrator",
+            "text": "She drops into a crouch and takes your cock straight from her ass into her mouth without blinking. You hold her head and fuck her lips while she glares up at you."
+          },
+          {
+            "who": "faralda",
+            "text": "Mmh. Cheek earns a punishment, does it? Then punish me properly."
+          },
+          {
+            "who": "player",
+            "text": "*Her tongue is cold from the frost on my skin. She swallows me to the root and holds there just to prove she can.*"
+          }
+        ]
+      },
+      "coda-face": {
+        "scene": "OStim2PKneelingHandjobMF",
+        "fallback": "OStim2PSquattingHandjobMF",
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She pulls off with a wet pop and strokes you fast with a frozen hand, face tipped up, mouth open."
+          },
+          {
+            "who": "faralda",
+            "text": "On my face. Go on. I want to grade the result."
+          }
+        ],
+        "next": "coda-face-c"
+      },
+      "coda-face-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The first rope hits her cheek and her lips. The next lands across her nose and in her hair, and she keeps stroking, milking you onto her tongue until you're shaking."
+          },
+          {
+            "who": "narrator",
+            "text": "She licks her lips, considering, like a reagent."
+          },
+          {
+            "who": "faralda",
+            "text": "Warm. Salty. Excessive. ...Acceptable."
+          }
+        ],
+        "next": "ink-coda"
+      },
+      "ink": {
+        "scene": "OARE_StandingTwoHandsHolding",
+        "fallback": "OStim2PStandingApartMF",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You do up your trousers as she lowers her leg and folds forward over the lectern, robe around her waist, thighs wet and shaking. You don't help her down."
+          },
+          {
+            "who": "player",
+            "text": "Write whatever you want. I know what I did."
+          },
+          {
+            "who": "player",
+            "text": "*I leave her like that, ass in the air, catching her breath in an empty hall. At the door I hear her laugh, low and ugly and delighted.*"
+          },
+          {
+            "who": "faralda",
+            "text": "Next ticket is fire. Bring something you don't mind burning."
+          }
+        ]
+      },
+      "ink-coda": {
+        "scene": "OARE_Standing",
+        "fallback": "OStim2PStandingApartMF",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She gets up off her knees, wiping your come off her cheek with two fingers and then, thoughtfully, licking them. You do up your trousers and don't offer her a hand."
+          },
+          {
+            "who": "player",
+            "text": "Write whatever you want. I know what I did."
+          },
+          {
+            "who": "player",
+            "text": "*I leave her standing in an empty hall with my come drying in her hair. At the door I hear her laugh, low and ugly and delighted.*"
+          },
+          {
+            "who": "faralda",
+            "text": "Next ticket is fire. Bring something you don't mind burning."
+          }
+        ]
+      },
+      "rushed": {
+        "scene": "OStim2PProneMaleMountedMF",
+        "speed": 3,
+        "climax": {
+          "faralda": "hold",
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "player",
+            "text": "Take it. Fuck, take all of it—"
+          },
+          {
+            "who": "narrator",
+            "text": "You shove her flat on the rug and pound into her, all force and no rhythm, the spell spitting out of your hands in wild bursts that scorch the wool."
+          },
+          {
+            "who": "faralda",
+            "text": "That's not power, that's noise. You're humping a lesson plan."
+          },
+          {
+            "who": "narrator",
+            "text": "Her body takes it. Her voice doesn't. She watches the rune by her hand go dim while you slam into her."
+          },
+          {
+            "who": "player",
+            "text": "*It's going and I can't stop it, and she isn't even breathing hard.*"
+          }
+        ],
+        "next": "rushed-c"
+      },
+      "rushed-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come before she's anywhere close. Three hard jerks, deep and hot inside her, and she lies under you perfectly still, waiting for you to finish."
+          },
+          {
+            "who": "faralda",
+            "text": "Finished? I was still waiting for the spell."
+          },
+          {
+            "who": "narrator",
+            "text": "You're still twitching inside her. She waits it out with her cheek on her folded hands, like someone sitting through a dull sermon."
+          }
+        ],
+        "next": "rushed-after"
+      },
+      "rushed-after": {
+        "scene": "OARE_Sitting",
+        "fallback": "OStim2PStandingApartMF",
+        "next": "early",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She sits up, pulls her robe over her wet thighs and pats out a smouldering patch of rug."
+          },
+          {
+            "who": "faralda",
+            "text": "In the middle of a sentence. I asked for a decision and got a novice with a staff and a very bad afternoon."
+          },
+          {
+            "who": "faralda",
+            "text": "You had a professor on her belly on a rug with the door locked, and you spent it in three strokes."
+          },
+          {
+            "who": "player",
+            "text": "*I can still feel her cunt on my cock, and she's looking at me like a stain.*"
+          }
+        ]
+      },
+      "early": {
+        "scene": "OARE_StandingHolding",
+        "fallback": "OStim2PStandingApartMF",
+        "noBack": true,
+        "sets": {
+          "osvg.col.grade.destruction": 0,
+          "osvg.me.lead": "-1",
+          "osvg.me.hold": "-1",
+          "osvg.col.retake.pending": 1,
+          "osvg.col.retake.dawns": 0
+        },
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "faralda",
+            "text": "You broke because I raised my voice. Retake in four days. My room. Bring a strong stomach."
+          },
+          {
+            "who": "player",
+            "text": "*She runs a finger through the mess I left on her thigh and wipes it on my collar.*"
+          },
+          {
+            "who": "faralda",
+            "text": "Now get off my rug."
+          }
+        ]
+      },
+      "takeover": {
+        "scene": "OStim2PReverseCowgirlArchBackMF",
+        "fallback": "OStim2PReverseCowgirlMF",
+        "climax": {
+          "player": "hold",
+          "faralda": "allow"
+        },
+        "next": "takeover-finish",
+        "say": [
+          {
+            "who": "player",
+            "text": "You want it so badly. Go on, Professor. Show me how it's done."
+          },
+          {
+            "who": "faralda",
+            "text": "Oh, I will. On your back."
+          },
+          {
+            "who": "narrator",
+            "text": "She straddles you facing your feet, reaches back for your cock and sinks onto it with a slow, satisfied groan. Then she lays a frosted palm on your balls and leaves it there."
+          },
+          {
+            "who": "faralda",
+            "text": "That's how cold it gets if you come before I've finished with you. Don't."
+          },
+          {
+            "who": "player",
+            "text": "Then ride it properly. You've been wet since you dropped that key."
+          },
+          {
+            "who": "faralda",
+            "text": "Mind your tone, or the palm stays."
+          },
+          {
+            "who": "narrator",
+            "text": "She rides you harder for that, slamming down until your balls ache under the frost, and every time you twitch she presses the cold palm tighter."
+          },
+          {
+            "who": "player",
+            "text": "Fuck— your hand. Your hand, Faralda."
+          },
+          {
+            "who": "faralda",
+            "text": "Is that a complaint or a request? Specify."
+          },
+          {
+            "who": "player",
+            "text": "*It burns. My cock's buried in her and all I can do is watch her ass slap down on it and try not to.*"
+          }
+        ]
+      },
+      "takeover-finish": {
+        "scene": "OStim2PLyingCunnilingusHoldingHeadMF",
+        "climax": {
+          "player": "hold",
+          "faralda": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "When you're close, she knows before you do. She lifts off, lies back on the rug, spreads her legs and drags your face down by the hair."
+          },
+          {
+            "who": "faralda",
+            "text": "Tongue. You can come on your own time. This is mine."
+          },
+          {
+            "who": "narrator",
+            "text": "You eat her while she holds your head by the hair and narrates, cold and precise."
+          },
+          {
+            "who": "faralda",
+            "text": "Slower. Flatter. You lick like you're sealing a letter."
+          },
+          {
+            "who": "faralda",
+            "text": "...Better. There. Exactly there. Don't you dare find another—"
+          }
+        ],
+        "next": "takeover-finish-c"
+      },
+      "takeover-finish-c": {
+        "climax": {
+          "faralda": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She hooks one knee over your shoulder, pins your face to her with it and comes in long, shuddering pulses, soaking your chin."
+          },
+          {
+            "who": "player",
+            "text": "*She's grinding her cunt on my face and my cock is trapped against the rug, so hard it hurts.*"
+          }
+        ],
+        "next": "denied"
+      },
+      "denied": {
+        "scene": "OARE_HoldingChin",
+        "fallback": "OStim2PStandingApartMF",
+        "next": "late",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She stands and tips your chin up with one finger. You're rock hard, aching, wet with her to the nose."
+          },
+          {
+            "who": "player",
+            "text": "Four days, then. Next time you'll be the one asking."
+          },
+          {
+            "who": "player",
+            "text": "*My cock is standing up wet and purple, and she hasn't so much as looked at it.*"
+          },
+          {
+            "who": "faralda",
+            "text": "Brave words from a man dripping on my rug. That's what handing me the lesson feels like. Retake in four days."
+          }
+        ]
+      },
+      "late": {
+        "scene": "OARE_StandingHoldingFromBehind",
+        "fallback": "OStim2PStandingApartMF",
+        "noBack": true,
+        "sets": {
+          "osvg.col.grade.destruction": 0,
+          "osvg.me.lead": "-1",
+          "osvg.me.hold": "-1",
+          "osvg.col.retake.pending": 1,
+          "osvg.col.retake.dawns": 0
+        },
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She comes up behind you while you fumble with your trousers. Her hand slides over the front of them and squeezes, once, hard."
+          },
+          {
+            "who": "faralda",
+            "text": "Walk past the dormitory doors like that. Let them wonder."
+          },
+          {
+            "who": "player",
+            "text": "*She's gone before I can turn around. I'm so hard it hurts to walk.*"
+          }
+        ]
+      },
+      "spark-kiss": {
+        "scene": "OARE_StandingEmbraceKiss",
+        "fallback": "OStim2PStandingKissMF",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The charge makes the quill on her desk twitch. When you kiss her, a spark snaps between your tongues and she bites your lip in surprise."
+          },
+          {
+            "who": "faralda",
+            "text": "Ow. Again. ...No, again, I said. Harder."
+          },
+          {
+            "who": "player",
+            "text": "*She's smiling against my mouth and grinding her hips into mine. I didn't know Faralda could smile like that.*"
+          },
+          {
+            "who": "player",
+            "text": "Hold still. I want to see how small I can make it."
+          },
+          {
+            "who": "narrator",
+            "text": "You put a spark the size of a grain of salt on the side of her neck. She jerks against you, then tilts her head to give you more throat."
+          }
+        ],
+        "next": "spark-touch"
+      }
+    }
+  },
+  "osvg-col-destruction-ff": {
+    "versionOf": "osvg-col-destruction",
+    "pairing": "FF",
+    "setup": {
+      "furniture": false,
+      "auto": false,
+      "positions": [
+        "faralda",
+        "player"
+      ]
+    },
+    "start": "elements",
+    "beats": {
+      "elements": {
+        "scene": "MNBVStandingSideways",
+        "fallback": "OStim2PStandingCloseFF",
+        "excitement": {
+          "player": 15,
+          "faralda": 15
+        },
+        "climax": {
+          "player": "hold",
+          "faralda": "hold"
+        },
+        "prompt": "Which element do you put on her?",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Faralda turns the key and drops it down the front of her robe. The floor runes hum blue in the empty hall."
+          },
+          {
+            "who": "faralda",
+            "text": "You weren't on the bridge. Pity. Things carry better out there. In here only I get to hear you.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 0
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "On the bridge you took me by the robe. Tonight we find out whether that was nerve or weather.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 1,
+                "osvg.me.lead": ">=1",
+                "osvg.col.gate.broke": 0
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "On the bridge you stood still and let me. Tonight the spell is in your hands. Don't stand still.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 1,
+                "osvg.me.lead": "<=0",
+                "osvg.col.gate.broke": 0
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "You tore my binding on the bridge. Thirty years that spell held. Show me you can use just enough force to leave one whole.",
+            "requires": {
+              "flags": {
+                "osvg.col.gate": 1,
+                "osvg.col.gate.broke": 1
+              }
+            }
+          },
+          {
+            "who": "faralda",
+            "text": "Exactly enough force. On me. Frost or lightning. Pick, and put it on my skin."
+          },
+          {
+            "who": "player",
+            "text": "*She's already unbuckled her belt, and her nipples are hard through the silk. The only way out of here is between her tits. Both my palms are prickling, and both spells want her.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Frost",
+            "next": "frost-prep"
+          },
+          {
+            "text": "Lightning",
+            "next": "spark-kiss"
+          }
+        ]
+      },
+      "frost-prep": {
+        "scene": "OARE_HoldingWaistKiss",
+        "fallback": "OStim2PStandingCloseFF",
+        "next": "frost",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You let the frost gather until your fingers ache white, then slide both hands under her robe and lay them on her bare waist. She gasps into your mouth."
+          },
+          {
+            "who": "faralda",
+            "text": "Slower. I want to feel every finger arrive."
+          },
+          {
+            "who": "player",
+            "text": "Every finger, Professor. And then I'm putting them somewhere warmer."
+          },
+          {
+            "who": "player",
+            "text": "*Her skin pebbles under my hands, inch by inch, all the way up her ribs. She's holding her breath so I won't hear it shake.*"
+          }
+        ]
+      },
+      "frost": {
+        "scene": "BillyyLafingstand-1",
+        "fallback": "OStim2PStandingCloseFF",
+        "undress": {
+          "faralda": [
+            "top",
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "faralda": 40
+        },
+        "next": "frost-tits",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You pull her against you and slide frosted fingers down onto her clit. It jumps under the cold, then swells, slick and hot, and she clutches your shoulders."
+          },
+          {
+            "who": "player",
+            "text": "You're shaking. Is that the frost, or are you this wet already?"
+          },
+          {
+            "who": "faralda",
+            "text": "Frost on the skin isn't pain. It's attention. Find out for yourself. Inside. Two."
+          },
+          {
+            "who": "player",
+            "text": "*Two fingers, ice-cold, into her. She hisses and grinds down on them like she's starving.*"
+          },
+          {
+            "who": "narrator",
+            "text": "The cold makes her clench. Every time she clenches, you feel her melt a little more of it off your fingers."
+          }
+        ]
+      },
+      "frost-tits": {
+        "scene": "BillyyLcunn3-3",
+        "fallback": "OStim2PStandingCloseFF",
+        "undress": {
+          "player": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "player": 35,
+          "faralda": 55
+        },
+        "prompt": "She looks back at you, flushed to the ears.",
+        "say": [
+          {
+            "who": "player",
+            "text": "Down. Hands and knees. I want to see what the cold did to you."
+          },
+          {
+            "who": "narrator",
+            "text": "She goes down on the rug. You kneel behind her, spread her with cold thumbs and lick her from clit to ass in one slow stroke."
+          },
+          {
+            "who": "faralda",
+            "text": "Your tongue's warm and your hands aren't. That's cheating."
+          },
+          {
+            "who": "player",
+            "text": "*She tastes of salt and snowmelt. Every time my thumb grazes her hole she pushes back against my face.*"
+          },
+          {
+            "who": "faralda",
+            "text": "Make me come before you've put a single spell in me and I'll fail you on principle."
+          },
+          {
+            "who": "player",
+            "text": "Then hold still. I want you frozen before you're finished."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Keep it yours",
+            "next": "ice-demand"
+          },
+          {
+            "text": "Give her the lead",
+            "next": "takeover"
+          }
+        ]
+      },
+      "ice-demand": {
+        "scene": "BillyyLfing5-3",
+        "fallback": "OStim2PStandingCloseFF",
+        "excitement": {
+          "player": 55,
+          "faralda": 70
+        },
+        "prompt": "She orders you faster.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "Two fingers, then three, then four. The frost melts off them inside her and runs down your wrist."
+          },
+          {
+            "who": "faralda",
+            "text": "Four. Is that all the nerve you brought?"
+          },
+          {
+            "who": "narrator",
+            "text": "You fold your thumb in and push. She opens around your whole hand with a long, broken groan, and her heel kicks the leg of the lectern."
+          },
+          {
+            "who": "faralda",
+            "text": "Oh— gods. Don't move. ...Now move."
+          },
+          {
+            "who": "faralda",
+            "text": "Harder. You're stirring soup. Fuck me like a spell you intend to finish."
+          },
+          {
+            "who": "player",
+            "text": "My whole fist, Professor. You're clenching on my wrist every time the cold touches you."
+          },
+          {
+            "who": "player",
+            "text": "*She's begging me to lose my rhythm with every muscle in her cunt.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Keep the pace",
+            "next": "hold-pace",
+            "sets": {
+              "osvg.col.grade.destruction": 1,
+              "osvg.me.lead": "+1",
+              "osvg.me.hold": "+1"
+            }
+          },
+          {
+            "text": "Push it",
+            "next": "rushed"
+          }
+        ]
+      },
+      "spark-touch": {
+        "scene": "BillyyLafingstand-2",
+        "fallback": "OStim2PStandingCloseFF",
+        "undress": {
+          "faralda": [
+            "top",
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "faralda": 40
+        },
+        "next": "lightning",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You step behind her, push two fingers into her mouth and your other hand between her legs. Each circle of her clit, a hair-thin crack of lightning jumps from your fingertip to the wet flesh."
+          },
+          {
+            "who": "faralda",
+            "text": "Fuck. Smaller. Make it smaller. Make me notice it."
+          },
+          {
+            "who": "player",
+            "text": "Look at you. Wet to my knuckles over a spell a first-year could cast."
+          },
+          {
+            "who": "player",
+            "text": "*She's sucking my fingers in time with the sparks. Her knees buckle a little more each time.*"
+          }
+        ]
+      },
+      "lightning": {
+        "scene": "LeitoLesbian1-2",
+        "fallback": "OStim2PStandingCloseFF",
+        "undress": {
+          "player": [
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "player": 40,
+          "faralda": 55
+        },
+        "prompt": "She pants down at you, legs shaking.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You lay her on her back beside the floor rune and spread her thighs. You lick her while two sparking fingers fuck her, and the rune flares blue every time she jerks."
+          },
+          {
+            "who": "faralda",
+            "text": "Look up at me when it sparks. I want to see your face."
+          },
+          {
+            "who": "player",
+            "text": "I'm looking. You're soaked to the rug, Professor, and the rune lights up every time you clench on my fingers."
+          },
+          {
+            "who": "narrator",
+            "text": "She spreads her knees wider and pushes her cunt up into your mouth, and the wet sounds fill the empty hall."
+          },
+          {
+            "who": "player",
+            "text": "*Static crawls over her belly like frost made of light. Every crack, her cunt grips my fingers and her heels drum the rug.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Keep it yours",
+            "next": "spark-demand"
+          },
+          {
+            "text": "Give her the lead",
+            "next": "takeover"
+          }
+        ]
+      },
+      "spark-demand": {
+        "scene": "BillyyLtrib1-2",
+        "fallback": "OStim2PStandingCloseFF",
+        "excitement": {
+          "player": 65,
+          "faralda": 70
+        },
+        "prompt": "Faster. That's an order, not a request.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You climb over her, hook her leg over your shoulder and grind your cunt down onto hers. The charge runs between your clits like a struck wire and both of you cry out."
+          },
+          {
+            "who": "faralda",
+            "text": "Faster. ...No. Don't you dare listen to me. Faster."
+          },
+          {
+            "who": "narrator",
+            "text": "Her clit grinds against yours in tight little jerks, slick and swollen, in time with the sparks."
+          },
+          {
+            "who": "player",
+            "text": "Listen to that. The great Faralda, out of corrections."
+          },
+          {
+            "who": "player",
+            "text": "*Steam's coming off the rune by her hand. Her voice is in pieces. So is my control.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Keep the pace",
+            "next": "hold-pace",
+            "sets": {
+              "osvg.col.grade.destruction": 2,
+              "osvg.me.lead": "+1",
+              "osvg.me.hold": "+1"
+            }
+          },
+          {
+            "text": "Push it",
+            "next": "rushed"
+          }
+        ]
+      },
+      "hold-pace": {
+        "scene": "LeitoLesbianDildo2-1",
+        "fallback": "OStim2PStandingCloseFF",
+        "next": "hold-finish",
+        "say": [
+          {
+            "who": "player",
+            "text": "No. You wanted force. You get patience. Turn over."
+          },
+          {
+            "who": "narrator",
+            "text": "She goes onto hands and knees. You bury your face in her from behind and lick her slow and deep, holding the cold tip of the practice wand against her clit."
+          },
+          {
+            "who": "faralda",
+            "text": "That's not on the ticket. ...Keep going. Exactly that slow.",
+            "emotion": "surprised"
+          },
+          {
+            "who": "player",
+            "text": "Slow. You'll come when I've had my fill of your taste, not before."
+          },
+          {
+            "who": "narrator",
+            "text": "She pushes back onto your tongue, lets go, pushes back again, and a low sound comes out of her that she clearly didn't authorise."
+          },
+          {
+            "who": "player",
+            "text": "*She's so wet it runs down my chin. She's gripping the rug to hide the shaking.*"
+          }
+        ]
+      },
+      "hold-finish": {
+        "scene": "LeitoLesbianDildo2-2",
+        "fallback": "OStim2PStandingCloseFF",
+        "climax": {
+          "player": "hold",
+          "faralda": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You slide the wand lower and work it into her cunt in long, even strokes, laying frost and spark over her clit by turns."
+          },
+          {
+            "who": "player",
+            "text": "Come on it, Professor. Let the whole hall hear what a practice wand does to you."
+          },
+          {
+            "who": "faralda",
+            "text": "You patient, insufferable bitch. I'm going to...",
+            "emotion": "aroused"
+          }
+        ],
+        "next": "hold-finish-c"
+      },
+      "hold-finish-c": {
+        "climax": {
+          "faralda": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She comes in waves, clenching on the wand hard enough to push it back out, her face crushed into the rug to keep the sound in."
+          },
+          {
+            "who": "narrator",
+            "text": "It doesn't work. The hall rings with it, ragged and loud, and the rune on the floor flares and goes out."
+          },
+          {
+            "who": "player",
+            "text": "*I didn't come. My clit is throbbing. I've never been so pleased with myself.*"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Leave her like this",
+            "next": "ink"
+          },
+          {
+            "text": "Make her finish you",
+            "next": "coda-mouth"
+          }
+        ],
+        "prompt": "She sprawls on the rug, twitching."
+      },
+      "coda-mouth": {
+        "scene": "BillyyLacunnknl-2",
+        "fallback": "OStim2PStandingCloseFF",
+        "noBack": true,
+        "next": "coda-face",
+        "say": [
+          {
+            "who": "player",
+            "text": "Up on your knees. You've been smirking at me all night. Put that mouth to work."
+          },
+          {
+            "who": "narrator",
+            "text": "She kneels in front of you and buries her face between your legs, tongue flat, eyes up, glaring while she licks."
+          },
+          {
+            "who": "faralda",
+            "text": "Cheek earns a punishment, does it? Then punish me properly."
+          },
+          {
+            "who": "player",
+            "text": "*Her tongue is cold from the frost on my thighs. She sucks my clit like she's proving a point.*"
+          }
+        ]
+      },
+      "coda-face": {
+        "scene": "AnubsLesbianFf-3",
+        "fallback": "OStim2PStandingCloseFF",
+        "climax": {
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She pushes you onto your back, spreads your knees wide and goes back in on all fours, fucking you with her tongue."
+          },
+          {
+            "who": "faralda",
+            "text": "Come on my tongue. Go on. I want to grade the result.",
+            "expression": "kiss"
+          }
+        ],
+        "next": "coda-face-c"
+      },
+      "coda-face-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come grinding on her mouth, thighs shaking around her head. She keeps licking you through it, slow and merciless, until you're twitching and soaking her chin."
+          },
+          {
+            "who": "narrator",
+            "text": "She sits up and licks her lips, considering, like a reagent."
+          },
+          {
+            "who": "faralda",
+            "text": "Sweet. Salty. Excessive. ...Acceptable."
+          }
+        ],
+        "next": "ink-coda"
+      },
+      "ink": {
+        "scene": "OARE_StandingTwoHandsHolding",
+        "fallback": "OStim2PStandingCloseFF",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You lace your robe while she's still sprawled on the rug, thighs wet and shaking. You don't help her up."
+          },
+          {
+            "who": "player",
+            "text": "Write whatever you want. I know what I did."
+          },
+          {
+            "who": "player",
+            "text": "*I leave her like that, catching her breath in an empty hall. At the door I hear her laugh, low and ugly and delighted.*"
+          },
+          {
+            "who": "faralda",
+            "text": "Next ticket is fire. Bring something you don't mind burning."
+          }
+        ]
+      },
+      "ink-coda": {
+        "scene": "OARE_Standing",
+        "fallback": "OStim2PStandingCloseFF",
+        "noBack": true,
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She gets up off her knees, licking you off her lips and then, thoughtfully, off two fingers. You lace your robe and don't offer her a hand."
+          },
+          {
+            "who": "player",
+            "text": "Write whatever you want. I know what I did."
+          },
+          {
+            "who": "player",
+            "text": "*I leave her standing in an empty hall with my taste on her chin. At the door I hear her laugh, low and ugly and delighted.*"
+          },
+          {
+            "who": "faralda",
+            "text": "Next ticket is fire. Bring something you don't mind burning."
+          }
+        ]
+      },
+      "rushed": {
+        "scene": "BillyyLtrib1-3",
+        "fallback": "OStim2PStandingCloseFF",
+        "climax": {
+          "faralda": "hold",
+          "player": "hold"
+        },
+        "say": [
+          {
+            "who": "player",
+            "text": "Take it. Fuck, take all of it—"
+          },
+          {
+            "who": "narrator",
+            "text": "You throw her onto her side, shove her leg up and grind on her as hard as you can, the spell spitting out of your hands in wild bursts that scorch the wool."
+          },
+          {
+            "who": "faralda",
+            "text": "That's not power, that's noise. You're humping a lesson plan."
+          },
+          {
+            "who": "narrator",
+            "text": "Her body takes it. Her voice doesn't. She watches the rune by her hand go dim while you rut against her thigh."
+          },
+          {
+            "who": "player",
+            "text": "*It's going and I can't stop it, and she isn't even breathing hard.*"
+          }
+        ],
+        "next": "rushed-c"
+      },
+      "rushed-c": {
+        "climax": {
+          "player": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come before she's anywhere close. Your hips stutter against her, wet and helpless, and she lies there perfectly still, waiting for you to finish."
+          },
+          {
+            "who": "faralda",
+            "text": "Finished? I was still waiting for the spell."
+          },
+          {
+            "who": "narrator",
+            "text": "You're still twitching against her thigh. She waits it out with her cheek on her folded hands, like someone sitting through a dull sermon."
+          }
+        ],
+        "next": "rushed-after"
+      },
+      "rushed-after": {
+        "scene": "OARE_Sitting",
+        "fallback": "OStim2PStandingCloseFF",
+        "next": "early",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She sits up, pulls her robe over her wet thighs and pats out a smouldering patch of rug."
+          },
+          {
+            "who": "faralda",
+            "text": "In the middle of a sentence. I asked for a decision and got a novice with a staff and a very bad afternoon."
+          },
+          {
+            "who": "faralda",
+            "text": "You had a professor on her side on a rug with the door locked, and you spent it in a dozen frantic grinds."
+          },
+          {
+            "who": "player",
+            "text": "*I'm still slick on her thigh, and she's looking at me like a stain.*"
+          }
+        ]
+      },
+      "early": {
+        "scene": "OARE_StandingHolding",
+        "fallback": "OStim2PStandingCloseFF",
+        "noBack": true,
+        "sets": {
+          "osvg.col.grade.destruction": 0,
+          "osvg.me.lead": "-1",
+          "osvg.me.hold": "-1",
+          "osvg.col.retake.pending": 1,
+          "osvg.col.retake.dawns": 0
+        },
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "faralda",
+            "text": "You broke because I raised my voice. Retake in four days. My room. Bring a strong stomach."
+          },
+          {
+            "who": "player",
+            "text": "*She runs a finger through the wet I left on her thigh and wipes it on my collar.*"
+          },
+          {
+            "who": "faralda",
+            "text": "Now get off my rug."
+          }
+        ]
+      },
+      "takeover": {
+        "scene": "AnubsLesbianFf-4",
+        "fallback": "OStim2PStandingCloseFF",
+        "climax": {
+          "player": "hold",
+          "faralda": "allow"
+        },
+        "next": "takeover-finish",
+        "say": [
+          {
+            "who": "player",
+            "text": "You want it so badly. Go on, Professor. Show me how it's done."
+          },
+          {
+            "who": "faralda",
+            "text": "Oh, I will. Hands and knees."
+          },
+          {
+            "who": "narrator",
+            "text": "She kneels behind you, frosts a fingertip and pushes it into your ass, slow, while she kisses the soles of your feet like an insult."
+          },
+          {
+            "who": "faralda",
+            "text": "That's how cold it gets if you come before I've finished with you. Don't."
+          },
+          {
+            "who": "player",
+            "text": "Then do it properly. You've been wet since you dropped that key."
+          },
+          {
+            "who": "faralda",
+            "text": "Mind your tone, or I add a second."
+          },
+          {
+            "who": "narrator",
+            "text": "She works the finger deeper for that, slow and curling, and lays her warm thumb on your clit against the cold inside you."
+          },
+          {
+            "who": "player",
+            "text": "Fuck— the cold. Faralda, the cold."
+          },
+          {
+            "who": "faralda",
+            "text": "Is that a complaint or a request? Specify."
+          },
+          {
+            "who": "player",
+            "text": "*It burns with cold, deep inside me. I'm on my knees with Faralda's finger in my ass and I'm dripping on the rug.*"
+          }
+        ]
+      },
+      "takeover-finish": {
+        "scene": "AnubsLesbiandomination-2",
+        "fallback": "OStim2PStandingCloseFF",
+        "climax": {
+          "player": "hold",
+          "faralda": "hold"
+        },
+        "say": [
+          {
+            "who": "narrator",
+            "text": "When you're close, she knows before you do. She stands, pulls you up onto your knees by the hair and presses your mouth into her cunt."
+          },
+          {
+            "who": "faralda",
+            "text": "Tongue. You can come on your own time. This is mine."
+          },
+          {
+            "who": "narrator",
+            "text": "You eat her while she holds your head by the hair and narrates, cold and precise."
+          },
+          {
+            "who": "faralda",
+            "text": "Slower. Flatter. You lick like you're sealing a letter."
+          },
+          {
+            "who": "faralda",
+            "text": "...Better. There. Exactly there. Don't you dare find another—"
+          }
+        ],
+        "next": "takeover-finish-c"
+      },
+      "takeover-finish-c": {
+        "climax": {
+          "faralda": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She grinds on your face, both fists in your hair, and comes in long, shuddering pulses, soaking your chin."
+          },
+          {
+            "who": "player",
+            "text": "*She's grinding her cunt on my face and I'm clenching on nothing, so wet it hurts.*"
+          }
+        ],
+        "next": "denied"
+      },
+      "denied": {
+        "scene": "OARE_HoldingChin",
+        "fallback": "OStim2PStandingCloseFF",
+        "next": "late",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She tips your chin up with one finger. You're swollen, aching, wet with her to the nose."
+          },
+          {
+            "who": "player",
+            "text": "Four days, then. Next time you'll be the one asking."
+          },
+          {
+            "who": "player",
+            "text": "*My cunt is throbbing so hard I can feel my pulse in it, and she hasn't so much as looked.*"
+          },
+          {
+            "who": "faralda",
+            "text": "Brave words from a girl dripping on my rug. That's what handing me the lesson feels like. Retake in four days."
+          }
+        ]
+      },
+      "late": {
+        "scene": "OARE_StandingHoldingFromBehind",
+        "fallback": "OStim2PStandingCloseFF",
+        "noBack": true,
+        "sets": {
+          "osvg.col.grade.destruction": 0,
+          "osvg.me.lead": "-1",
+          "osvg.me.hold": "-1",
+          "osvg.col.retake.pending": 1,
+          "osvg.col.retake.dawns": 0
+        },
+        "dress": "all",
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "She comes up behind you while you fumble with your robe. Her hand slides between your legs and squeezes, once, hard, through the cloth."
+          },
+          {
+            "who": "faralda",
+            "text": "Walk past the dormitory doors like that. Let them wonder."
+          },
+          {
+            "who": "player",
+            "text": "*She's gone before I can turn around. I'm so wet it's hard to walk.*"
+          }
+        ]
+      },
+      "spark-kiss": {
+        "scene": "OARE_StandingEmbraceKiss",
+        "fallback": "OStim2PStandingCloseFF",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "The charge makes the quill on her desk twitch. When you kiss her, a spark snaps between your tongues and she bites your lip in surprise."
+          },
+          {
+            "who": "faralda",
+            "text": "Ow. Again. ...No, again, I said. Harder."
+          },
+          {
+            "who": "player",
+            "text": "*She's smiling against my mouth and grinding her hips into mine. I didn't know Faralda could smile like that.*"
+          },
+          {
+            "who": "player",
+            "text": "Hold still. I want to see how small I can make it."
+          },
+          {
+            "who": "narrator",
+            "text": "You put a spark the size of a grain of salt on the side of her neck. She jerks against you, then tilts her head to give you more throat."
+          }
+        ],
+        "next": "spark-touch"
+      }
+    }
+  }
+}

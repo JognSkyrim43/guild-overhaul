@@ -1,0 +1,910 @@
+{
+  "osvg-col-f-jzargo": {
+    "title": "The Midden Game",
+    "pairing": "MF",
+    "trigger": "quest",
+    "cast": {
+      "jzargo": {
+        "id": "Skyrim.esm|01C195"
+      }
+    },
+    "setup": {
+      "furniture": {
+        "type": "wall"
+      },
+      "auto": false,
+      "positions": [
+        "jzargo",
+        "player"
+      ]
+    },
+    "requires": {
+      "hour": [
+        20,
+        6
+      ],
+      "where": {
+        "places": [
+          "Skyrim.esm|02BCEB"
+        ],
+        "indoors": true
+      }
+    },
+    "start": "midden",
+    "beats": {
+      "midden": {
+        "scene": "OStimWall2PStandingLeaningMF",
+        "climax": {
+          "player": "hold",
+          "jzargo": "hold"
+        },
+        "excitement": {
+          "player": 10,
+          "jzargo": 15
+        },
+        "prompt": "Who runs?",
+        "say": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.f.jz.midden": 1
+              }
+            },
+            "who": "narrator",
+            "text": "The Midden at night is dripping stone and blue fungus light. J'zargo is waiting where he said he'd be, leaning by a lantern, tail flicking."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.f.jz.midden": 0
+              }
+            },
+            "who": "narrator",
+            "text": "J'zargo opens his door before you knock. His candles are out except one, and his tail is flicking."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.f.jz.midden": 0
+              }
+            },
+            "who": "jzargo",
+            "text": "The Midden is full of skeevers and Tolfdir's lost socks. J'zargo moved the game upstairs. The Hall is dark enough at this hour."
+          },
+          {
+            "who": "jzargo",
+            "text": "You came. J'zargo had five septims on an empty corridor tonight. An expensive mistake.",
+            "emotion": "smug"
+          },
+          {
+            "who": "jzargo",
+            "text": "J'zargo has hunted in Elsweyr. You have hunted... books."
+          },
+          {
+            "who": "player",
+            "text": "(He's grinning. His pupils are already huge. He always has to be the one who wins.)"
+          },
+          {
+            "who": "player",
+            "text": "So what's the game?"
+          },
+          {
+            "who": "jzargo",
+            "text": "Simple. Somebody runs. Somebody catches. Whoever catches decides the rest."
+          },
+          {
+            "who": "narrator",
+            "text": "He picks up the last candle and leads you out of his room into the long corridor of the Hall of Attainment. The stone sweats with cold at this hour, and every door along it is shut.",
+            "requires": {
+              "flags": {
+                "osvg.col.f.jz.midden": 0
+              }
+            }
+          }
+        ],
+        "choices": [
+          {
+            "text": "Hunt me",
+            "next": "dark",
+            "sets": {
+              "osvg.col.f.jz.lead": 1
+            }
+          },
+          {
+            "text": "Run, cat",
+            "next": "dark-run",
+            "sets": {
+              "osvg.col.f.jz.lead": 2
+            }
+          }
+        ]
+      },
+      "dark": {
+        "next": "caught",
+        "say": [
+          {
+            "who": "jzargo",
+            "text": "Then run, little mage. J'zargo will count to ten. J'zargo will cheat at seven."
+          },
+          {
+            "who": "narrator",
+            "text": "He pinches out the light with two wet fingers. The dark is total. You run."
+          },
+          {
+            "who": "narrator",
+            "text": "You hear nothing behind you, and that's what scares you. Then, right at your ear, the sound of him breathing in. Smelling you."
+          },
+          {
+            "who": "jzargo",
+            "text": "Sweat. Soap. And something under it. You are wet, and J'zargo can smell it from across the corridor."
+          },
+          {
+            "who": "player",
+            "text": "(He can smell how wet I am. My thighs are slick and every step makes it worse.)"
+          }
+        ]
+      },
+      "caught": {
+        "scene": "AnubsWallside-1",
+        "fallback": "OStimWall2PStandingLeaningMF",
+        "undress": {
+          "player": [
+            "top"
+          ]
+        },
+        "excitement": {
+          "player": 25,
+          "jzargo": 25
+        },
+        "next": "tongue",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He hits you from the side and pins you against the stone with his body, one hand braced on the wall by your head. His mouth comes down on yours, and his other hand rips your robe open and grabs your tit."
+          },
+          {
+            "who": "narrator",
+            "text": "His claws come out just a little. Five points of pressure around your nipple. You gasp into his mouth."
+          },
+          {
+            "who": "jzargo",
+            "text": "Caught. Caught, caught. J'zargo told you."
+          },
+          {
+            "who": "player",
+            "text": "(His tongue is rough as a cat's. It scrapes. He bites my lower lip and doesn't let go of it.)"
+          },
+          {
+            "who": "player",
+            "text": "Then shut up and use that tongue on me."
+          },
+          {
+            "who": "player",
+            "text": "You cheated at six."
+          },
+          {
+            "who": "jzargo",
+            "text": "J'zargo cheated at four. You did not notice. That is why you lose.",
+            "emotion": "smug"
+          },
+          {
+            "who": "jzargo",
+            "text": "J'zargo will lick that wet cunt until you forget your own name."
+          }
+        ]
+      },
+      "tongue": {
+        "scene": "AnubsAWallc-3",
+        "fallback": "OStimWall2PStandingLeaningMF",
+        "undress": {
+          "player": "all"
+        },
+        "excitement": {
+          "player": 45,
+          "jzargo": 35
+        },
+        "next": "lift",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He spins you round, presses your cheek to the cold wet stone and bends you at the waist. Your hands scrabble for a grip. Then he bends down behind you and spreads your thighs."
+          },
+          {
+            "who": "narrator",
+            "text": "His rough tongue drags from your clit up through your cunt and higher, over your asshole, and back down. Slow. Rasping."
+          },
+          {
+            "who": "player",
+            "text": "Oh gods. Not there. There. Don't you dare stop.",
+            "emotion": "aroused"
+          },
+          {
+            "who": "jzargo",
+            "text": "J'zargo likes the taste of a mage who thinks she is clever. Hold still, or he bites."
+          },
+          {
+            "who": "narrator",
+            "text": "He bites. Just the curve of your ass, teeth and a growl. Then his tongue is back, pushing deep into your cunt, lapping like he's thirsty."
+          },
+          {
+            "who": "player",
+            "text": "(I've stopped pretending I'll keep quiet. I want him to hear exactly what that does to me.)"
+          }
+        ]
+      },
+      "lift": {
+        "scene": "AnubsWallfront-2",
+        "fallback": "OStimWall2PStandingLeaningMF",
+        "undress": {
+          "jzargo": [
+            "head",
+            31,
+            "top",
+            "bottom",
+            "hands",
+            "feet"
+          ]
+        },
+        "excitement": {
+          "player": 65,
+          "jzargo": 60
+        },
+        "prompt": "He thinks he's won.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He hauls you round and up, your back to the wall, your legs around his waist, his hands under your hips taking all your weight. His cock spears into you in one hard thrust."
+          },
+          {
+            "who": "narrator",
+            "text": "He's hot and thick, and he fucks up into you hard, slamming you back into the stone with every stroke."
+          },
+          {
+            "who": "jzargo",
+            "text": "Your cunt is tight. J'zargo will fix that."
+          },
+          {
+            "who": "player",
+            "text": "Then fuck me like you mean it. If you're so good."
+          },
+          {
+            "who": "narrator",
+            "text": "He does. His teeth close on the top of your shoulder, holding you like a tom holds a mate, and he purrs into your skin while he pounds you."
+          },
+          {
+            "who": "player",
+            "text": "(Each thrust shoves me higher up the wall. His fur's soaked. My nails are in his back.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Take it back",
+            "next": "ride"
+          },
+          {
+            "text": "Keep it",
+            "next": "scruff"
+          }
+        ]
+      },
+      "dark-run": {
+        "next": "ambush",
+        "say": [
+          {
+            "who": "jzargo",
+            "text": "J'zargo? Run? From you?"
+          },
+          {
+            "who": "player",
+            "text": "Run, cat. When I catch you, I'm riding that cock till you beg."
+          },
+          {
+            "who": "narrator",
+            "text": "You pinch out the light yourself. He laughs, and his footsteps go off into the dark, quick and light."
+          },
+          {
+            "who": "narrator",
+            "text": "You don't chase him. You wait. Cats always come back to see why nobody's chasing. When you hear him breathing round the corner, you're already there."
+          },
+          {
+            "who": "player",
+            "text": "(I can smell him too. Wet fur and ozone and pure arrogance. And he's hard. I can hear it in how he breathes.)"
+          }
+        ]
+      },
+      "ambush": {
+        "scene": "MLCWallHandjob",
+        "fallback": "OStimWall2PStandingLeaningMF",
+        "undress": {
+          "jzargo": [
+            "head",
+            31,
+            "bottom"
+          ]
+        },
+        "excitement": {
+          "player": 20,
+          "jzargo": 30
+        },
+        "next": "grind",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You shove him back against the wall and get your hand down the front of his robes before he can turn it into a joke. His cock is already hard, hot in your fist."
+          },
+          {
+            "who": "jzargo",
+            "text": "This... was not the plan.",
+            "emotion": "surprised"
+          },
+          {
+            "who": "jzargo",
+            "text": "Stroke it slower and J'zargo will forgive you anything."
+          },
+          {
+            "who": "player",
+            "text": "You don't get a plan. You got caught. Arm round me and keep still."
+          },
+          {
+            "who": "narrator",
+            "text": "His arm goes round your back, obedient. You stroke him slowly from root to tip, and his tail lashes against the stone."
+          },
+          {
+            "who": "jzargo",
+            "text": "Your hand is... J'zargo's cock has never been so well studied."
+          },
+          {
+            "who": "player",
+            "text": "(He's trembling. J'zargo, who never shuts up, has gone completely quiet. I did that.)"
+          }
+        ]
+      },
+      "grind": {
+        "scene": "MLCWallFacingGrinding",
+        "fallback": "OStimWall2PStandingLeaningMF",
+        "undress": {
+          "player": "all"
+        },
+        "excitement": {
+          "player": 40,
+          "jzargo": 45
+        },
+        "next": "mouth",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You strip off your robe and press against him, skin to fur, and grind your bare wet cunt along the length of his cock without letting him in."
+          },
+          {
+            "who": "jzargo",
+            "text": "Mage. Please. J'zargo is asking politely."
+          },
+          {
+            "who": "player",
+            "text": "J'zargo will ask again. And again."
+          },
+          {
+            "who": "narrator",
+            "text": "You slide on him, slick and slow, one hand on his shoulder, your nails in his hip. He's leaking all over your belly."
+          },
+          {
+            "who": "jzargo",
+            "text": "Your cunt is soaking J'zargo's cock and he is not even inside. Cruel."
+          },
+          {
+            "who": "player",
+            "text": "(I could take him right now. I'd rather hear him beg in the third person.)"
+          },
+          {
+            "who": "jzargo",
+            "text": "J'zargo... begs. There. Are you happy?"
+          }
+        ]
+      },
+      "scruff": {
+        "scene": "AnubsAWallc-4",
+        "excitement": {
+          "player": 80,
+          "jzargo": 80
+        },
+        "next": "his-anal",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He pulls out of your mouth, hauls you up and turns you to the wall. \"The mage had her turn,\" he growls. \"Now J'zargo.\"",
+            "requires": {
+              "flags": {
+                "osvg.col.f.jz.lead": 2
+              }
+            }
+          },
+          {
+            "who": "narrator",
+            "text": "He lets you down and turns you to face the stone, your forearms braced on it, your back arched for him.",
+            "requires": {
+              "flags": {
+                "osvg.col.f.jz.lead": 1
+              }
+            }
+          },
+          {
+            "who": "narrator",
+            "text": "He takes your cunt from behind in one long push, claws pricking your hips, and closes his teeth on the scruff of your neck. Not hard. Just enough that you can't turn your head."
+          },
+          {
+            "who": "jzargo",
+            "text": "Mm. J'zargo is not finished choosing which hole wins."
+          },
+          {
+            "who": "player",
+            "text": "Then choose. Fuck me while you think about it."
+          },
+          {
+            "who": "player",
+            "text": "(Teeth on my nape, claws on my hips, his cock so deep I'm up on my toes. Every animal part of me has gone still and wet.)"
+          }
+        ],
+        "fallback": "OStimWall2PStandingLeaningMF"
+      },
+      "mouth": {
+        "scene": "BillyyWbj-2",
+        "fallback": "OStimWall2PStandingLeaningMF",
+        "excitement": {
+          "player": 50,
+          "jzargo": 65
+        },
+        "prompt": "He's starting to push back.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You drop to your knees on the wet floor and take his cock in your mouth, one hand round the base, the other gripping his thigh to keep him flat against the wall."
+          },
+          {
+            "who": "narrator",
+            "text": "You suck him in long, wet pulls and his shoulders press back into the stone. His purr is so loud it echoes down the corridor."
+          },
+          {
+            "who": "jzargo",
+            "text": "Your mouth. Gods of the sands. Your mouth."
+          },
+          {
+            "who": "jzargo",
+            "text": "Suck it, mage. J'zargo will remember this mouth on his deathbed."
+          },
+          {
+            "who": "player",
+            "text": "(I could make him come like this. I won't. Not yet.)"
+          }
+        ],
+        "choices": [
+          {
+            "text": "Let him take it back",
+            "next": "scruff"
+          },
+          {
+            "text": "Keep it",
+            "next": "ride"
+          }
+        ]
+      },
+      "his-anal": {
+        "scene": "BillyyWbehinda-1",
+        "fallback": "OStimWall2PStandingLeaningMF",
+        "undress": {
+          "jzargo": [
+            "head",
+            31,
+            "top",
+            "bottom",
+            "hands",
+            "feet"
+          ]
+        },
+        "excitement": {
+          "player": 75,
+          "jzargo": 75
+        },
+        "next": "his-peak",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He slides out of your cunt, slick, and doesn't go far."
+          },
+          {
+            "who": "narrator",
+            "text": "His cock, still wet, presses against your asshole. He spits in his hand, slicks you, and pushes in. Slow. Unstoppable."
+          },
+          {
+            "who": "jzargo",
+            "text": "Breathe out. J'zargo is patient. For once."
+          },
+          {
+            "who": "player",
+            "text": "Fuck my ass, then. Slowly, cat."
+          },
+          {
+            "who": "player",
+            "text": "(It burns. It's so full. Then it isn't burning, it's only full, and he's purring right into my ear.)"
+          },
+          {
+            "who": "narrator",
+            "text": "He holds your hips and works into your ass a little at a time until his fur is flush against you. Then he starts to move."
+          }
+        ]
+      },
+      "his-peak": {
+        "scene": "BillyyWall2PAnalHoldingHip",
+        "fallback": "OStimWall2PStandingLeaningMF",
+        "excitement": {
+          "player": 95,
+          "jzargo": 95
+        },
+        "speed": 3,
+        "climax": {
+          "player": "hold",
+          "jzargo": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He fucks your ass hard now, gripping your hips, his purr breaking into growls, and you shove a hand between your legs and rub your clit raw."
+          },
+          {
+            "who": "player",
+            "text": "Harder, cat. Fill my ass."
+          },
+          {
+            "who": "jzargo",
+            "text": "J'zargo's cock in your ass, and still you think you won."
+          },
+          {
+            "who": "jzargo",
+            "text": "Come for J'zargo. Now. He is not asking."
+          }
+        ],
+        "next": "his-peak-c"
+      },
+      "his-peak-c": {
+        "climax": {
+          "player": "now",
+          "jzargo": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come with your cheek against the stone, your ass clenching around him in hard pulses."
+          },
+          {
+            "who": "narrator",
+            "text": "Your cunt spasms on nothing while your ass milks him, and your fingers on your clit go clumsy and wet."
+          },
+          {
+            "who": "player",
+            "text": "Stay in me. Stay right there, cat."
+          }
+        ],
+        "next": "his-peak-c2"
+      },
+      "his-peak-c2": {
+        "climax": {
+          "jzargo": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He follows, buried deep, pumping hot into you with a yowl that rings down the corridor."
+          },
+          {
+            "who": "narrator",
+            "text": "His hips jerk against your ass in short hard thrusts, each one pumping more of him into you, his claws pricking your hips."
+          },
+          {
+            "who": "player",
+            "text": "(I can't stand. He's holding me up by the hips. His come is running down the backs of my thighs.)"
+          }
+        ],
+        "next": "coda-his"
+      },
+      "ride": {
+        "scene": "MLCWallFacingVaginal",
+        "fallback": "OStimWall2PStandingLeaningMF",
+        "speed": 1,
+        "undress": {
+          "jzargo": [
+            "head",
+            31,
+            "top",
+            "bottom",
+            "hands",
+            "feet"
+          ]
+        },
+        "excitement": {
+          "player": 75,
+          "jzargo": 75
+        },
+        "next": "ride-peak",
+        "say": [
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.f.jz.lead": 1
+              }
+            },
+            "who": "narrator",
+            "text": "You push off his shoulders, drop to your feet and shove him back against the stone. He blinks at you."
+          },
+          {
+            "requires": {
+              "flags": {
+                "osvg.col.f.jz.lead": 2
+              }
+            },
+            "who": "narrator",
+            "text": "You stand up, wipe your mouth on the back of your hand, and step in close."
+          },
+          {
+            "who": "narrator",
+            "text": "You hook a leg up, he catches your thigh like he's been trained to, and you sink down onto his cock and set the rhythm. Slow grinding circles, your hand flat on his shoulder, pinning him to the wall."
+          },
+          {
+            "who": "player",
+            "text": "Don't thrust. Hold still. I'm doing this."
+          },
+          {
+            "who": "jzargo",
+            "text": "J'zargo... is being used. J'zargo will write a paper about it."
+          },
+          {
+            "who": "jzargo",
+            "text": "Ride him harder. J'zargo can take it."
+          },
+          {
+            "who": "player",
+            "text": "(He's shaking from holding still. I set every stroke of this and he just takes it.)"
+          }
+        ]
+      },
+      "ride-peak": {
+        "excitement": {
+          "player": 95,
+          "jzargo": 95
+        },
+        "speed": 2,
+        "climax": {
+          "player": "hold",
+          "jzargo": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You grind harder, faster, your clit dragging through his fur on each downstroke."
+          },
+          {
+            "who": "player",
+            "text": "Hold still, cat. Feel that? That's me deciding."
+          }
+        ],
+        "next": "ride-peak-c"
+      },
+      "ride-peak-c": {
+        "climax": {
+          "player": "now",
+          "jzargo": "hold"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You come first, loud, clenching on him, your nails in his shoulder."
+          },
+          {
+            "who": "narrator",
+            "text": "Your cunt clamps on his cock in long hard pulses, and you grind through every one of them, using him, until your thighs shake."
+          },
+          {
+            "who": "player",
+            "text": "Look at you, pinned to a wall by my cunt. Take it."
+          },
+          {
+            "who": "player",
+            "text": "Now you. Come. That's an order."
+          }
+        ],
+        "next": "ride-peak-c2"
+      },
+      "ride-peak-c2": {
+        "climax": {
+          "jzargo": "now"
+        },
+        "noBack": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He comes the moment you say it, hips jerking up into you, filling you while his tail thumps the wall."
+          },
+          {
+            "who": "player",
+            "text": "(He waited for permission. J'zargo waited for my permission.)"
+          }
+        ],
+        "next": "clean"
+      },
+      "clean": {
+        "scene": "AnubsAWallc-3",
+        "noBack": true,
+        "next": "coda-yours",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You climb off him, turn and brace both hands on the wall, and push your ass back at him."
+          },
+          {
+            "who": "player",
+            "text": "Clean up, cat. With that tongue."
+          },
+          {
+            "who": "narrator",
+            "text": "He bends down behind you without a word. His rough tongue drags through your cunt, slow, lapping up his own come and you with it."
+          },
+          {
+            "who": "player",
+            "text": "One septim. Two. Keep licking, I'm counting what you owe me. Three."
+          },
+          {
+            "who": "jzargo",
+            "text": "J'zargo is... being thorough. He has his pride."
+          },
+          {
+            "who": "jzargo",
+            "text": "His own come and your cunt. J'zargo has tasted worse. Never better."
+          },
+          {
+            "who": "player",
+            "text": "(His tongue scrapes my clit and my knees nearly go. I keep counting anyway. Out loud. He hates that.)"
+          }
+        ],
+        "fallback": "OStimWall2PStandingLeaningMF"
+      },
+      "coda-his": {
+        "scene": "OStimWall2PStandingLeaningMF",
+        "dress": "all",
+        "sets": {
+          "osvg.col.f.jz": 1
+        },
+        "noBack": true,
+        "prompt": "He's still in a very good mood.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "He sets you down, licks your shoulder once like he's tidying up, and straightens his robes."
+          },
+          {
+            "who": "jzargo",
+            "text": "J'zargo has not even started. Next time he brings a second lantern, so he can see your face when you lose.",
+            "emotion": "smug"
+          },
+          {
+            "who": "player",
+            "text": "Next time I'm hunting."
+          },
+          {
+            "who": "jzargo",
+            "text": "Hah. Next time. You said it. J'zargo heard."
+          },
+          {
+            "who": "jzargo",
+            "text": "When J'zargo is Arch-Mage, this corridor gets a plaque."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Tell me about the ticket",
+            "next": "ticket",
+            "sets": {
+              "osvg.col.f.jz.ally": 1
+            }
+          },
+          {
+            "text": "Go",
+            "next": "go"
+          }
+        ]
+      },
+      "coda-yours": {
+        "scene": "OStimWall2PStandingLeaningMF",
+        "dress": "all",
+        "sets": {
+          "osvg.col.f.jz": 2
+        },
+        "noBack": true,
+        "prompt": "He's still in a very good mood.",
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You let him up. He sits back on his heels against the wall, ears flat, grinning like an idiot, licking his lips."
+          },
+          {
+            "who": "jzargo",
+            "text": "J'zargo owes you five septims. From the bet. He hates this."
+          },
+          {
+            "who": "player",
+            "text": "Five septims. Pay up."
+          },
+          {
+            "who": "narrator",
+            "text": "You hold out your hand. He counts the coins into your palm one by one, slowly, like each of them hurts."
+          }
+        ],
+        "choices": [
+          {
+            "text": "Tell me about the ticket",
+            "next": "ticket",
+            "sets": {
+              "osvg.col.f.jz.ally": 1
+            }
+          },
+          {
+            "text": "Go",
+            "next": "go"
+          }
+        ]
+      },
+      "ticket": {
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "player",
+            "text": "Everyone says your Restoration ticket wasn't yours. How?"
+          },
+          {
+            "who": "jzargo",
+            "text": "J'zargo did not swap. J'zargo bought. From the elf in the Hall of Attainment. Enthir keeps everything under a floorboard. Answers, tickets, other people's secrets."
+          },
+          {
+            "who": "jzargo",
+            "text": "You did not hear this from J'zargo. You heard it from a very good lover, in the dark."
+          },
+          {
+            "who": "player",
+            "text": "(A name and a hiding place. Worth every bruise.)"
+          }
+        ]
+      },
+      "go": {
+        "noBack": true,
+        "end": true,
+        "say": [
+          {
+            "who": "narrator",
+            "text": "You leave him there in the dark, still purring, and climb back up toward the cold and the light.",
+            "requires": {
+              "flags": {
+                "osvg.col.f.jz.midden": 1
+              }
+            }
+          },
+          {
+            "who": "narrator",
+            "text": "You slip out of his room past Brelyna's door, still smelling of him.",
+            "requires": {
+              "flags": {
+                "osvg.col.f.jz.midden": 0
+              }
+            }
+          },
+          {
+            "who": "player",
+            "text": "(I'm going to smell like him till morning. I don't mind at all.)"
+          }
+        ]
+      }
+    }
+  }
+}
