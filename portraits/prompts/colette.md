@@ -17,3 +17,9 @@ Clothing: An ivory-white and warm gold Restoration robe of the College: a fitted
 Colour palette: ivory white, warm gold, tan leather, fair freckled skin.
 Isolated on a perfectly flat solid magenta #FF00FF background: no gradient, no floor, no shadow, no magenta spill or reflection on the subject. Nothing magenta, pink or purple on the subject. 1024x1024.
 ```
+
+## Emotion override: happy
+
+```text
+Expression: a soft, warm closed-mouth smile, lips together, no teeth showing, the corners of the mouth gently lifted, eyes warm and slightly crinkled. Head tilted a little toward the viewer. One hand resting lightly on the belt.
+```
