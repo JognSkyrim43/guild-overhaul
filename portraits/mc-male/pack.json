@@ -1,0 +1,14 @@
+{
+  "name": "Main character (male)",
+  "author": "JognSkyrim43",
+  "version": "1.0.0",
+  "description": "",
+  "facing": "left",
+  "scale": 1,
+  "characters": {
+    "player": {
+      "folder": "mc-male",
+      "name": "Main character (male)"
+    }
+  }
+}
